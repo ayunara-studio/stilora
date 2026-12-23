@@ -319,6 +319,17 @@
       <div class="section-tape tilt-right bg-[#D8C7E8]/90 font-brand text-sm sm:text-base font-normal tracking-wide text-[#4E3D5E]">
         Generate &amp; Hasil
       </div>
+      <!-- Pilihan Jumlah Gambar -->
+      <div class="flex items-center justify-between gap-2 rounded-2xl bg-[#FBF3E7] border-2 border-dashed border-[#D8C2AE] px-3 py-2.5">
+        <span class="text-[11px] font-extrabold text-[#6B5046]">🖼️ Jumlah Gambar</span>
+        <div class="flex items-center gap-1.5" id="genCountWrap">
+          <button type="button" data-gen-count="1" class="gen-count-btn px-3.5 py-1.5 rounded-full border-2 text-xs font-extrabold transition cursor-pointer">1</button>
+          <button type="button" data-gen-count="2" class="gen-count-btn px-3.5 py-1.5 rounded-full border-2 text-xs font-extrabold transition cursor-pointer">2</button>
+          <button type="button" data-gen-count="4" class="gen-count-btn px-3.5 py-1.5 rounded-full border-2 text-xs font-extrabold transition cursor-pointer">4</button>
+        </div>
+      </div>
+      <p id="genProgress" class="hidden text-center text-[11px] font-extrabold text-[#A8755E]"></p>
+
       <!-- Main Pink Ticket Button -->
       <button id="generateBtn" class="ticket-btn w-full p-1.5 text-white cursor-pointer disabled:opacity-60">
         <div class="ticket-inner py-3 px-4 flex items-center justify-center gap-2">
@@ -664,6 +675,8 @@
       mockupDesignMime: 'image/png',
       mockupDesignPreviewUrl: '',
       bulkCount: 4,
+      genCount: 4,
+      lastGenCtx: null,
       wsType: 'Coloring Page',
       wsAge: '3–5 Tahun (PAUD / TK)',
       wsColor: 'bw',
@@ -769,6 +782,14 @@
       img2art: ['#F5C4D8', '#CC8BA6'],
     };
 
+    function renderGenCount() {
+      document.querySelectorAll('.gen-count-btn').forEach(btn => {
+        const active = Number(btn.dataset.genCount) === state.genCount;
+        btn.className = 'gen-count-btn px-3.5 py-1.5 rounded-full border-2 text-xs font-extrabold transition cursor-pointer ' +
+          (active ? 'bg-[#EAA5A8] border-[#D9858A] text-white shadow-sm' : 'bg-[#FFFDF9] border-[#E5D4C3] text-[#6B5046] hover:bg-[#F8EFE2]');
+      });
+    }
+
     function renderModules() {
       const grid = document.getElementById('moduleGrid');
       const badge = document.getElementById('activeModuleBadge');
@@ -798,6 +819,10 @@
       grid.querySelectorAll('button[data-mod]').forEach(btn => {
         btn.addEventListener('click', () => {
           state.moduleId = btn.dataset.mod;
+          // Default jumlah: Clipart Bulk 4 gambar, modul lain 1 (bisa diubah user)
+          state.genCount = state.moduleId === 'clipart_bulk' ? 4 : 1;
+          if (state.moduleId === 'clipart_bulk') state.bulkCount = state.genCount;
+          renderGenCount();
           renderModules();
           syncPromptAndSeo();
         });
@@ -816,9 +841,8 @@
           <div>
             <select id="bulkCountSelect" class="w-full px-3 py-2 rounded-xl bg-[#FFFDF9] border border-[#C5D1B9] text-[11px] font-bold text-[#5C443B]">
               <option value="1">1 Item Tunggal (Fokus Maksimal)</option>
-              <option value="4">4 Item Terpisah (Grid 2×2)</option>
-              <option value="6">6 Item Terpisah (Grid 2×3)</option>
-              <option value="9">9 Item Terpisah (Grid 3×3)</option>
+              <option value="2">2 Item Terpisah</option>
+              <option value="4">4 Item Terpisah</option>
             </select>
           </div>
           <p class="text-[10px] font-bold text-[#5F6F52]">Tip: Jarak antar item akan diatur lebar &amp; rapi supaya gampang dipotong satu-satu di Canva/Photoshop.</p>
@@ -827,6 +851,8 @@
         bulkEl.value = String(state.bulkCount);
         bulkEl.addEventListener('change', e => {
           state.bulkCount = Number(e.target.value);
+          state.genCount = state.bulkCount;
+          renderGenCount();
           syncPromptAndSeo();
         });
       } else if (state.moduleId === 'worksheet') {
@@ -1148,7 +1174,8 @@
 
       const finalPrompt = [
         `${mod.enLabel} of ${concept}`,
-        stylePrompt,
+        `rendered ONLY in the artistic form of this style reference: ${stylePrompt}`,
+        'IMPORTANT: the style reference describes ONLY the rendering technique, line work, texture, and color palette. Do NOT include any objects, props, characters, decorations, or scene elements mentioned in the style reference. The only subject in the image is the concept above, drawn in that style form',
         ...rules,
         'clean composition, harmonious color balance, crisp edges',
         `no text, no letters, no watermark, no signature, no logo --ar ${ratio}`
@@ -1390,6 +1417,10 @@
       img.src = url;
     }
 
+    function escapeHtml(t) {
+      return String(t || '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+    }
+
     function renderBulkGallery() {
       const wrap = document.getElementById('bulkGalleryWrap');
       const grid = document.getElementById('bulkGalleryGrid');
@@ -1403,58 +1434,269 @@
       }
 
       wrap.classList.remove('hidden');
-      const selectedCount = state.bulkItems.filter(it => it.selected).length;
+      const doneItems = state.bulkItems.filter(it => it.url);
+      const selectedCount = doneItems.filter(it => it.selected).length;
       if (title) {
-        title.textContent = `🎁 ${state.bulkItems.length} Hasil Terpisah (${selectedCount} dipilih)`;
+        title.textContent = `🎁 ${doneItems.length}/${state.bulkItems.length} Hasil (${selectedCount} dipilih)`;
       }
 
-      grid.innerHTML = state.bulkItems.map((item, idx) => `
-        <div class="relative rounded-xl border-2 p-1.5 bg-[#FFFDF9] ${item.url === state.currentImgUrl ? 'border-[#D9858A]' : 'border-[#E5D4C3]'}">
-          <button data-bulk-view="${idx}" class="w-full aspect-square rounded-lg overflow-hidden checker-bg block">
-            <img src="${item.url}" alt="Clipart ${idx + 1}" class="w-full h-full object-contain" />
-          </button>
+      grid.innerHTML = state.bulkItems.map((item, idx) => {
+        const label = `<span class="absolute top-1.5 left-1.5 z-10 px-2 py-0.5 rounded-full bg-[#5C443B]/80 text-white text-[10px] font-extrabold">#${idx + 1}${item.url ? ' Asli' : ''}</span>`;
+        let body = '';
+        if (item.status === 'loading') {
+          body = `<div class="w-full aspect-square rounded-lg bg-[#FBF3E7] flex flex-col items-center justify-center gap-2">
+              <div class="w-8 h-8 rounded-full border-4 border-[#F3B6B9] border-t-[#A8755E] animate-spin"></div>
+              <span class="text-[10px] font-extrabold text-[#8C6D60]">Membuat #${idx + 1}...</span>
+            </div>`;
+        } else if (item.status === 'error') {
+          body = `<div class="w-full aspect-square rounded-lg bg-[#FDECEC] border border-[#F3B6B9] flex flex-col items-center justify-center gap-1.5 p-2 text-center">
+              <span class="text-lg">😢</span>
+              <span class="text-[10px] font-bold text-[#B85C62] leading-snug">${escapeHtml(item.error || 'Gagal dibuat.')}</span>
+            </div>`;
+        } else {
+          body = `<button data-bulk-view="${idx}" class="w-full aspect-square rounded-lg overflow-hidden checker-bg block">
+              <img src="${item.url}" alt="Hasil ${idx + 1}" class="w-full h-full object-contain" />
+            </button>`;
+        }
+        const dis = item.url ? '' : 'disabled';
+        const disCls = item.url ? 'hover:brightness-95' : 'opacity-40';
+        return `
+        <div class="relative rounded-xl border-2 p-1.5 bg-[#FFFDF9] ${item.url && item.url === state.currentImgUrl ? 'border-[#D9858A]' : 'border-[#E5D4C3]'}">
+          ${label}
+          ${body}
+          <p class="text-[10px] font-bold text-[#6B5046] truncate mt-1.5 px-0.5" title="${escapeHtml(item.prompt || '')}">${escapeHtml((item.prompt || '').slice(0, 60))}${(item.prompt || '').length > 60 ? '…' : ''}</p>
           <div class="flex items-center justify-between gap-1 mt-1 px-0.5">
             <label class="flex items-center gap-1 text-[10px] font-extrabold text-[#6B5046] cursor-pointer">
-              <input type="checkbox" data-bulk-check="${idx}" ${item.selected ? 'checked' : ''} class="accent-[#D9858A]" />
-              <span>#${idx + 1}</span>
+              <input type="checkbox" data-bulk-check="${idx}" ${item.selected ? 'checked' : ''} ${dis} class="accent-[#D9858A]" />
+              <span>Pilih</span>
             </label>
-            <button data-bulk-dl="${idx}" class="text-[10px] font-extrabold text-[#A8755E] hover:underline">PNG</button>
           </div>
-        </div>
-      `).join('');
+          <div class="grid grid-cols-2 gap-1.5 mt-1.5">
+            <button data-card-png="${idx}" ${dis} class="py-1.5 rounded-lg bg-[#FFFDF9] border border-[#E5D4C3] text-[10px] font-extrabold text-[#6B5046] ${disCls} transition">⬇️ PNG</button>
+            <button data-card-bg="${idx}" ${dis} class="py-1.5 rounded-lg bg-[#F8E3D8] border border-[#E0B39C] text-[10px] font-extrabold text-[#B85C62] ${disCls} transition">✂️ BG</button>
+            <button data-card-svg="${idx}" ${dis} class="py-1.5 rounded-lg bg-[#F8E3D8] border border-[#E0B39C] text-[10px] font-extrabold text-[#B85C62] ${disCls} transition">📐 SVG</button>
+            <button data-card-retry="${idx}" ${item.status === 'loading' ? 'disabled' : ''} class="py-1.5 rounded-lg bg-[#FFFDF9] border border-[#E5D4C3] text-[10px] font-extrabold text-[#6B5046] ${item.status === 'loading' ? 'opacity-40' : 'hover:brightness-95'} transition">🔄 Ulang</button>
+          </div>
+        </div>`;
+      }).join('');
 
       grid.querySelectorAll('button[data-bulk-view]').forEach(btn => {
         btn.addEventListener('click', () => {
           const item = state.bulkItems[Number(btn.dataset.bulkView)];
-          if (!item) return;
+          if (!item || !item.url) return;
           state.currentImgUrl = item.url;
           updateImageDimInfo(item.url);
           renderBulkGallery();
         });
       });
-
       grid.querySelectorAll('input[data-bulk-check]').forEach(cb => {
         cb.addEventListener('change', () => {
           const item = state.bulkItems[Number(cb.dataset.bulkCheck)];
           if (!item) return;
           item.selected = cb.checked;
-          const selectedCount = state.bulkItems.filter(it => it.selected).length;
-          if (title) {
-            title.textContent = `🎁 ${state.bulkItems.length} Hasil Terpisah (${selectedCount} dipilih)`;
-          }
+          renderBulkGallery();
         });
       });
+      grid.querySelectorAll('button[data-card-png]').forEach(btn =>
+        btn.addEventListener('click', () => downloadCardPng(Number(btn.dataset.cardPng))));
+      grid.querySelectorAll('button[data-card-bg]').forEach(btn =>
+        btn.addEventListener('click', () => downloadCardNoBg(Number(btn.dataset.cardBg))));
+      grid.querySelectorAll('button[data-card-svg]').forEach(btn =>
+        btn.addEventListener('click', () => downloadCardSvg(Number(btn.dataset.cardSvg))));
+      grid.querySelectorAll('button[data-card-retry]').forEach(btn =>
+        btn.addEventListener('click', () => regenerateCard(Number(btn.dataset.cardRetry))));
+    }
 
-      grid.querySelectorAll('button[data-bulk-dl]').forEach(btn => {
-        btn.addEventListener('click', async () => {
-          const idx = Number(btn.dataset.bulkDl);
-          const item = state.bulkItems[idx];
-          if (!item) return;
-          const res = await fetch(item.url);
-          const blob = await res.blob();
-          await triggerBlobDownload(blob, `stilora-clipart-${idx + 1}-${Date.now()}.png`, 'image/png');
-        });
+    async function downloadCardPng(idx) {
+      const item = state.bulkItems[idx];
+      if (!item || !item.url) return;
+      try {
+        const blob = await (await fetch(item.url)).blob();
+        await triggerBlobDownload(blob, `stilora-${idx + 1}-${Date.now()}.png`, 'image/png');
+      } catch (e) {
+        showToast('💡 Tekan lama gambar lalu pilih "Simpan Gambar"');
+      }
+    }
+
+    // Hapus background sederhana: flood-fill dari tepi gambar.
+    // Cocok untuk background polos/putih; background ramai/bergradasi hasilnya terbatas.
+    function removeBackgroundFloodFill(dataUrl) {
+      return new Promise((resolve, reject) => {
+        const img = new Image();
+        img.onload = () => {
+          try {
+            const w = img.naturalWidth, h = img.naturalHeight;
+            const canvas = document.createElement('canvas');
+            canvas.width = w; canvas.height = h;
+            const ctx = canvas.getContext('2d');
+            ctx.drawImage(img, 0, 0);
+            const imageData = ctx.getImageData(0, 0, w, h);
+            const d = imageData.data;
+            // Warna acuan background: rata-rata 4 sudut
+            const corners = [0, (w - 1) * 4, ((h - 1) * w) * 4, ((h - 1) * w + w - 1) * 4];
+            let br = 0, bg = 0, bb = 0;
+            corners.forEach(i => { br += d[i]; bg += d[i + 1]; bb += d[i + 2]; });
+            br /= 4; bg /= 4; bb /= 4;
+            const tol = 60;
+            const isBg = (i) => {
+              const dr = d[i] - br, dg = d[i + 1] - bg, db = d[i + 2] - bb;
+              return (dr * dr + dg * dg + db * db) < tol * tol;
+            };
+            const visited = new Uint8Array(w * h);
+            const stack = [];
+            for (let x = 0; x < w; x++) { stack.push(x); stack.push((h - 1) * w + x); }
+            for (let y = 0; y < h; y++) { stack.push(y * w); stack.push(y * w + w - 1); }
+            let removed = 0;
+            while (stack.length) {
+              const p = stack.pop();
+              if (visited[p]) continue;
+              visited[p] = 1;
+              const i = p * 4;
+              if (!isBg(i)) continue;
+              d[i + 3] = 0;
+              removed++;
+              const x = p % w, y = (p / w) | 0;
+              if (x > 0) stack.push(p - 1);
+              if (x < w - 1) stack.push(p + 1);
+              if (y > 0) stack.push(p - w);
+              if (y < h - 1) stack.push(p + w);
+            }
+            const ratio = removed / (w * h);
+            if (ratio < 0.01 || ratio > 0.97) {
+              reject(new Error('Background-nya tidak polos, jadi belum bisa dihapus otomatis. Coba gambar dengan latar putih/polos ya!'));
+              return;
+            }
+            ctx.putImageData(imageData, 0, 0);
+            resolve(canvas.toDataURL('image/png'));
+          } catch (e) { reject(e); }
+        };
+        img.onerror = () => reject(new Error('Gambar tidak bisa dibaca untuk hapus background.'));
+        img.src = dataUrl;
       });
+    }
+
+    async function downloadCardNoBg(idx) {
+      const item = state.bulkItems[idx];
+      if (!item || !item.url) return;
+      showToast('✂️ Menghapus background...');
+      try {
+        const transparentUrl = await removeBackgroundFloodFill(item.url);
+        const blob = await (await fetch(transparentUrl)).blob();
+        await triggerBlobDownload(blob, `stilora-${idx + 1}-tanpa-bg-${Date.now()}.png`, 'image/png');
+      } catch (e) {
+        showToast('😢 ' + (e.message || 'Gagal menghapus background.'));
+      }
+    }
+
+    async function downloadCardSvg(idx) {
+      const item = state.bulkItems[idx];
+      if (!item || !item.url) return;
+      const img = new Image();
+      img.onload = async () => {
+        const w = img.naturalWidth || 1024, h = img.naturalHeight || 1024;
+        const svg = `<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}"><image width="${w}" height="${h}" xlink:href="${item.url}"/></svg>`;
+        await triggerBlobDownload(new Blob([svg], { type: 'image/svg+xml' }), `stilora-${idx + 1}-${Date.now()}.svg`, 'image/svg+xml');
+      };
+      img.onerror = () => showToast('😢 Gagal membuat file SVG.');
+      img.src = item.url;
+    }
+
+    // Satu panggilan API Gemini image. ctx: {basePrompt, ratio, total, continueFromCurrent, nextSceneText, prevRefUrl}
+    async function generateOneImage(ctx, idx) {
+      const apiKey = (state.apiKey || '').trim();
+      const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-image:generateContent?key=${apiKey}`;
+      const variationSuffix = ctx.total > 1
+        ? `, variation ${idx + 1} of ${ctx.total}: slightly different pose, angle and small design details than the other variations, same subject and style`
+        : '';
+      const parts = [];
+      if (ctx.continueFromCurrent && ctx.prevRefUrl) {
+        parts.push({ text: `Keep the EXACT same character design, face, hair/hijab, outfit, colors, and artistic style from the attached reference image. Create the next scene showing the same character: ${ctx.nextSceneText}. ${ctx.basePrompt}` });
+        const p = ctx.prevRefUrl.split(',');
+        const m = p[0].match(/data:(.*?);base64/);
+        parts.push({ inlineData: { mimeType: m ? m[1] : 'image/png', data: p[1] || '' } });
+      } else {
+        parts.push({ text: ctx.basePrompt + variationSuffix });
+        if (state.moduleId === 'foto_produk' && state.productRefBase64) {
+          parts.push({ inlineData: { mimeType: state.productRefMime, data: state.productRefBase64 } });
+        } else if (state.moduleId === 'mockup' && state.mockupDesignBase64) {
+          parts.push({ inlineData: { mimeType: state.mockupDesignMime, data: state.mockupDesignBase64 } });
+        } else if (state.moduleId === 'img2art' && state.img2ArtBase64) {
+          parts.push({ inlineData: { mimeType: state.img2ArtMime, data: state.img2ArtBase64 } });
+        } else if (state.localStyleBase64) {
+          parts.push({ inlineData: { mimeType: state.localStyleMime, data: state.localStyleBase64 } });
+        }
+      }
+      const payload = {
+        contents: [{ role: 'user', parts }],
+        generationConfig: {
+          responseModalities: ['IMAGE'],
+          imageConfig: { aspectRatio: ctx.ratio }
+        }
+      };
+      let lastErr = null;
+      for (let attempt = 0; attempt < 3; attempt++) {
+        try {
+          const res = await fetch(apiUrl, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(payload)
+          });
+          const data = await res.json().catch(() => null);
+          const imgPart = data?.candidates?.[0]?.content?.parts?.find(pt => pt.inlineData?.data);
+          if (imgPart) {
+            const mime = imgPart.inlineData.mimeType || 'image/png';
+            return `data:${mime};base64,${imgPart.inlineData.data}`;
+          }
+          const rawMsg = data?.error?.message || '';
+          if (res.status === 400 || res.status === 401 || res.status === 403 || /api key|permission/i.test(rawMsg)) {
+            throw new Error('API Key-nya bermasalah. Cek lagi key kamu di tombol 🔑 API Key ya!');
+          }
+          if (res.status === 429) {
+            lastErr = new Error('Kuota API Key kamu lagi habis/limit. Tunggu sebentar lalu coba lagi ya!');
+          } else {
+            lastErr = new Error(rawMsg ? `Gagal: ${rawMsg}` : 'Gambar gagal dibuat oleh AI. Coba lagi ya!');
+          }
+          if (res.status !== 429 && res.status < 500) break;
+        } catch (e) {
+          if (/API Key/.test(e.message)) throw e;
+          lastErr = new Error('Koneksi gagal. Cek internet kamu lalu coba lagi ya!');
+        }
+        await new Promise(r => setTimeout(r, 1000 * Math.pow(2, attempt)));
+      }
+      throw lastErr || new Error('Gambar gagal dibuat. Coba lagi ya!');
+    }
+
+    async function regenerateCard(idx) {
+      const item = state.bulkItems[idx];
+      if (!item || item.status === 'loading' || state.isGenerating) return;
+      if (!(state.apiKey || '').trim()) {
+        showToast('🔑 Isi API Key dulu di tombol API Key di atas ya!');
+        document.getElementById('apiKeyModal')?.classList.remove('hidden');
+        return;
+      }
+      const ctx = state.lastGenCtx || {
+        basePrompt: (item.prompt || '').replace(/--ar\s+\S+/g, '').trim(),
+        ratio: document.getElementById('aspectRatio').value,
+        total: state.bulkItems.length,
+        continueFromCurrent: false, nextSceneText: '', prevRefUrl: ''
+      };
+      item.status = 'loading';
+      item.error = '';
+      renderBulkGallery();
+      try {
+        const url = await generateOneImage(ctx, idx);
+        item.url = url;
+        item.status = 'done';
+        item.selected = true;
+        state.currentImgUrl = url;
+        updateImageDimInfo(url);
+        showToast(`✨ Gambar #${idx + 1} selesai dibuat ulang!`);
+      } catch (e) {
+        item.status = 'error';
+        item.error = e.message || 'Gagal dibuat ulang.';
+        if (/API Key/.test(item.error)) document.getElementById('apiKeyModal')?.classList.remove('hidden');
+      }
+      renderBulkGallery();
     }
 
     async function generateImage(continueFromCurrent = false) {
@@ -1469,7 +1711,8 @@
       const previewBox = document.getElementById('imagePreviewBox');
       const btn = document.getElementById('generateBtn');
       const btnText = document.getElementById('generateBtnText');
-      const totalToMake = (!continueFromCurrent && state.moduleId === 'clipart_bulk') ? state.bulkCount : 1;
+      const progressEl = document.getElementById('genProgress');
+      const totalToMake = continueFromCurrent ? 1 : Math.min(4, Math.max(1, state.genCount || 1));
 
       if (continueFromCurrent && !state.currentImgUrl) {
         showToast('Belum ada gambar untuk dilanjutkan.');
@@ -1479,134 +1722,111 @@
         showToast('Tulis ide adegan selanjutnya dulu ya!');
         return;
       }
+      if (!(state.apiKey || '').trim()) {
+        showToast('🔑 Isi API Key dulu di tombol API Key di atas ya! Prompt gratis tetap bisa disalin di bawah.');
+        document.getElementById('apiKeyModal')?.classList.remove('hidden');
+        return;
+      }
 
-      const prevRefUrl = continueFromCurrent ? state.currentImgUrl : '';
+      const ctx = {
+        basePrompt: promptText.replace(/--ar\s+\S+/g, '').trim(),
+        ratio,
+        total: totalToMake,
+        continueFromCurrent,
+        nextSceneText,
+        prevRefUrl: continueFromCurrent ? state.currentImgUrl : ''
+      };
+      if (!continueFromCurrent) state.lastGenCtx = ctx;
 
       state.isGenerating = true;
       btn.disabled = true;
       wrap.classList.remove('hidden');
-      loading.classList.remove('hidden');
-      loading.classList.add('flex');
-      previewBox.classList.add('hidden');
+      previewBox.classList.remove('hidden');
+      loading.classList.add('hidden');
+      loading.classList.remove('flex');
+      if (progressEl) progressEl.classList.remove('hidden');
+
       if (!continueFromCurrent) {
-        state.bulkItems = [];
+        state.bulkItems = Array.from({ length: totalToMake }, () => ({
+          url: '', selected: true, status: 'loading', error: '', prompt: promptText
+        }));
         renderBulkGallery();
       }
 
-      const basePrompt = promptText.replace(/--ar\s+\S+/g, '').trim();
-      const apiKey = (state.apiKey || '').trim();
-      const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-image:generateContent?key=${apiKey}`;
+      let finished = 0;
+      const updateProgress = () => {
+        const label = continueFromCurrent
+          ? 'Membuat adegan berikutnya...'
+          : `Membuat ${Math.min(finished + 1, totalToMake)} dari ${totalToMake}...`;
+        btnText.textContent = label;
+        if (progressEl) progressEl.textContent = finished >= totalToMake ? '' : `✨ ${label} (${finished}/${totalToMake} selesai)`;
+      };
+      updateProgress();
 
-      try {
-        for (let idx = 0; idx < totalToMake; idx++) {
-          btnText.textContent = continueFromCurrent
-            ? 'Membuat Adegan Berikutnya...'
-            : totalToMake > 1
-              ? `Membuat Gambar ${idx + 1}/${totalToMake}...`
-              : 'Sedang Membuat Gambar...';
-
-          const variationSuffix = totalToMake > 1
-            ? `, unique cute pose and subtle design variation #${idx + 1}, still ONE single isolated subject`
-            : '';
-
-          let finalText = basePrompt + variationSuffix;
-          const parts = [];
-
-          if (continueFromCurrent && prevRefUrl) {
-            finalText = `Keep the EXACT same character design, face, hair/hijab, outfit, colors, and artistic style from the attached reference image. Create the next scene showing the same character: ${nextSceneText}. ${basePrompt}`;
-            parts.push({ text: finalText });
-            const p = prevRefUrl.split(',');
-            const m = p[0].match(/data:(.*?);base64/);
-            parts.push({
-              inlineData: { mimeType: m ? m[1] : 'image/png', data: p[1] || '' }
-            });
-          } else {
-            parts.push({ text: finalText });
-            if (state.moduleId === 'foto_produk' && state.productRefBase64) {
-              parts.push({
-                inlineData: { mimeType: state.productRefMime, data: state.productRefBase64 }
-              });
-            } else if (state.moduleId === 'mockup' && state.mockupDesignBase64) {
-              parts.push({
-                inlineData: { mimeType: state.mockupDesignMime, data: state.mockupDesignBase64 }
-              });
-            } else if (state.moduleId === 'img2art' && state.img2ArtBase64) {
-              parts.push({
-                inlineData: { mimeType: state.img2ArtMime, data: state.img2ArtBase64 }
-              });
-            } else if (state.localStyleBase64) {
-              parts.push({
-                inlineData: { mimeType: state.localStyleMime, data: state.localStyleBase64 }
-              });
+      // Parallel terbatas: maksimal 2 panggilan bersamaan
+      let nextIdx = 0;
+      let successCount = 0;
+      const worker = async () => {
+        while (nextIdx < totalToMake) {
+          const idx = nextIdx++;
+          try {
+            const url = await generateOneImage(ctx, idx);
+            successCount++;
+            if (continueFromCurrent) {
+              if (state.currentImgUrl) state.imgHistory.push(state.currentImgUrl);
+              state.currentImgUrl = url;
+              updateImageDimInfo(url);
+            } else {
+              const item = state.bulkItems[idx];
+              item.url = url;
+              item.status = 'done';
+              item.error = '';
+              state.currentImgUrl = url;
+              updateImageDimInfo(url);
+              renderBulkGallery();
             }
-          }
-
-          const payload = {
-            contents: [{ role: 'user', parts }],
-            generationConfig: {
-              responseModalities: ['IMAGE'],
-              imageConfig: { aspectRatio: ratio }
+          } catch (e) {
+            console.error('Generate error:', e);
+            if (continueFromCurrent) {
+              showToast(`❌ ${e.message || 'Gagal membuat gambar. Coba lagi ya!'}`);
+            } else {
+              const item = state.bulkItems[idx];
+              item.status = 'error';
+              item.error = e.message || 'Gagal dibuat. Coba tombol Ulang ya!';
+              item.selected = false;
+              renderBulkGallery();
             }
-          };
-
-          let res = null;
-          for (let attempt = 0; attempt < 3; attempt++) {
-            res = await fetch(apiUrl, {
-              method: 'POST',
-              headers: { 'Content-Type': 'application/json' },
-              body: JSON.stringify(payload)
-            });
-            if (res.ok) break;
-            await new Promise(r => setTimeout(r, 1000 * Math.pow(2, attempt)));
-          }
-          const data = await res.json();
-          const imgPart = data?.candidates?.[0]?.content?.parts?.find(p => p.inlineData?.data);
-          if (!imgPart) {
-            const errMsg = data?.error?.message || `Gambar #${idx + 1} gagal dibuat oleh AI.`;
-            if (errMsg.toLowerCase().includes('api key') || errMsg.toLowerCase().includes('permission')) {
+            if (/API Key/.test(e.message || '')) {
               document.getElementById('apiKeyModal')?.classList.remove('hidden');
             }
-            throw new Error(errMsg);
-          }
-
-          const mime = imgPart.inlineData.mimeType || 'image/png';
-          const dataUrl = `data:${mime};base64,${imgPart.inlineData.data}`;
-
-          if (totalToMake > 1) {
-            state.bulkItems.push({ url: dataUrl, selected: true });
-            state.currentImgUrl = dataUrl;
-            updateImageDimInfo(dataUrl);
-            renderBulkGallery();
-          } else {
-            if (continueFromCurrent && state.currentImgUrl) {
-              state.imgHistory.push(state.currentImgUrl);
-            } else {
-              state.imgHistory = [];
-            }
-            state.currentImgUrl = dataUrl;
-            updateImageDimInfo(dataUrl);
+          } finally {
+            finished++;
+            updateProgress();
           }
         }
-
-        loading.classList.add('hidden');
-        loading.classList.remove('flex');
-        previewBox.classList.remove('hidden');
-        if (continueFromCurrent) {
-          const inp = document.getElementById('nextSceneInput');
-          if (inp) inp.value = '';
-          showToast('🎬 Adegan berikutnya selesai dengan karakter sama!');
-        } else {
-          showToast(totalToMake > 1 ? `✨ ${totalToMake} gambar selesai dibuat!` : '✨ Gambar berhasil dibuat!');
-        }
-      } catch (err) {
-        console.error('Generate error:', err);
-        loading.classList.add('hidden');
-        loading.classList.remove('flex');
-        showToast(`❌ ${err?.message || 'Gagal membuat gambar. Coba lagi ya!'}`);
+      };
+      try {
+        await Promise.all([worker(), worker()]);
       } finally {
         state.isGenerating = false;
         btn.disabled = false;
         btnText.textContent = 'Buat Gambar Sekarang';
+        if (progressEl) progressEl.classList.add('hidden');
+        renderBulkGallery();
+      }
+
+      if (continueFromCurrent) {
+        if (successCount) {
+          const inp = document.getElementById('nextSceneInput');
+          if (inp) inp.value = '';
+          showToast('🎬 Adegan berikutnya selesai dengan karakter sama!');
+        }
+      } else if (successCount === totalToMake) {
+        showToast(totalToMake > 1 ? `✨ ${totalToMake} gambar selesai dibuat!` : '✨ Gambar berhasil dibuat!');
+      } else if (successCount > 0) {
+        showToast(`✨ ${successCount} dari ${totalToMake} gambar jadi. Yang gagal bisa dicoba lagi pakai tombol Ulang di kartunya.`);
+      } else {
+        showToast('❌ Semua gambar gagal dibuat. Cek pesan di kartunya ya!');
       }
     }
 
