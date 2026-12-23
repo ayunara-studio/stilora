@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Stilora — 445 Style, Satu Prompt, Jadi Gambar</title>
-<meta name="description" content="Stilora: pilih style favoritmu dari 445 style, tool menyusun prompt-nya, gambar jadi di Gemini kamu.">
+<title>Stilora Studio — Ubah Idemu Jadi Gaya &amp; Karya Favoritmu</title>
+<meta name="description" content="Stilora Studio: ubah idemu jadi gaya & karya favoritmu. 445 style, satu prompt, jadi gambar.">
 <link rel="icon" href="logo-stilora.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -146,6 +146,42 @@ input[type=file]{font-family:inherit;font-size:13.5px;color:var(--coklat)}
 .kartu.terpilih .centang{display:block}
 #statusMuat{text-align:center;padding:44px 16px;font-weight:700;color:#B49B82;line-height:1.7}
 
+/* modul */
+.modul-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+@media(min-width:640px){.modul-grid{grid-template-columns:repeat(4,1fr)}}
+.modul-grid button{font-family:inherit;font-weight:800;font-size:14px;cursor:pointer;color:var(--coklat-tua);
+  border:2px dashed var(--garis);border-radius:16px;padding:15px 8px;transition:all .15s;background:#FFF9F0}
+.modul-grid button:nth-child(4n+1){background:#FDECEF;border-color:#E8A9BC}
+.modul-grid button:nth-child(4n+2){background:#FBF3DC;border-color:#E3C98A}
+.modul-grid button:nth-child(4n+3){background:#EDF3E4;border-color:#B3C49C}
+.modul-grid button:nth-child(4n+4){background:#F1EAF7;border-color:#C4AEDD}
+.modul-grid button.aktif{background:var(--pink);border:2px solid var(--pink);color:#fff;box-shadow:0 6px 16px rgba(217,107,140,.38)}
+select{width:100%;font-family:inherit;font-size:15px;font-weight:700;color:var(--teks);background:#FFF9F0;
+  border:1.5px dashed var(--garis);border-radius:14px;padding:12px 14px;outline:none}
+select:focus{border-color:var(--pink)}
+/* hati favorit */
+.kartu .hati{position:absolute;top:8px;left:8px;z-index:3;width:30px;height:30px;border-radius:50%;
+  border:1.5px solid var(--garis);background:rgba(255,253,248,.94);cursor:pointer;font-size:16px;line-height:1;
+  color:#D8C3AC;box-shadow:0 3px 8px rgba(122,90,68,.18);transition:transform .12s}
+.kartu .hati:active{transform:scale(1.25)}
+.kartu .hati.favorit{color:var(--pink-tua);border-color:var(--pink)}
+/* tab hasil */
+.tab-hasil{display:flex;border:1.5px solid var(--garis);border-radius:14px 14px 0 0;overflow:hidden;margin-top:4px}
+.tab-hasil button{flex:1;font-family:inherit;font-weight:800;font-size:14.5px;cursor:pointer;border:none;
+  background:#FFF9F0;color:var(--coklat);padding:13px 8px;transition:all .15s}
+.tab-hasil button.aktif{background:var(--pink);color:#fff}
+.tab-isi{border:1.5px solid var(--garis);border-top:none;border-radius:0 0 14px 14px;padding:14px;background:#FFFDF8}
+.tab-isi #kotakPrompt{border:none;background:transparent;padding:2px;min-height:70px}
+#kotakSeo{font-size:14px;line-height:1.65;white-space:pre-wrap;word-break:break-word;min-height:70px;display:none}
+.btn-mustard{background:var(--mustard);color:#fff;border:2px solid var(--mustard);box-shadow:0 6px 16px rgba(227,180,92,.45)}
+/* locker */
+.locker-item{background:#FFF9F0;border:1.5px dashed var(--garis);border-radius:14px;padding:13px 15px;margin-bottom:10px}
+.locker-item .judul{font-weight:800;color:var(--coklat-tua);font-size:14.5px;line-height:1.4}
+.locker-item .meta{font-size:12.5px;color:#B49B82;font-weight:700;margin:3px 0 9px;line-height:1.5}
+.locker-item .aksi{display:flex;gap:8px;flex-wrap:wrap}
+.locker-item .aksi button{font-family:inherit;font-weight:800;font-size:13px;cursor:pointer;border-radius:999px;padding:8px 16px}
+.btn-muat{background:var(--sage);color:#fff;border:2px solid var(--sage)}
+.btn-hapus-locker{background:var(--kertas);color:#C0453E;border:1.5px solid #EFC4C0}
 footer{text-align:center;margin-top:44px;font-size:13px;color:#B49B82;line-height:1.7}
 footer .hati{color:var(--pink-tua)}
 #toast{position:fixed;left:50%;bottom:26px;transform:translateX(-50%) translateY(80px);
@@ -160,8 +196,9 @@ footer .hati{color:var(--pink-tua)}
 
   <header>
     <img class="logo" src="logo-stilora.png" alt="Logo Stilora">
-    <h1>Stilora<span class="titik">.</span></h1>
-    <p class="tagline">445 style, satu prompt, jadi gambar</p>
+    <h1>Stilora Studio <span class="titik">✨</span></h1>
+    <p class="tagline">Ubah idemu jadi gaya &amp; karya favoritmu</p>
+    <p class="tagline" style="font-size:14px;color:#B49B82;margin-top:2px">445 style, satu prompt, jadi gambar</p>
     <p class="sub">Pilih style favoritmu, tulis gambar yang kamu mau, Stilora menyusun prompt-nya. Tinggal salin ke Gemini kamu, atau generate langsung di sini pakai API Key kamu sendiri.</p>
     <div class="langkah">
       <span><b>1</b> Pilih style</span>
@@ -170,9 +207,16 @@ footer .hati{color:var(--pink-tua)}
     </div>
   </header>
 
+  <!-- ===== Panel pilih modul ===== -->
+  <section class="panel" id="panelModul">
+    <h2>Pilih Modul</h2>
+    <p class="ket">Modul menentukan jenis karya yang dibuat. Prompt-nya menyesuaikan otomatis.</p>
+    <div class="modul-grid" id="modulGrid"></div>
+  </section>
+
   <!-- ===== Panel buat gambar ===== -->
   <section class="panel" id="panelBuat">
-    <h2>Buat gambarmu</h2>
+    <h2>Tulis Ide</h2>
     <p class="ket">Pilih maksimal 3 style di bawah untuk di-mix, lalu lengkapi ini. Prompt-nya tersusun otomatis.</p>
 
     <label class="lbl">Style terpilih (maksimal 3)</label>
@@ -183,12 +227,20 @@ footer .hati{color:var(--pink-tua)}
 
     <label class="lbl">Rasio gambar</label>
     <div class="rasio" id="rasio">
-      <button type="button" data-rasio="1:1" class="aktif">1:1 Persegi</button>
-      <button type="button" data-rasio="4:5">4:5 Potret</button>
+      <button type="button" data-rasio="1:1" class="aktif">1:1 (Persegi / Microstock)</button>
+      <button type="button" data-rasio="4:5">4:5 (Potret / Feed)</button>
       <button type="button" data-rasio="3:4">3:4</button>
-      <button type="button" data-rasio="9:16">9:16 Story</button>
-      <button type="button" data-rasio="16:9">16:9 Lebar</button>
+      <button type="button" data-rasio="9:16">9:16 (Story / Reels)</button>
+      <button type="button" data-rasio="16:9">16:9 (Lebar / YouTube)</button>
     </div>
+
+    <label class="lbl" for="border">Gaya Tepi (Border)</label>
+    <select id="border">
+      <option value="bersih" selected>Tanpa Border Die-Cut (Bersih)</option>
+      <option value="putih">Border Putih Die-Cut</option>
+      <option value="pastel">Border Warna Pastel</option>
+      <option value="tanpa">Tanpa Border Sama Sekali</option>
+    </select>
 
     <label class="lbl" for="detail">Detail tambahan (boleh kosong)</label>
     <input type="text" id="detail" placeholder="Contoh: warna pastel lembut, cahaya sore, tanpa teks">
@@ -200,12 +252,23 @@ footer .hati{color:var(--pink-tua)}
     </div>
     <p class="petunjuk" id="petunjukRef" style="display:none">Foto referensi terpasang. Kalau kamu pakai mode prompt, lampirkan foto ini di Gemini bersama prompt-nya ya. Kalau generate langsung di sini, fotonya otomatis ikut terkirim.</p>
 
-    <label class="lbl">Prompt final kamu</label>
-    <div id="kotakPrompt">Pilih style dan tulis subjek dulu ya, prompt-nya akan muncul di sini.</div>
+    <label class="lbl">Generate &amp; Hasil</label>
+    <div class="tab-hasil" role="tablist">
+      <button type="button" id="tabPrompt" class="aktif">📝 Prompt (EN)</button>
+      <button type="button" id="tabSeo">🏷️ SEO &amp; Tags</button>
+    </div>
+    <div class="tab-isi">
+      <div id="kotakPrompt">Pilih style dan tulis subjek dulu ya, prompt-nya akan muncul di sini.</div>
+      <div id="kotakSeo">Judul, deskripsi, dan tags SEO akan muncul di sini setelah kamu memilih style / menulis subjek.</div>
+    </div>
 
     <div class="tombol-baris">
-      <button type="button" class="btn btn-tiket" id="btnSalin">Salin Prompt</button>
-      <a class="btn btn-sage" href="https://gemini.google.com" target="_blank" rel="noopener">Buka Gemini</a>
+      <button type="button" class="btn btn-sage" id="btnSalin">📋 Salin Prompt</button>
+      <button type="button" class="btn btn-sage" id="btnSalinSeo" style="display:none">📋 Salin SEO</button>
+      <a class="btn btn-garis" href="https://gemini.google.com" target="_blank" rel="noopener">Buka Gemini</a>
+    </div>
+    <div class="tombol-baris">
+      <button type="button" class="btn btn-mustard" id="btnLocker" style="flex:1;justify-content:center">⭐ Simpan Prompt &amp; Style ke Locker</button>
     </div>
     <p class="petunjuk"><b>Cara pakai mode gratis:</b> salin prompt di atas, buka Gemini, tempel prompt-nya, lalu kirim. Gambarnya jadi di akun Gemini kamu sendiri.</p>
   </section>
@@ -225,7 +288,7 @@ footer .hati{color:var(--pink-tua)}
     <p class="ket" style="margin-top:10px">Belum punya? <a class="tautan" href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">Ambil API Key gratis di Google AI Studio</a>, masuk dengan akun Google kamu, buat key, lalu tempel di sini.</p>
 
     <div class="tombol-baris">
-      <button type="button" class="btn btn-tiket" id="btnGenerate">Generate Gambar</button>
+      <button type="button" class="btn btn-tiket" id="btnGenerate" style="flex:1;justify-content:center;font-size:17px;padding:16px 24px">✨ Buat Gambar Sekarang →</button>
     </div>
     <p id="pesan" role="status"></p>
 
@@ -235,6 +298,13 @@ footer .hati{color:var(--pink-tua)}
         <a class="btn btn-sage" id="btnUnduh" href="#" download="stilora-hasil.png">Unduh Gambar</a>
       </div>
     </div>
+  </section>
+
+  <!-- ===== Locker ===== -->
+  <section class="panel" id="panelLocker">
+    <h2>⭐ Locker Kamu</h2>
+    <p class="ket">Prompt &amp; style yang kamu simpan ada di sini, tersimpan di HP/browser ini. Ketuk "Muat" untuk memakainya lagi.</p>
+    <div id="daftarLocker"></div>
   </section>
 
   <!-- ===== Pencarian & grid style ===== -->
@@ -269,6 +339,27 @@ let terpilih = [];           // array id style, maks 3
 let rasioAktif = "1:1";
 let fotoRefBase64 = null;    // {mime, data}
 let promptTerakhir = "";
+let seoTerakhir = "";
+let modulAktif = "Clipart Bulk";
+let borderAktif = "bersih";
+let favorit = new Set(JSON.parse(localStorage.getItem("stilora_favorit") || "[]"));
+
+const MODUL = {
+  "Clipart Bulk": "clipart illustration, ONE single isolated subject perfectly centered with balanced negative space inside the frame, NO grid, NO collage, NO sticker sheet, NO multiple subjects, clean plain background",
+  "Stiker Lucu": "cute die-cut sticker design, one adorable subject with a thick white sticker outline, glossy sticker finish, plain background, no sticker sheet, no multiple stickers",
+  "Worksheet": "children's printable activity worksheet page, clean black outlines, simple shapes with generous white space for coloring and tracing, ready to print on A4 paper, no filled colors in the activity areas",
+  "Pattern": "seamless repeating pattern, tileable in all directions with no visible seams, evenly distributed motifs, flat surface pattern design",
+  "Ilustrasi": "one complete full-scene illustration with a clear main subject and a simple matching background, cohesive storytelling composition",
+  "Foto Produk": "realistic professional product photography, studio lighting, sharp focus on the product, clean commercial backdrop, photorealistic details",
+  "Mockup": "realistic product mockup presentation, the design applied naturally on the product surface with realistic shadows and perspective, clean studio background",
+  "Image to Art": "transform the attached reference photo into artwork in the chosen style, keep the subject, pose and composition of the photo recognizable"
+};
+const BORDER = {
+  "bersih": "clean edges with no die-cut border",
+  "putih": "thick white die-cut border outline around the subject",
+  "pastel": "soft pastel colored border frame around the artwork",
+  "tanpa": "no border at all, artwork fills the whole frame edge to edge"
+};
 
 const $ = id => document.getElementById(id);
 const grid = $("grid"), statusMuat = $("statusMuat"), infoJumlah = $("infoJumlah");
@@ -295,7 +386,7 @@ async function muatData(){
 }
 
 function bangunKategori(){
-  const daftar = ["Semua", ...new Set(semuaStyle.map(s => s.kategori))];
+  const daftar = ["Semua", "♥ Favorit", ...new Set(semuaStyle.map(s => s.kategori))];
   const nav = $("kategori");
   nav.innerHTML = "";
   daftar.forEach(kat => {
@@ -314,15 +405,17 @@ function bangunKategori(){
 function styleTampil(){
   const q = kataCari.trim().toLowerCase();
   return semuaStyle.filter(s =>
-    (kategoriAktif === "Semua" || s.kategori === kategoriAktif) &&
+    (kategoriAktif === "Semua" || (kategoriAktif === "♥ Favorit" ? favorit.has(s.id) : s.kategori === kategoriAktif)) &&
     (!q || s.nama_style.toLowerCase().includes(q) || s.kategori.toLowerCase().includes(q))
   );
 }
 
 function renderGrid(){
   const tampil = styleTampil();
-  infoJumlah.textContent = "Menampilkan " + tampil.length + " dari " + semuaStyle.length + " style" +
-    (kategoriAktif !== "Semua" ? " · " + kategoriAktif : "");
+  infoJumlah.textContent = kategoriAktif === "♥ Favorit" && !tampil.length
+    ? "Belum ada style favorit. Ketuk ikon hati di kartu style untuk menyimpannya di sini."
+    : "Menampilkan " + tampil.length + " dari " + semuaStyle.length + " style" +
+      (kategoriAktif !== "Semua" ? " · " + kategoriAktif : "");
   grid.innerHTML = "";
   if(!tampil.length){
     grid.innerHTML = '<p style="grid-column:1/-1;text-align:center;padding:36px 12px;color:#B49B82;font-weight:700">Tidak ada style yang cocok. Coba kata kunci lain ya.</p>';
@@ -337,12 +430,20 @@ function renderGrid(){
     kartu.innerHTML =
       '<div class="tape" style="background:' + WARNA_TAPE[i % WARNA_TAPE.length] + '"></div>' +
       '<div class="centang">✓</div>' +
+      '<button type="button" class="hati' + (favorit.has(s.id) ? ' favorit' : '') + '" aria-label="Favorit ' + esc(s.nama_style) + '">' + (favorit.has(s.id) ? '♥' : '♡') + '</button>' +
       '<div class="bingkai"><img loading="lazy" alt="' + esc(s.nama_style) + '" src="' + esc(s.image_url) + '"></div>' +
       '<div class="nama">' + esc(s.nama_style) + '</div>' +
       '<div class="kat">' + esc(s.kategori) + '</div>';
     const img = kartu.querySelector("img");
     img.addEventListener("error", () => {
       img.parentNode.innerHTML = '<div class="placeholder">' + esc(s.nama_style) + '</div>';
+    });
+    kartu.querySelector(".hati").addEventListener("click", e => {
+      e.stopPropagation();
+      if(favorit.has(s.id)){ favorit.delete(s.id); toast("Dihapus dari favorit."); }
+      else{ favorit.add(s.id); toast("♥ " + s.nama_style + " masuk favorit."); }
+      localStorage.setItem("stilora_favorit", JSON.stringify([...favorit]));
+      renderGrid();
     });
     kartu.addEventListener("click", () => togglePilih(s.id));
     frag.appendChild(kartu);
@@ -400,10 +501,12 @@ function susunPrompt(){
   if(!styles.length && !subjek){
     promptTerakhir = "";
     $("kotakPrompt").textContent = "Pilih style dan tulis subjek dulu ya, prompt-nya akan muncul di sini.";
+    susunSeo(styles, subjek);
     return "";
   }
   const bagian = [];
   bagian.push("Create an image of " + (subjek || "a charming main subject"));
+  bagian.push(MODUL[modulAktif]);
   if(styles.length === 1){
     bagian.push("in the style of: " + styles[0].prompt_patokan_cover.replace(/,?\s*no text\.?$/i,""));
   }else if(styles.length > 1){
@@ -412,12 +515,141 @@ function susunPrompt(){
   }
   if(detail) bagian.push(detail);
   if(fotoRefBase64) bagian.push("use the attached reference photo as the main subject reference, keep the subject recognizable");
+  bagian.push(BORDER[borderAktif]);
   bagian.push(NAMA_RASIO[rasioAktif]);
-  bagian.push("one clear main subject, simple background that matches the style, soft and cohesive, high quality, no text, no watermark");
+  bagian.push("soft and cohesive, high quality, no text, no watermark");
   promptTerakhir = bagian.join(", ") + ".";
   $("kotakPrompt").textContent = promptTerakhir;
+  susunSeo(styles, subjek);
   return promptTerakhir;
 }
+
+/* ---------- SEO & Tags ---------- */
+function susunSeo(styles, subjek){
+  if(!styles.length && !subjek){
+    seoTerakhir = "";
+    $("kotakSeo").textContent = "Judul, deskripsi, dan tags SEO akan muncul di sini setelah kamu memilih style / menulis subjek.";
+    return;
+  }
+  const namaStyle = styles.map(s => s.nama_style);
+  const subjekEn = subjek || "cute illustration";
+  const judul = (subjekEn + (namaStyle.length ? " — " + namaStyle.join(" x ") : "") + " | " + modulAktif)
+    .replace(/\s+/g, " ").slice(0, 110);
+  const deskripsi = "A " + modulAktif.toLowerCase() + " artwork of " + subjekEn +
+    (namaStyle.length ? " in " + namaStyle.join(" and ") + " style" : "") +
+    ". Perfect for microstock, printables, stickers, social media content and digital products. High quality, clean composition, ready to use.";
+  const kataSubjek = subjekEn.toLowerCase().replace(/[^a-z0-9 ]/g, " ").split(/\s+/).filter(k => k.length > 2);
+  const tags = [...new Set([
+    ...kataSubjek.slice(0, 5),
+    ...namaStyle.map(n => n.toLowerCase()),
+    modulAktif.toLowerCase(),
+    "cute illustration", "pastel art", "kawaii", "digital art", "clipart",
+    "printable", "microstock", "sticker design", "children book", "whimsical",
+    "aesthetic", "hand drawn", "storybook"
+  ])].slice(0, 15);
+  seoTerakhir = "Title: " + judul + "\n\nDescription: " + deskripsi + "\n\nTags (" + tags.length + "): " + tags.join(", ");
+  $("kotakSeo").textContent = seoTerakhir;
+}
+function salinTeks(teks, pesanSukses){
+  if(!teks){ toast("Belum ada yang bisa disalin — pilih style / tulis subjek dulu ya."); return; }
+  const cadangan = () => {
+    const ta = document.createElement("textarea");
+    ta.value = teks; document.body.appendChild(ta); ta.select();
+    try{ document.execCommand("copy"); toast(pesanSukses); }
+    catch(_){ toast("Gagal menyalin otomatis — salin manual dari kotaknya ya."); }
+    ta.remove();
+  };
+  if(navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText(teks).then(() => toast(pesanSukses)).catch(cadangan);
+  }else cadangan();
+}
+$("btnSalinSeo").addEventListener("click", () => { susunPrompt(); salinTeks(seoTerakhir, "SEO & tags tersalin."); });
+function gantiTab(seo){
+  $("tabPrompt").classList.toggle("aktif", !seo);
+  $("tabSeo").classList.toggle("aktif", seo);
+  $("kotakPrompt").style.display = seo ? "none" : "block";
+  $("kotakSeo").style.display = seo ? "block" : "none";
+  $("btnSalin").style.display = seo ? "none" : "";
+  $("btnSalinSeo").style.display = seo ? "" : "none";
+}
+$("tabPrompt").addEventListener("click", () => gantiTab(false));
+$("tabSeo").addEventListener("click", () => { susunPrompt(); gantiTab(true); });
+
+/* ---------- Modul & border ---------- */
+function bangunModul(){
+  const wadah = $("modulGrid");
+  wadah.innerHTML = "";
+  Object.keys(MODUL).forEach(nama => {
+    const b = document.createElement("button");
+    b.type = "button"; b.textContent = nama;
+    if(nama === modulAktif) b.classList.add("aktif");
+    b.addEventListener("click", () => {
+      modulAktif = nama;
+      wadah.querySelectorAll("button").forEach(x => x.classList.toggle("aktif", x.textContent === nama));
+      susunPrompt();
+    });
+    wadah.appendChild(b);
+  });
+}
+$("border").addEventListener("change", e => { borderAktif = e.target.value; susunPrompt(); });
+
+/* ---------- Locker ---------- */
+const KUNCI_LOCKER = "stilora_locker";
+function bacaLocker(){ try{ return JSON.parse(localStorage.getItem(KUNCI_LOCKER) || "[]"); }catch(_){ return []; } }
+function renderLocker(){
+  const daftar = bacaLocker();
+  const wadah = $("daftarLocker");
+  if(!daftar.length){
+    wadah.innerHTML = '<p style="font-size:13.5px;color:#B49B82;font-style:italic">Locker masih kosong. Simpan prompt &amp; style favoritmu pakai tombol kuning di atas ya.</p>';
+    return;
+  }
+  wadah.innerHTML = "";
+  daftar.forEach((item, i) => {
+    const div = document.createElement("div");
+    div.className = "locker-item";
+    div.innerHTML = '<div class="judul">' + esc(item.subjek || "(tanpa subjek)") + '</div>' +
+      '<div class="meta">' + esc(item.modul) + ' · ' + esc(item.rasio) +
+      (item.namaStyles && item.namaStyles.length ? ' · ' + esc(item.namaStyles.join(" + ")) : '') + '</div>' +
+      '<div class="aksi"><button type="button" class="btn-muat">Muat</button>' +
+      '<button type="button" class="btn-hapus-locker">Hapus</button></div>';
+    div.querySelector(".btn-muat").addEventListener("click", () => muatDariLocker(item));
+    div.querySelector(".btn-hapus-locker").addEventListener("click", () => {
+      const d = bacaLocker(); d.splice(i, 1);
+      localStorage.setItem(KUNCI_LOCKER, JSON.stringify(d));
+      renderLocker(); toast("Dihapus dari locker.");
+    });
+    wadah.appendChild(div);
+  });
+}
+function muatDariLocker(item){
+  $("subjek").value = item.subjek || "";
+  $("detail").value = item.detail || "";
+  modulAktif = MODUL[item.modul] ? item.modul : modulAktif;
+  borderAktif = BORDER[item.border] ? item.border : "bersih";
+  $("border").value = borderAktif;
+  rasioAktif = item.rasio || "1:1";
+  terpilih = (item.styleIds || []).filter(id => semuaStyle.some(s => s.id === id)).slice(0, 3);
+  bangunModul();
+  $("rasio").querySelectorAll("button").forEach(x => x.classList.toggle("aktif", x.dataset.rasio === rasioAktif));
+  renderChip(); renderGrid(); susunPrompt();
+  $("panelBuat").scrollIntoView({ behavior: "smooth" });
+  toast("Dimuat dari locker. Tinggal salin / generate ya.");
+}
+$("btnLocker").addEventListener("click", () => {
+  const prompt = susunPrompt();
+  if(!prompt){ toast("Pilih style atau tulis subjek dulu ya sebelum disimpan."); return; }
+  const styles = terpilih.map(id => semuaStyle.find(s => s.id === id)).filter(Boolean);
+  const daftar = bacaLocker();
+  daftar.unshift({
+    subjek: $("subjek").value.trim(), detail: $("detail").value.trim(),
+    modul: modulAktif, border: borderAktif, rasio: rasioAktif,
+    styleIds: [...terpilih], namaStyles: styles.map(s => s.nama_style),
+    prompt: prompt, waktu: Date.now()
+  });
+  localStorage.setItem(KUNCI_LOCKER, JSON.stringify(daftar.slice(0, 50)));
+  renderLocker();
+  toast("⭐ Tersimpan di locker.");
+});
 
 /* ---------- Salin prompt ---------- */
 $("btnSalin").addEventListener("click", async () => {
@@ -562,13 +794,15 @@ $("btnGenerate").addEventListener("click", async () => {
     pesanGenerate("Koneksi ke Google gagal. Cek internet kamu lalu coba lagi ya.", "error");
   }finally{
     btn.disabled = false;
-    btn.textContent = "Generate Gambar";
+    btn.textContent = "✨ Buat Gambar Sekarang →";
   }
 });
 
 /* ---------- Mulai ---------- */
 perbaruiStatusKey();
+bangunModul();
 renderChip();
+renderLocker();
 muatData();
 </script>
 </body>
