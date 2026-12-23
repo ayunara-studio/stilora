@@ -1,809 +1,2015 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Stilora Studio — Ubah Idemu Jadi Gaya &amp; Karya Favoritmu</title>
-<meta name="description" content="Stilora Studio: ubah idemu jadi gaya & karya favoritmu. 445 style, satu prompt, jadi gambar.">
-<link rel="icon" href="logo-stilora.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,600&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
-<style>
-:root{
-  --krem:#FBF4E8; --kertas:#FFFDF8; --pink:#E58AA5; --pink-tua:#D96B8C; --pink-muda:#F9DCE4;
-  --sage:#9DB48C; --sage-muda:#E4EBD9; --mustard:#E3B45C; --mustard-muda:#F7E8C8;
-  --coklat:#7A5A44; --coklat-tua:#5C4230; --teks:#5A4636; --garis:#EBDCC8;
-}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{
-  font-family:'Nunito',system-ui,sans-serif;color:var(--teks);min-height:100vh;
-  background-color:var(--krem);
-  background-image:radial-gradient(#EAD9BE 1.2px,transparent 1.3px);
-  background-size:22px 22px;
-}
-.wrap{max-width:1080px;margin:0 auto;padding:20px 16px 90px}
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stilora Studio — Visual, Printable &amp; Mockup AI Studio</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Pacifico (Curly Brand), Fraunces (Retro Serif), Nunito (Soft UI) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Nunito:wght@500;600;700;800;900&family=Pacifico&display=swap" rel="stylesheet" />
+  <!-- jsPDF untuk export PDF -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <!-- JSZip untuk export semua clipart jadi 1 file ZIP -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
 
-/* ---------- Header ---------- */
-header{text-align:center;padding:26px 0 8px}
-header img.logo{width:132px;height:132px;object-fit:contain;filter:drop-shadow(0 6px 14px rgba(217,107,140,.25))}
-h1{font-family:'Fraunces',serif;font-size:clamp(44px,9vw,68px);font-weight:700;color:var(--coklat-tua);letter-spacing:.5px;line-height:1.05}
-h1 .titik{color:var(--pink-tua)}
-.tagline{font-size:clamp(15px,3.6vw,19px);font-weight:700;color:var(--pink-tua);margin-top:6px}
-.sub{max-width:560px;margin:10px auto 0;font-size:14.5px;line-height:1.6;color:#8A715C}
-.langkah{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:18px 0 6px}
-.langkah span{background:var(--kertas);border:1.5px dashed var(--pink);color:var(--coklat-tua);
-  padding:7px 14px;border-radius:999px;font-size:13px;font-weight:800}
-.langkah b{color:var(--pink-tua)}
+  <style>
+    :root {
+      --cream: #FBF3E7;
+      --cream-card: #FFFDF9;
+      --brown: #5C443B;
+      --brown-soft: #8C6D60;
+      --pink: #EAA5A8;
+      --pink-dark: #D9858A;
+      --sage: #C5D1B9;
+      --mustard: #F2D28B;
+      --border-soft: #E5D4C3;
+    }
 
-/* ---------- Panel ---------- */
-.panel{background:var(--kertas);border:1.5px solid var(--garis);border-radius:22px;
-  padding:20px;margin:20px 0;box-shadow:0 8px 24px rgba(122,90,68,.08);position:relative}
-.panel::before{content:"";position:absolute;top:-11px;left:50%;transform:translateX(-50%) rotate(-2deg);
-  width:110px;height:22px;background:rgba(249,220,228,.85);border-left:2px dashed rgba(217,107,140,.35);
-  border-right:2px dashed rgba(217,107,140,.35);border-radius:3px}
-.panel h2{font-family:'Fraunces',serif;font-size:23px;color:var(--coklat-tua);margin-bottom:4px}
-.panel .ket{font-size:13.5px;color:#8A715C;line-height:1.55;margin-bottom:14px}
-label.lbl{display:block;font-size:13px;font-weight:800;color:var(--coklat);margin:14px 0 7px}
-input[type=text],input[type=password],textarea{
-  width:100%;font-family:inherit;font-size:15px;color:var(--teks);background:#FFF9F0;
-  border:1.5px solid var(--garis);border-radius:14px;padding:12px 14px;outline:none;transition:border-color .15s}
-input[type=text]:focus,input[type=password]:focus,textarea:focus{border-color:var(--pink)}
-textarea{resize:vertical;min-height:64px;line-height:1.55}
+    body {
+      font-family: 'Nunito', sans-serif;
+      background-color: var(--cream);
+      background-image: radial-gradient(rgba(168, 117, 94, 0.14) 1.2px, transparent 1.2px);
+      background-size: 20px 20px;
+      color: var(--brown);
+    }
 
-/* rasio */
-.rasio{display:flex;gap:8px;flex-wrap:wrap}
-.rasio button{font-family:inherit;font-weight:800;font-size:14px;cursor:pointer;
-  background:#FFF9F0;color:var(--coklat);border:1.5px solid var(--garis);
-  border-radius:999px;padding:9px 18px;transition:all .15s}
-.rasio button.aktif{background:var(--pink);border-color:var(--pink);color:#fff;
-  box-shadow:0 4px 12px rgba(217,107,140,.35)}
+    .font-brand {
+      font-family: 'Pacifico', cursive;
+    }
 
-/* chip terpilih */
-#chipTerpilih{display:flex;gap:8px;flex-wrap:wrap;margin-top:4px}
-#chipTerpilih .kosong{font-size:13.5px;color:#B49B82;font-style:italic}
-.chip-pilih{display:inline-flex;align-items:center;gap:7px;background:var(--pink-muda);
-  border:1.5px solid var(--pink);color:var(--coklat-tua);font-weight:800;font-size:13px;
-  padding:6px 8px 6px 13px;border-radius:999px}
-.chip-pilih button{border:none;background:var(--pink-tua);color:#fff;width:20px;height:20px;
-  border-radius:50%;cursor:pointer;font-size:12px;line-height:1;font-weight:800}
+    .font-serif-retro {
+      font-family: 'Fraunces', serif;
+    }
 
-/* prompt */
-#kotakPrompt{background:#FFF9F0;border:1.5px dashed var(--mustard);border-radius:14px;
-  padding:14px;font-size:14px;line-height:1.65;white-space:pre-wrap;word-break:break-word;min-height:78px}
-.tombol-baris{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
-.btn{font-family:inherit;font-weight:800;font-size:15px;cursor:pointer;text-decoration:none;
-  display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:13px 24px;transition:transform .12s,box-shadow .12s}
-.btn:active{transform:scale(.97)}
-.btn-tiket{background:var(--pink-tua);color:#fff;border:2px dashed rgba(255,255,255,.75);
-  outline:3px solid var(--pink-tua);box-shadow:0 8px 20px rgba(217,107,140,.4)}
-.btn-sage{background:var(--sage);color:#fff;border:2px solid var(--sage);box-shadow:0 6px 16px rgba(157,180,140,.45)}
-.btn-garis{background:var(--kertas);color:var(--coklat-tua);border:1.5px solid var(--garis)}
-.btn[disabled]{opacity:.55;cursor:wait}
-.petunjuk{font-size:13px;color:#8A715C;line-height:1.6;margin-top:12px;
-  background:var(--sage-muda);border-radius:12px;padding:11px 14px}
+    /* Polaroid arch card & washi tape */
+    .polaroid-card {
+      background: var(--cream-card);
+      border: 2px solid var(--border-soft);
+      border-radius: 18px;
+      box-shadow: 0 4px 12px rgba(92, 68, 59, 0.08);
+      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+    }
+    .polaroid-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 18px rgba(92, 68, 59, 0.12);
+    }
+    .polaroid-card.selected {
+      border-color: var(--pink-dark);
+      box-shadow: 0 0 0 3px rgba(234, 165, 168, 0.35), 0 8px 18px rgba(92, 68, 59, 0.12);
+    }
+    .polaroid-arch {
+      border-radius: 999px 999px 12px 12px;
+      overflow: hidden;
+    }
+    .washi-tape {
+      position: absolute;
+      top: -9px;
+      left: 50%;
+      width: 54px;
+      height: 16px;
+      transform: translateX(-50%) rotate(-5deg);
+      opacity: 0.85;
+      border-radius: 2px;
+      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08);
+      z-index: 5;
+      pointer-events: none;
+    }
 
-/* api key */
-.api-baris{display:flex;gap:9px;flex-wrap:wrap}
-.api-baris input{flex:1;min-width:200px}
-.api-status{font-size:13px;font-weight:800;margin-top:10px}
-.api-status.ok{color:#6E8B57}.api-status.belum{color:#B49B82}
-a.tautan{color:var(--pink-tua);font-weight:800}
+    /* Pink ticket button */
+    .ticket-btn {
+      position: relative;
+      background: linear-gradient(180deg, #F3B6B9 0%, #EAA5A8 100%);
+      border: 2px solid #D9858A;
+      border-radius: 16px;
+      box-shadow: 0 5px 0 #C9767B, 0 8px 18px rgba(168, 117, 94, 0.22);
+      transition: transform 0.12s ease, box-shadow 0.12s ease;
+    }
+    .ticket-btn:active {
+      transform: translateY(3px);
+      box-shadow: 0 2px 0 #C9767B, 0 4px 10px rgba(168, 117, 94, 0.18);
+    }
+    .ticket-inner {
+      border: 1.5px dashed rgba(255, 255, 255, 0.85);
+      border-radius: 11px;
+    }
 
-/* hasil generate */
-#hasilWrap{display:none;margin-top:16px;text-align:center}
-#hasilWrap img{max-width:100%;max-height:560px;border-radius:18px;border:6px solid #fff;
-  box-shadow:0 12px 30px rgba(122,90,68,.22)}
-#pesan{font-size:14px;font-weight:700;margin-top:12px;line-height:1.55}
-#pesan.error{color:#C0453E}#pesan.sukses{color:#6E8B57}
-.spinner{display:inline-block;width:16px;height:16px;border:3px solid rgba(255,255,255,.45);
-  border-top-color:#fff;border-radius:50%;animation:putar .7s linear infinite;vertical-align:-3px}
-@keyframes putar{to{transform:rotate(360deg)}}
+    /* Hide scrollbar for category chips */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
 
-/* upload referensi */
-.upload-baris{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:6px}
-.upload-baris img{width:56px;height:56px;object-fit:cover;border-radius:12px;border:3px solid #fff;
-  box-shadow:0 4px 10px rgba(122,90,68,.2);display:none}
-input[type=file]{font-family:inherit;font-size:13.5px;color:var(--coklat)}
+    /* Soft checkerboard preview for transparent BG */
+    .checker-bg {
+      background-image:
+        linear-gradient(45deg, #f2ece4 25%, transparent 25%),
+        linear-gradient(-45deg, #f2ece4 25%, transparent 25%),
+        linear-gradient(45deg, transparent 75%, #f2ece4 75%),
+        linear-gradient(-45deg, transparent 75%, #f2ece4 75%);
+      background-size: 16px 16px;
+      background-position: 0 0, 0 8px, 8px -8px, -8px 0px;
+    }
 
-/* ---------- Pencarian & kategori ---------- */
-.cari{position:relative;margin:26px 0 14px}
-.cari input{width:100%;font-family:inherit;font-size:16px;color:var(--teks);background:var(--kertas);
-  border:1.5px solid var(--garis);border-radius:999px;padding:15px 20px 15px 48px;outline:none;
-  box-shadow:0 6px 18px rgba(122,90,68,.07)}
-.cari input:focus{border-color:var(--pink)}
-.cari .ikon{position:absolute;left:18px;top:50%;transform:translateY(-50%);font-size:18px}
-#kategori{display:flex;gap:8px;overflow-x:auto;padding:4px 2px 12px;scrollbar-width:none}
-#kategori::-webkit-scrollbar{display:none}
-#kategori button{flex:0 0 auto;font-family:inherit;font-weight:800;font-size:13.5px;cursor:pointer;
-  background:var(--kertas);color:var(--coklat);border:1.5px solid var(--garis);
-  border-radius:999px;padding:9px 16px;transition:all .15s;white-space:nowrap}
-#kategori button.aktif{background:var(--pink);border-color:var(--pink);color:#fff;
-  box-shadow:0 4px 12px rgba(217,107,140,.35)}
-#infoJumlah{font-size:13px;font-weight:700;color:#B49B82;margin:2px 2px 14px}
+    /* Toast */
+    #toast {
+      transition: opacity 0.25s ease, transform 0.25s ease;
+    }
 
-/* ---------- Grid kartu ---------- */
-#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(158px,1fr));gap:16px}
-@media(max-width:480px){#grid{grid-template-columns:repeat(2,1fr);gap:12px}}
-.kartu{background:var(--kertas);border:1.5px solid var(--garis);border-radius:18px;
-  padding:10px 10px 12px;cursor:pointer;position:relative;text-align:center;
-  box-shadow:0 5px 14px rgba(122,90,68,.07);transition:transform .15s,border-color .15s,box-shadow .15s}
-.kartu:hover{transform:translateY(-3px) rotate(-.4deg)}
-.kartu.terpilih{border:2.5px solid var(--pink-tua);box-shadow:0 10px 24px rgba(217,107,140,.32)}
-.kartu .tape{position:absolute;top:-9px;left:50%;transform:translateX(-50%) rotate(-3deg);
-  width:64px;height:18px;border-radius:3px;z-index:2;opacity:.9;
-  border-left:2px dashed rgba(255,255,255,.6);border-right:2px dashed rgba(255,255,255,.6)}
-.kartu .bingkai{border-radius:90px 90px 14px 14px;overflow:hidden;background:var(--pink-muda);
-  aspect-ratio:1/1.08;display:flex;align-items:center;justify-content:center;position:relative}
-.kartu .bingkai img{width:100%;height:100%;object-fit:cover;display:block}
-.kartu .placeholder{padding:16px;font-family:'Fraunces',serif;font-size:15px;color:var(--coklat);line-height:1.4}
-.kartu .nama{font-weight:800;font-size:13.5px;color:var(--coklat-tua);margin-top:10px;line-height:1.35}
-.kartu .kat{font-size:11px;font-weight:700;color:#B49B82;margin-top:3px;line-height:1.35}
-.kartu .centang{position:absolute;top:8px;right:8px;z-index:3;width:27px;height:27px;border-radius:50%;
-  background:var(--pink-tua);color:#fff;font-weight:800;font-size:15px;line-height:27px;
-  box-shadow:0 4px 10px rgba(217,107,140,.5);display:none}
-.kartu.terpilih .centang{display:block}
-#statusMuat{text-align:center;padding:44px 16px;font-weight:700;color:#B49B82;line-height:1.7}
+    /* Animated cute shapes for modules */
+    @keyframes pillFloat {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-2.5px); }
+    }
+    @keyframes pillBounce {
+      0% { transform: scale(0.96); }
+      55% { transform: scale(1.03); }
+      100% { transform: scale(1); }
+    }
+    @keyframes glowBulb {
+      0%, 100% { filter: drop-shadow(0 0 3px rgba(242, 210, 139, 0.55)); }
+      50% { filter: drop-shadow(0 0 7px rgba(242, 210, 139, 0.95)); }
+    }
+    .mod-pill {
+      border-radius: 16px;
+      animation: pillFloat 3.4s ease-in-out infinite;
+      transition: transform 0.18s ease, box-shadow 0.18s ease, background-color 0.2s ease, border-color 0.2s ease;
+    }
+    .mod-pill:hover {
+      animation-play-state: paused;
+      transform: translateY(-2px) scale(1.03);
+      box-shadow: 0 5px 12px rgba(92, 68, 59, 0.1);
+    }
+    .mod-pill:active {
+      transform: scale(0.95);
+    }
+    .mod-pill-active {
+      animation: pillBounce 0.3s ease, pillFloat 3s ease-in-out infinite;
+    }
+    .bulb-glow {
+      animation: glowBulb 2.8s ease-in-out infinite;
+    }
 
-/* modul */
-.modul-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
-@media(min-width:640px){.modul-grid{grid-template-columns:repeat(4,1fr)}}
-.modul-grid button{font-family:inherit;font-weight:800;font-size:14px;cursor:pointer;color:var(--coklat-tua);
-  border:2px dashed var(--garis);border-radius:16px;padding:15px 8px;transition:all .15s;background:#FFF9F0}
-.modul-grid button:nth-child(4n+1){background:#FDECEF;border-color:#E8A9BC}
-.modul-grid button:nth-child(4n+2){background:#FBF3DC;border-color:#E3C98A}
-.modul-grid button:nth-child(4n+3){background:#EDF3E4;border-color:#B3C49C}
-.modul-grid button:nth-child(4n+4){background:#F1EAF7;border-color:#C4AEDD}
-.modul-grid button.aktif{background:var(--pink);border:2px solid var(--pink);color:#fff;box-shadow:0 6px 16px rgba(217,107,140,.38)}
-select{width:100%;font-family:inherit;font-size:15px;font-weight:700;color:var(--teks);background:#FFF9F0;
-  border:1.5px dashed var(--garis);border-radius:14px;padding:12px 14px;outline:none}
-select:focus{border-color:var(--pink)}
-/* hati favorit */
-.kartu .hati{position:absolute;top:8px;left:8px;z-index:3;width:30px;height:30px;border-radius:50%;
-  border:1.5px solid var(--garis);background:rgba(255,253,248,.94);cursor:pointer;font-size:16px;line-height:1;
-  color:#D8C3AC;box-shadow:0 3px 8px rgba(122,90,68,.18);transition:transform .12s}
-.kartu .hati:active{transform:scale(1.25)}
-.kartu .hati.favorit{color:var(--pink-tua);border-color:var(--pink)}
-/* tab hasil */
-.tab-hasil{display:flex;border:1.5px solid var(--garis);border-radius:14px 14px 0 0;overflow:hidden;margin-top:4px}
-.tab-hasil button{flex:1;font-family:inherit;font-weight:800;font-size:14.5px;cursor:pointer;border:none;
-  background:#FFF9F0;color:var(--coklat);padding:13px 8px;transition:all .15s}
-.tab-hasil button.aktif{background:var(--pink);color:#fff}
-.tab-isi{border:1.5px solid var(--garis);border-top:none;border-radius:0 0 14px 14px;padding:14px;background:#FFFDF8}
-.tab-isi #kotakPrompt{border:none;background:transparent;padding:2px;min-height:70px}
-#kotakSeo{font-size:14px;line-height:1.65;white-space:pre-wrap;word-break:break-word;min-height:70px;display:none}
-.btn-mustard{background:var(--mustard);color:#fff;border:2px solid var(--mustard);box-shadow:0 6px 16px rgba(227,180,92,.45)}
-/* locker */
-.locker-item{background:#FFF9F0;border:1.5px dashed var(--garis);border-radius:14px;padding:13px 15px;margin-bottom:10px}
-.locker-item .judul{font-weight:800;color:var(--coklat-tua);font-size:14.5px;line-height:1.4}
-.locker-item .meta{font-size:12.5px;color:#B49B82;font-weight:700;margin:3px 0 9px;line-height:1.5}
-.locker-item .aksi{display:flex;gap:8px;flex-wrap:wrap}
-.locker-item .aksi button{font-family:inherit;font-weight:800;font-size:13px;cursor:pointer;border-radius:999px;padding:8px 16px}
-.btn-muat{background:var(--sage);color:#fff;border:2px solid var(--sage)}
-.btn-hapus-locker{background:var(--kertas);color:#C0453E;border:1.5px solid #EFC4C0}
-footer{text-align:center;margin-top:44px;font-size:13px;color:#B49B82;line-height:1.7}
-footer .hati{color:var(--pink-tua)}
-#toast{position:fixed;left:50%;bottom:26px;transform:translateX(-50%) translateY(80px);
-  background:var(--coklat-tua);color:#FFF6EA;font-weight:800;font-size:14px;
-  padding:13px 22px;border-radius:999px;box-shadow:0 12px 28px rgba(0,0,0,.25);
-  transition:transform .3s;z-index:50;max-width:92vw;text-align:center}
-#toast.tampil{transform:translateX(-50%) translateY(0)}
-</style>
+    /* Section washi tape label */
+    .section-tape {
+      position: absolute;
+      top: -13px;
+      left: 50%;
+      transform: translateX(-50%) rotate(-1.5deg);
+      padding: 4px 18px;
+      border-radius: 3px;
+      box-shadow: 0 2px 5px rgba(92, 68, 59, 0.12);
+      border-left: 2px dashed rgba(255, 255, 255, 0.7);
+      border-right: 2px dashed rgba(255, 255, 255, 0.7);
+      white-space: nowrap;
+      z-index: 10;
+    }
+    .section-tape.tilt-right {
+      transform: translateX(-50%) rotate(1.5deg);
+    }
+  </style>
 </head>
-<body>
-<div class="wrap">
+<body class="min-h-screen pb-10">
 
-  <header>
-    <img class="logo" src="logo-stilora.png" alt="Logo Stilora">
-    <h1>Stilora Studio <span class="titik">✨</span></h1>
-    <p class="tagline">Ubah idemu jadi gaya &amp; karya favoritmu</p>
-    <p class="tagline" style="font-size:14px;color:#B49B82;margin-top:2px">445 style, satu prompt, jadi gambar</p>
-    <p class="sub">Pilih style favoritmu, tulis gambar yang kamu mau, Stilora menyusun prompt-nya. Tinggal salin ke Gemini kamu, atau generate langsung di sini pakai API Key kamu sendiri.</p>
-    <div class="langkah">
-      <span><b>1</b> Pilih style</span>
-      <span><b>2</b> Tulis subjek</span>
-      <span><b>3</b> Salin / generate</span>
+  <!-- Header -->
+  <header class="sticky top-0 z-30 bg-[#FBF3E7]/95 backdrop-blur border-b-2 border-[#E5D4C3] px-4 py-3">
+    <div class="max-w-2xl mx-auto flex items-center justify-between gap-2">
+      <div class="flex items-center gap-3 min-w-0">
+        <div class="w-11 h-11 rounded-full bg-[#FFF7DF] border-2 border-[#E5D4C3] flex items-center justify-center shadow-sm shrink-0">
+          <!-- Aesthetic Lightbulb SVG -->
+          <svg class="w-7 h-7 bulb-glow" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Bohlam Estetik">
+            <!-- Rays -->
+            <path d="M18 2.5V5.5" stroke="#D9A84E" stroke-width="2" stroke-linecap="round"/>
+            <path d="M6.5 9.5L8.7 11.7" stroke="#E5B96B" stroke-width="2" stroke-linecap="round"/>
+            <path d="M29.5 9.5L27.3 11.7" stroke="#E5B96B" stroke-width="2" stroke-linecap="round"/>
+            <path d="M4 18H6.8" stroke="#F2D28B" stroke-width="2" stroke-linecap="round"/>
+            <path d="M32 18H29.2" stroke="#F2D28B" stroke-width="2" stroke-linecap="round"/>
+            <!-- Bulb Glass -->
+            <path d="M18 7.5C12.75 7.5 8.5 11.65 8.5 16.8C8.5 20.15 10.3 22.9 12.6 24.75C13.3 25.3 13.7 26.15 13.7 27.05V27.6H22.3V27.05C22.3 26.15 22.7 25.3 23.4 24.75C25.7 22.9 27.5 20.15 27.5 16.8C27.5 11.65 23.25 7.5 18 7.5Z" fill="#FFEAA7" stroke="#A8755E" stroke-width="2" stroke-linejoin="round"/>
+            <!-- Soft Highlight -->
+            <path d="M12.5 15C12.5 12.5 14.3 10.8 16.4 10.4" stroke="#FFFDF9" stroke-width="2" stroke-linecap="round"/>
+            <!-- Cute Filament -->
+            <path d="M15.4 22.2V18.8C15.4 17.5 16.3 16.6 18 18.2C19.7 16.6 20.6 17.5 20.6 18.8V22.2" stroke="#C9767B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            <!-- Base -->
+            <rect x="13.8" y="27.2" width="8.4" height="3.2" rx="1.6" fill="#E5D4C3" stroke="#A8755E" stroke-width="1.8"/>
+            <path d="M15.4 30.6H20.6C20.6 32.1 19.45 33.2 18 33.2C16.55 33.2 15.4 32.1 15.4 30.6Z" fill="#C5D1B9" stroke="#A8755E" stroke-width="1.8"/>
+          </svg>
+        </div>
+        <div class="min-w-0">
+          <div class="flex items-center gap-1.5">
+            <h1 class="font-brand text-2xl sm:text-3xl font-normal text-[#A8755E] leading-none tracking-wide">Stilora Studio</h1>
+            <span class="text-sm leading-none">✨</span>
+          </div>
+          <p class="text-[11px] font-bold text-[#8C6D60] mt-0.5 truncate">Ubah idemu jadi gaya &amp; karya favoritmu</p>
+        </div>
+      </div>
+      <!-- Tombol API Key -->
+      <button id="openApiKeyBtn" class="px-3 py-1.5 rounded-full bg-[#FFFDF9] border-2 border-[#E5D4C3] text-[11px] font-extrabold text-[#6B5046] hover:bg-[#F8EFE2] transition flex items-center gap-1 shrink-0 cursor-pointer shadow-sm">
+        <span id="apiKeyBtnIcon">🔑</span>
+        <span id="apiKeyBtnText" class="hidden sm:inline">API Key</span>
+      </button>
     </div>
   </header>
 
-  <!-- ===== Panel pilih modul ===== -->
-  <section class="panel" id="panelModul">
-    <h2>Pilih Modul</h2>
-    <p class="ket">Modul menentukan jenis karya yang dibuat. Prompt-nya menyesuaikan otomatis.</p>
-    <div class="modul-grid" id="modulGrid"></div>
-  </section>
+  <main class="max-w-2xl mx-auto px-4 pt-7 space-y-8">
 
-  <!-- ===== Panel buat gambar ===== -->
-  <section class="panel" id="panelBuat">
-    <h2>Tulis Ide</h2>
-    <p class="ket">Pilih maksimal 3 style di bawah untuk di-mix, lalu lengkapi ini. Prompt-nya tersusun otomatis.</p>
+    <!-- Pilih Modul Studio -->
+    <section class="relative bg-[#FFFDF9] border-2 border-[#E5D4C3] rounded-3xl p-4 pt-6 sm:p-5 sm:pt-7 shadow-sm">
+      <div class="section-tape bg-[#F3B6B9]/90 font-brand text-sm sm:text-base font-normal tracking-wide text-[#5C443B]">
+        Pilih Modul
+      </div>
+      <div class="flex items-center justify-end gap-2 mb-3">
+        <span id="activeModuleBadge" class="px-3 py-1 rounded-full bg-[#F5E8C8] border border-[#E2C887] text-[11px] font-extrabold text-[#6B5046]">
+          Clipart Bulk
+        </span>
+      </div>
+      <div id="moduleGrid" class="grid grid-cols-2 sm:grid-cols-4 gap-2.5"></div>
+    </section>
 
-    <label class="lbl">Style terpilih (maksimal 3)</label>
-    <div id="chipTerpilih"><span class="kosong">Belum ada style terpilih — ketuk kartu style di bawah ya.</span></div>
+    <!-- Tulis Ide & Pengaturan -->
+    <section class="relative bg-[#FFFDF9] border-2 border-[#E5D4C3] rounded-3xl p-4 pt-6 sm:p-5 sm:pt-7 shadow-sm space-y-3.5">
+      <div class="section-tape tilt-right bg-[#F2D28B]/90 font-brand text-sm sm:text-base font-normal tracking-wide text-[#5C443B]">
+        Tulis Ide
+      </div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+        <div>
+          <label for="aspectRatio" class="block text-xs font-extrabold text-[#8C6D60] mb-1">Rasio Gambar</label>
+          <select id="aspectRatio" class="w-full px-3.5 py-2.5 rounded-2xl bg-[#FBF3E7] border-2 border-dashed border-[#D8C2AE] text-xs font-bold text-[#5C443B] focus:outline-none focus:border-[#D9858A]">
+            <option value="1:1">1:1 (Persegi / Microstock)</option>
+            <option value="3:4">3:4 (Potret / Printable)</option>
+            <option value="4:5">4:5 (Feed Instagram)</option>
+            <option value="9:16">9:16 (Story / Reels)</option>
+            <option value="16:9">16:9 (Landscape / Banner)</option>
+          </select>
+        </div>
 
-    <label class="lbl" for="subjek">Gambar apa yang kamu mau?</label>
-    <textarea id="subjek" placeholder="Contoh: nenek membuat pai apel di dapur yang hangat, kucing oren tidur di sampingnya"></textarea>
+        <div id="borderOptionWrap">
+          <label for="borderMode" class="block text-xs font-extrabold text-[#8C6D60] mb-1">Gaya Tepi (Border)</label>
+          <select id="borderMode" class="w-full px-3.5 py-2.5 rounded-2xl bg-[#FBF3E7] border-2 border-dashed border-[#D8C2AE] text-xs font-bold text-[#5C443B] focus:outline-none focus:border-[#D9858A]">
+            <option value="none">Tanpa Border Die-Cut (Bersih)</option>
+            <option value="diecut">Dengan Border Putih Die-Cut (Stiker)</option>
+          </select>
+        </div>
+      </div>
 
-    <label class="lbl">Rasio gambar</label>
-    <div class="rasio" id="rasio">
-      <button type="button" data-rasio="1:1" class="aktif">1:1 (Persegi / Microstock)</button>
-      <button type="button" data-rasio="4:5">4:5 (Potret / Feed)</button>
-      <button type="button" data-rasio="3:4">3:4</button>
-      <button type="button" data-rasio="9:16">9:16 (Story / Reels)</button>
-      <button type="button" data-rasio="16:9">16:9 (Lebar / YouTube)</button>
-    </div>
+      <div>
+        <label for="conceptInput" class="block text-xs font-extrabold text-[#8C6D60] mb-1">Ide / Objek Utama (Tulis singkat &amp; spesifik)</label>
+        <input id="conceptInput" type="text" value="" placeholder="Misal: Cute Pastel Coffee Cup, Sleepy Calico Kitten..." class="w-full px-4 py-3 rounded-2xl bg-[#FBF3E7] border-2 border-dashed border-[#D8C2AE] text-sm font-bold text-[#5C443B] placeholder-[#B0988C] focus:outline-none focus:border-[#D9858A]" />
+      </div>
 
-    <label class="lbl" for="border">Gaya Tepi (Border)</label>
-    <select id="border">
-      <option value="bersih" selected>Tanpa Border Die-Cut (Bersih)</option>
-      <option value="putih">Border Putih Die-Cut</option>
-      <option value="pastel">Border Warna Pastel</option>
-      <option value="tanpa">Tanpa Border Sama Sekali</option>
-    </select>
+      <!-- Optional extra module controls -->
+      <div id="extraControls" class="hidden rounded-2xl bg-[#EEF3E8] border border-[#C5D1B9] p-3 space-y-2.5"></div>
+    </section>
 
-    <label class="lbl" for="detail">Detail tambahan (boleh kosong)</label>
-    <input type="text" id="detail" placeholder="Contoh: warna pastel lembut, cahaya sore, tanpa teks">
+    <!-- Pilih Style Referensi -->
+    <section class="relative bg-[#FFFDF9] border-2 border-[#E5D4C3] rounded-3xl p-4 pt-6 sm:p-5 sm:pt-7 shadow-sm space-y-3.5">
+      <div class="section-tape bg-[#C5D1B9]/90 font-brand text-sm sm:text-base font-normal tracking-wide text-[#49553E]">
+        Pilih Style
+      </div>
+      <div class="flex items-center justify-end gap-2">
+        <span id="styleCountBadge" class="text-[11px] font-extrabold text-[#8C6D60]"></span>
+      </div>
 
-    <label class="lbl">Foto referensi (boleh kosong)</label>
-    <div class="upload-baris">
-      <input type="file" id="fotoRef" accept="image/*">
-      <img id="pratinjauRef" alt="Pratinjau foto referensi">
-    </div>
-    <p class="petunjuk" id="petunjukRef" style="display:none">Foto referensi terpasang. Kalau kamu pakai mode prompt, lampirkan foto ini di Gemini bersama prompt-nya ya. Kalau generate langsung di sini, fotonya otomatis ikut terkirim.</p>
+      <!-- Search + Upload Local Style -->
+      <div class="flex items-center gap-2">
+        <div class="relative flex-1">
+          <span class="absolute left-3.5 top-1/2 -translate-y-1/2 text-sm">🔍</span>
+          <input id="styleSearch" type="text" placeholder="Cari gaya favoritmu..." class="w-full pl-9 pr-3 py-2.5 rounded-full bg-[#FBF3E7] border-2 border-dashed border-[#D8C2AE] text-xs font-bold text-[#5C443B] placeholder-[#B0988C] focus:outline-none focus:border-[#D9858A]" />
+        </div>
+        <label class="cursor-pointer px-3 py-2.5 rounded-full bg-[#C5D1B9] border-2 border-[#A6B698] text-[11px] font-extrabold text-[#49553E] whitespace-nowrap hover:brightness-95 transition">
+          + Lokal
+          <input id="localStyleUpload" type="file" accept="image/*" class="hidden" />
+        </label>
+      </div>
 
-    <label class="lbl">Generate &amp; Hasil</label>
-    <div class="tab-hasil" role="tablist">
-      <button type="button" id="tabPrompt" class="aktif">📝 Prompt (EN)</button>
-      <button type="button" id="tabSeo">🏷️ SEO &amp; Tags</button>
-    </div>
-    <div class="tab-isi">
-      <div id="kotakPrompt">Pilih style dan tulis subjek dulu ya, prompt-nya akan muncul di sini.</div>
-      <div id="kotakSeo">Judul, deskripsi, dan tags SEO akan muncul di sini setelah kamu memilih style / menulis subjek.</div>
-    </div>
+      <!-- Selected Style Bar -->
+      <div id="selectedStylesBar" class="hidden rounded-2xl bg-[#FCF2D9] border-2 border-[#EBD29B] px-3 py-2.5">
+        <div class="flex items-center justify-between gap-2 mb-1.5">
+          <span class="text-[11px] font-extrabold text-[#7B6232]">✨ Style Terpilih (Maks. 3 Collab):</span>
+          <button id="clearAllStylesBtn" class="text-[10px] font-extrabold text-[#B85C62] hover:underline">Hapus Semua</button>
+        </div>
+        <div id="selectedStylesList" class="flex flex-wrap gap-1.5"></div>
+      </div>
 
-    <div class="tombol-baris">
-      <button type="button" class="btn btn-sage" id="btnSalin">📋 Salin Prompt</button>
-      <button type="button" class="btn btn-sage" id="btnSalinSeo" style="display:none">📋 Salin SEO</button>
-      <a class="btn btn-garis" href="https://gemini.google.com" target="_blank" rel="noopener">Buka Gemini</a>
-    </div>
-    <div class="tombol-baris">
-      <button type="button" class="btn btn-mustard" id="btnLocker" style="flex:1;justify-content:center">⭐ Simpan Prompt &amp; Style ke Locker</button>
-    </div>
-    <p class="petunjuk"><b>Cara pakai mode gratis:</b> salin prompt di atas, buka Gemini, tempel prompt-nya, lalu kirim. Gambarnya jadi di akun Gemini kamu sendiri.</p>
-  </section>
+      <!-- Category Chips -->
+      <div id="categoryChips" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1"></div>
 
-  <!-- ===== Panel API Key + generate ===== -->
-  <section class="panel" id="panelApi">
-    <h2>Generate langsung di Stilora</h2>
-    <p class="ket">Mau gambarnya langsung jadi di sini? Tempel API Key Gemini gratis punya kamu sekali saja. Key-nya <b>hanya tersimpan di HP/browser ini</b> dan hanya dikirim ke Google (generativelanguage.googleapis.com) saat kamu menekan tombol generate. Stilora tidak melihat dan tidak menyimpan key kamu di server mana pun.</p>
+      <!-- Style Polaroid Grid -->
+      <div id="styleGrid" class="grid grid-cols-2 sm:grid-cols-3 gap-3.5 pt-2"></div>
 
-    <label class="lbl" for="apiKey">API Key Gemini kamu</label>
-    <div class="api-baris">
-      <input type="password" id="apiKey" placeholder="Tempel API Key di sini" autocomplete="off">
-      <button type="button" class="btn btn-garis" id="btnSimpanKey">Simpan</button>
-      <button type="button" class="btn btn-garis" id="btnHapusKey">Hapus</button>
-    </div>
-    <p class="api-status belum" id="statusKey">Belum ada API Key tersimpan — mode prompt tetap bisa dipakai penuh.</p>
-    <p class="ket" style="margin-top:10px">Belum punya? <a class="tautan" href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">Ambil API Key gratis di Google AI Studio</a>, masuk dengan akun Google kamu, buat key, lalu tempel di sini.</p>
+      <!-- Pagination -->
+      <div class="flex items-center justify-between gap-2 pt-2">
+        <button id="prevPageBtn" class="px-3.5 py-2 rounded-full bg-[#FFFDF9] border-2 border-[#E5D4C3] text-xs font-extrabold text-[#6B5046] hover:bg-[#F8EFE2] disabled:opacity-40 transition">
+          ← Sebelumnya
+        </button>
+        <span id="pageInfo" class="text-[11px] font-extrabold text-[#8C6D60] text-center"></span>
+        <button id="nextPageBtn" class="px-3.5 py-2 rounded-full bg-[#FFFDF9] border-2 border-[#E5D4C3] text-xs font-extrabold text-[#6B5046] hover:bg-[#F8EFE2] disabled:opacity-40 transition">
+          Berikutnya →
+        </button>
+      </div>
+    </section>
 
-    <div class="tombol-baris">
-      <button type="button" class="btn btn-tiket" id="btnGenerate" style="flex:1;justify-content:center;font-size:17px;padding:16px 24px">✨ Buat Gambar Sekarang →</button>
-    </div>
-    <p id="pesan" role="status"></p>
+    <!-- Generate & Hasil -->
+    <section class="relative bg-[#FFFDF9] border-2 border-[#E5D4C3] rounded-3xl p-4 pt-6 sm:p-5 sm:pt-7 shadow-sm space-y-4">
+      <div class="section-tape tilt-right bg-[#D8C7E8]/90 font-brand text-sm sm:text-base font-normal tracking-wide text-[#4E3D5E]">
+        Generate &amp; Hasil
+      </div>
+      <!-- Main Pink Ticket Button -->
+      <button id="generateBtn" class="ticket-btn w-full p-1.5 text-white cursor-pointer disabled:opacity-60">
+        <div class="ticket-inner py-3 px-4 flex items-center justify-center gap-2">
+          <span class="text-lg">✨</span>
+          <span id="generateBtnText" class="font-extrabold text-sm sm:text-base tracking-wide drop-shadow-sm">Buat Gambar Sekarang</span>
+          <span class="ml-1 w-6 h-6 rounded-full bg-white text-[#D9858A] flex items-center justify-center text-xs font-black">→</span>
+        </div>
+      </button>
 
-    <div id="hasilWrap">
-      <img id="hasilGambar" alt="Hasil gambar Stilora">
-      <div class="tombol-baris" style="justify-content:center">
-        <a class="btn btn-sage" id="btnUnduh" href="#" download="stilora-hasil.png">Unduh Gambar</a>
+      <!-- Image Preview & Post-Processing -->
+      <div id="imageResultWrap" class="hidden space-y-3">
+        <div id="imageLoading" class="hidden flex-col items-center justify-center py-12 px-4 rounded-2xl bg-[#FBF3E7] border-2 border-dashed border-[#D8C2AE] text-center gap-2">
+          <div class="w-10 h-10 rounded-full border-4 border-[#F3B6B9] border-t-[#A8755E] animate-spin"></div>
+          <p class="text-xs font-extrabold text-[#6B5046]">Sedang melukis gambar impianmu...</p>
+          <p class="text-[11px] font-semibold text-[#8C6D60]">Biasanya butuh beberapa detik ✨</p>
+        </div>
+
+        <div id="imagePreviewBox" class="hidden space-y-2.5">
+          <!-- Galeri Bulk (Clipart Terpisah) -->
+          <div id="bulkGalleryWrap" class="hidden space-y-2 rounded-2xl bg-[#FBF3E7] border-2 border-[#E5D4C3] p-3">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <span id="bulkGalleryTitle" class="text-[11px] font-extrabold text-[#6B5046]">🎁 Hasil Terpisah</span>
+              <div class="flex items-center gap-1.5">
+                <button id="bulkSelectAllBtn" class="px-2.5 py-1 rounded-full bg-[#FFFDF9] border border-[#E5D4C3] text-[10px] font-extrabold text-[#6B5046]">Pilih Semua</button>
+                <button id="bulkDownloadSelectedBtn" class="px-2.5 py-1 rounded-full bg-[#F2D28B] border border-[#D9B664] text-[10px] font-extrabold text-[#5C443B]">⬇️ Unduh Terpilih</button>
+                <button id="bulkDownloadZipBtn" class="px-2.5 py-1 rounded-full bg-[#D8C7E8] border border-[#B39BC8] text-[10px] font-extrabold text-[#4E3D5E]">🗜️ Unduh ZIP</button>
+                <button id="bulkDownloadAllBtn" class="px-2.5 py-1 rounded-full bg-[#C5D1B9] border border-[#A6B698] text-[10px] font-extrabold text-[#3F4A35]">⬇️ Unduh Semua</button>
+              </div>
+            </div>
+            <div id="bulkGalleryGrid" class="grid grid-cols-2 sm:grid-cols-3 gap-2"></div>
+          </div>
+
+          <div class="checker-bg rounded-2xl border-2 border-[#E5D4C3] p-2 overflow-hidden flex items-center justify-center">
+            <img id="generatedImg" src="" alt="Hasil Generate Stilora Studio" class="max-w-full max-h-[420px] rounded-xl object-contain" />
+          </div>
+          <div class="flex items-center justify-between text-[11px] font-bold text-[#8C6D60] px-1">
+            <span id="imgDimInfo">Dimensi: -</span>
+            <span>Tekan lama gambar utk simpan manual</span>
+          </div>
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-2">
+            <button id="removeBgBtn" class="py-2 px-2.5 rounded-xl bg-[#C5D1B9] border-2 border-[#A6B698] text-[11px] font-extrabold text-[#3F4A35] hover:brightness-95 transition">
+              ✂️ Hapus BG
+            </button>
+            <button id="upscaleBtn" class="py-2 px-2.5 rounded-xl bg-[#E1D4EC] border-2 border-[#C2B0D1] text-[11px] font-extrabold text-[#4E3D5E] hover:brightness-95 transition">
+              🔍 HD 8× (9MP+)
+            </button>
+            <button id="undoImgBtn" class="py-2 px-2.5 rounded-xl bg-[#FFFDF9] border-2 border-[#E5D4C3] text-[11px] font-extrabold text-[#6B5046] hover:bg-[#F8EFE2] transition">
+              ↩️ Undo
+            </button>
+            <button id="downloadImgBtn" class="py-2 px-2.5 rounded-xl bg-[#F2D28B] border-2 border-[#D9B664] text-[11px] font-extrabold text-[#5C443B] hover:brightness-95 transition">
+              ⬇️ Unduh PNG
+            </button>
+          </div>
+          <div class="grid grid-cols-2 gap-2">
+            <button id="downloadPdfBtn" class="py-2 px-2.5 rounded-xl bg-[#F8D8C8] border-2 border-[#E0B39C] text-[11px] font-extrabold text-[#5C443B] hover:brightness-95 transition">
+              📄 Unduh PDF
+            </button>
+            <button id="downloadEpsBtn" class="py-2 px-2.5 rounded-xl bg-[#D8E5F0] border-2 border-[#B3C9DC] text-[11px] font-extrabold text-[#3F5266] hover:brightness-95 transition">
+              📐 Unduh EPS
+            </button>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+            <button id="saveImgToLockerBtn" class="py-2 rounded-xl bg-[#FCF2D9] border-2 border-[#EBD29B] text-xs font-extrabold text-[#6B5046] hover:brightness-95 transition">
+              💾 Simpan Gambar ke Locker
+            </button>
+            <button id="sendToMockupBtn" class="py-2 rounded-xl bg-[#F3B6B9] border-2 border-[#D9858A] text-xs font-extrabold text-[#5C443B] hover:brightness-95 transition">
+              📦 Jadikan Desain Mockup
+            </button>
+          </div>
+          <!-- Lanjut Adegan (Karakter Konsisten) -->
+          <div id="continueSceneBox" class="rounded-2xl bg-[#EEF3E8] border-2 border-[#C5D1B9] p-3 space-y-2">
+            <p class="text-[11px] font-extrabold text-[#3F4A35]">🎬 Lanjut Adegan (Kunci Karakter Sama)</p>
+            <input id="nextSceneInput" type="text" placeholder="Misal: duduk membaca buku di taman bunga, melambaikan tangan di kafe..." class="w-full px-3.5 py-2.5 rounded-xl bg-[#FFFDF9] border border-[#C5D1B9] text-xs font-bold text-[#5C443B] placeholder-[#9AA88D] focus:outline-none focus:border-[#8EA57B]" />
+            <button id="continueSceneBtn" class="w-full py-2 rounded-xl bg-[#C5D1B9] border-2 border-[#8EA57B] text-xs font-extrabold text-[#3F4A35] hover:brightness-95 transition cursor-pointer">
+              ✨ Buat Adegan Berikutnya
+            </button>
+            <p class="text-[10px] font-bold text-[#5F6F52]">Tip: Karakter, wajah, outfit &amp; gaya dari gambar di atas akan dikunci sebagai referensi adegan baru.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Prompt & SEO Tabs -->
+      <div class="rounded-2xl border-2 border-[#E5D4C3] overflow-hidden bg-[#FBF3E7]">
+        <div class="grid grid-cols-2 border-b-2 border-[#E5D4C3] text-xs font-extrabold">
+          <button data-tab="prompt" class="tab-btn py-2.5 px-3 bg-[#EAA5A8] text-white transition">📝 Prompt (EN)</button>
+          <button data-tab="seo" class="tab-btn py-2.5 px-3 bg-[#FFFDF9] text-[#6B5046] transition">🏷️ SEO &amp; Tags</button>
+        </div>
+
+        <div id="tab-prompt" class="p-3 space-y-2">
+          <textarea id="promptOutput" rows="5" readonly class="w-full p-3 rounded-xl bg-[#FFFDF9] border border-[#E5D4C3] text-[11px] font-semibold text-[#5C443B] focus:outline-none"></textarea>
+          <button id="copyPromptBtn" class="w-full py-2 rounded-xl bg-[#C5D1B9] border border-[#A6B698] text-xs font-extrabold text-[#3F4A35] hover:brightness-95 transition">
+            📋 Salin Prompt
+          </button>
+        </div>
+
+        <div id="tab-seo" class="hidden p-3 space-y-2">
+          <div>
+            <div class="flex items-center justify-between mb-1">
+              <label class="text-[10px] font-extrabold text-[#8C6D60]">Title (EN)</label>
+              <button data-copy="seoTitle" class="copy-mini text-[10px] font-extrabold text-[#A8755E] hover:underline">Salin</button>
+            </div>
+            <input id="seoTitle" type="text" readonly class="w-full px-3 py-1.5 rounded-lg bg-[#FFFDF9] border border-[#E5D4C3] text-[11px] font-bold text-[#5C443B]" />
+          </div>
+          <div>
+            <div class="flex items-center justify-between mb-1">
+              <label class="text-[10px] font-extrabold text-[#8C6D60]">Description (EN)</label>
+              <button data-copy="seoDesc" class="copy-mini text-[10px] font-extrabold text-[#A8755E] hover:underline">Salin</button>
+            </div>
+            <textarea id="seoDesc" rows="3" readonly class="w-full px-3 py-1.5 rounded-lg bg-[#FFFDF9] border border-[#E5D4C3] text-[11px] font-semibold text-[#5C443B]"></textarea>
+          </div>
+          <div>
+            <div class="flex items-center justify-between mb-1">
+              <label class="text-[10px] font-extrabold text-[#8C6D60]">Tags (EN)</label>
+              <button data-copy="seoTags" class="copy-mini text-[10px] font-extrabold text-[#A8755E] hover:underline">Salin</button>
+            </div>
+            <textarea id="seoTags" rows="2" readonly class="w-full px-3 py-1.5 rounded-lg bg-[#FFFDF9] border border-[#E5D4C3] text-[11px] font-semibold text-[#5C443B]"></textarea>
+          </div>
+        </div>
+      </div>
+
+      <!-- Save Button -->
+      <button id="saveLockerBtn" class="w-full py-2.5 rounded-2xl bg-[#F2D28B] border-2 border-[#D9B664] text-xs font-extrabold text-[#5C443B] hover:brightness-95 transition">
+        ⭐ Simpan Prompt &amp; Style ke Locker
+      </button>
+    </section>
+  </main>
+
+  <!-- API Key Modal -->
+  <div id="apiKeyModal" class="hidden fixed inset-0 z-50 bg-[#5C443B]/45 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="w-full max-w-md bg-[#FFFDF9] border-2 border-[#E5D4C3] rounded-3xl shadow-xl overflow-hidden">
+      <div class="flex items-center justify-between px-5 py-3.5 bg-[#FBF3E7] border-b-2 border-[#E5D4C3]">
+        <h3 class="font-serif-retro text-base font-bold text-[#6B5046]">🔑 Atur API Key Gemini</h3>
+        <button id="closeApiKeyBtn" class="w-8 h-8 rounded-full bg-[#FFFDF9] border border-[#E5D4C3] font-black text-[#6B5046] cursor-pointer">×</button>
+      </div>
+      <div class="p-4 space-y-3">
+        <p class="text-[11px] font-bold text-[#6B5046] leading-relaxed">
+          Masukkan <b>API Key Gemini</b> kamu sendiri agar bisa langsung generate gambar di sini. Key tersimpan aman hanya di browser HP kamu (tidak dibagikan ke siapa pun).
+        </p>
+        <div class="relative">
+          <input id="apiKeyInput" type="password" placeholder="Tempel AIza... di sini" class="w-full px-3.5 pr-12 py-2.5 rounded-2xl bg-[#FBF3E7] border-2 border-dashed border-[#D8C2AE] text-xs font-bold text-[#5C443B] focus:outline-none focus:border-[#D9858A]" />
+          <button id="toggleApiKeyVisBtn" type="button" class="absolute right-3 top-1/2 -translate-y-1/2 text-xs font-extrabold text-[#8C6D60] cursor-pointer">👁️</button>
+        </div>
+        <div class="flex items-center gap-2">
+          <button id="saveApiKeyBtn" class="flex-1 py-2.5 rounded-2xl bg-[#C5D1B9] border-2 border-[#A6B698] text-xs font-extrabold text-[#3F4A35] hover:brightness-95 transition cursor-pointer">
+            💾 Simpan Key
+          </button>
+          <button id="clearApiKeyBtn" class="px-4 py-2.5 rounded-2xl bg-[#F3B6B9] border-2 border-[#D9858A] text-xs font-extrabold text-[#5C443B] hover:brightness-95 transition cursor-pointer">
+            Hapus
+          </button>
+        </div>
+        <div class="rounded-2xl bg-[#FCF2D9] border border-[#EBD29B] p-3 text-[10px] font-bold text-[#6B5046] space-y-1">
+          <p>Belum punya API Key? Ambil gratis dalam 1 menit:</p>
+          <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener noreferrer" class="inline-block text-[#A8755E] underline font-extrabold">
+            🔗 Buka Google AI Studio (aistudio.google.com) →
+          </a>
+        </div>
       </div>
     </div>
-  </section>
-
-  <!-- ===== Locker ===== -->
-  <section class="panel" id="panelLocker">
-    <h2>⭐ Locker Kamu</h2>
-    <p class="ket">Prompt &amp; style yang kamu simpan ada di sini, tersimpan di HP/browser ini. Ketuk "Muat" untuk memakainya lagi.</p>
-    <div id="daftarLocker"></div>
-  </section>
-
-  <!-- ===== Pencarian & grid style ===== -->
-  <div class="cari">
-    <span class="ikon">🔍</span>
-    <input type="text" id="cari" placeholder="Cari style favoritmu... (misal: kucing, batik, cottagecore)">
   </div>
-  <nav id="kategori" aria-label="Filter kategori style"></nav>
-  <p id="infoJumlah"></p>
-  <div id="statusMuat">Memuat 445 style Stilora...</div>
-  <main id="grid"></main>
 
-  <footer>
-    Stilora dibuat dengan <span class="hati">♥</span> untuk para pembuat gambar.<br>
-    445 style · 16 kategori · prompt gratis untuk semua
-  </footer>
-</div>
+  <!-- Locker Modal -->
+  <div id="lockerModal" class="hidden fixed inset-0 z-50 bg-[#5C443B]/45 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="w-full max-w-lg max-h-[80vh] bg-[#FFFDF9] border-2 border-[#E5D4C3] rounded-3xl shadow-xl flex flex-col overflow-hidden">
+      <div class="flex items-center justify-between px-5 py-3.5 bg-[#FBF3E7] border-b-2 border-[#E5D4C3]">
+        <h3 class="font-serif-retro text-base font-bold text-[#6B5046]">🔒 Locker Koleksi Tersimpan</h3>
+        <button id="closeLockerBtn" class="w-8 h-8 rounded-full bg-[#FFFDF9] border border-[#E5D4C3] font-black text-[#6B5046]">×</button>
+      </div>
+      <div id="lockerList" class="p-4 overflow-y-auto space-y-2.5 flex-1"></div>
+    </div>
+  </div>
 
-<div id="toast"></div>
+  <!-- Toast Notification -->
+  <div id="toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 px-4 py-2.5 rounded-full bg-[#5C443B] text-[#FFFDF9] text-xs font-extrabold shadow-lg opacity-0 pointer-events-none translate-y-2">
+    Berhasil disalin!
+  </div>
 
-<script>
-"use strict";
-const URL_DATA = "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/kreatifia-475-styles.json";
-const KATEGORI_DISEMBUNYIKAN = "Carousel Konten & Edukasi"; // keputusan Siti: Carousel tidak ditampilkan
-const WARNA_TAPE = ["rgba(249,220,228,.92)","rgba(228,235,217,.92)","rgba(247,232,200,.92)","rgba(157,180,140,.55)","rgba(229,138,165,.5)"];
-const WARNA_LABEL = ["#F9DCE4","#E4EBD9","#F7E8C8"];
+  <script>
+    // ---------- Data Modul Studio ----------
+    const MODULES = [
+      { id: 'clipart_bulk', name: 'Clipart Bulk', icon: '🎁', enLabel: 'Clipart Illustration' },
+      { id: 'stiker', name: 'Stiker Lucu', icon: '🏷️', enLabel: 'Cute Sticker' },
+      { id: 'worksheet', name: 'Worksheet', icon: '📝', enLabel: 'Kids Printable Worksheet' },
+      { id: 'pattern', name: 'Pattern', icon: '🌸', enLabel: 'Seamless Pattern' },
+      { id: 'ilustrasi', name: 'Ilustrasi', icon: '🎨', enLabel: 'Storybook Illustration' },
+      { id: 'foto_produk', name: 'Foto Produk', icon: '📸', enLabel: 'Commercial Product Photography' },
+      { id: 'mockup', name: 'Mockup', icon: '📦', enLabel: 'Product Mockup' },
+      { id: 'img2art', name: 'Image to Art', icon: '🪄', enLabel: 'Artistic Illustration' },
+    ];
 
-let semuaStyle = [];
-let kategoriAktif = "Semua";
-let kataCari = "";
-let terpilih = [];           // array id style, maks 3
-let rasioAktif = "1:1";
-let fotoRefBase64 = null;    // {mime, data}
-let promptTerakhir = "";
-let seoTerakhir = "";
-let modulAktif = "Clipart Bulk";
-let borderAktif = "bersih";
-let favorit = new Set(JSON.parse(localStorage.getItem("stilora_favorit") || "[]"));
+    // ---------- Data Style Pilihan (terhubung ke GitHub thumbnail ayunara-studio/kreatifia-styles) ----------
+    const GH_BASE = 'https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/';
+    const CSV_URL = `${GH_BASE}kreatifia-475-styles.csv`;
+    const makeImg = (id, slug) => `${GH_BASE}${id}-${slug}.webp`;
 
-const MODUL = {
-  "Clipart Bulk": "clipart illustration, ONE single isolated subject perfectly centered with balanced negative space inside the frame, NO grid, NO collage, NO sticker sheet, NO multiple subjects, clean plain background",
-  "Stiker Lucu": "cute die-cut sticker design, one adorable subject with a thick white sticker outline, glossy sticker finish, plain background, no sticker sheet, no multiple stickers",
-  "Worksheet": "children's printable activity worksheet page, clean black outlines, simple shapes with generous white space for coloring and tracing, ready to print on A4 paper, no filled colors in the activity areas",
-  "Pattern": "seamless repeating pattern, tileable in all directions with no visible seams, evenly distributed motifs, flat surface pattern design",
-  "Ilustrasi": "one complete full-scene illustration with a clear main subject and a simple matching background, cohesive storytelling composition",
-  "Foto Produk": "realistic professional product photography, studio lighting, sharp focus on the product, clean commercial backdrop, photorealistic details",
-  "Mockup": "realistic product mockup presentation, the design applied naturally on the product surface with realistic shadows and perspective, clean studio background",
-  "Image to Art": "transform the attached reference photo into artwork in the chosen style, keep the subject, pose and composition of the photo recognizable"
-};
-const BORDER = {
-  "bersih": "clean edges with no die-cut border",
-  "putih": "thick white die-cut border outline around the subject",
-  "pastel": "soft pastel colored border frame around the artwork",
-  "tanpa": "no border at all, artwork fills the whole frame edge to edge"
-};
+    let STYLES = [
+      { id: '10011302', cat: 'Cozy Cottagecore', name: 'Campfire & Tent Cozy', prompt: 'Cozy camping tent illustration in soft pine forest, warm lantern glow, hand-drawn ink and pastel wash, no text', img: makeImg('10011302', 'campfire-tent-cozy') },
+      { id: '10011303', cat: 'Cozy Cottagecore', name: 'Teapot House Fairy', prompt: 'Whimsical fairy house shaped like a pastel ceramic teapot, wildflowers, delicate ink and watercolor, no text', img: makeImg('10011303', 'teapot-house-fairy') },
+      { id: '10011304', cat: 'Cozy Cottagecore', name: 'Mushroom Village Glow', prompt: 'Tiny cozy mushroom cottages with warm glowing windows, mossy forest floor, soft gouache, no text', img: makeImg('10011304', 'mushroom-village-glow') },
+      { id: '10011305', cat: 'Cozy Cottagecore', name: 'Pressed Flower Journal', prompt: 'Delicate pressed wildflowers and herbs aesthetic, cream paper texture, gentle botanical wash, no text', img: makeImg('10011305', 'pressed-flower-journal') },
+      { id: '10011326', cat: 'Cute Food', name: 'Boba Milk Tea Cute', prompt: 'Adorable pastel boba milk tea cup with soft tapioca pearls, clean kawaii gouache, no text', img: makeImg('10011326', 'boba-milk-tea-cute') },
+      { id: '10011327', cat: 'Cute Food', name: 'Strawberry Shortcake Slice', prompt: 'Fluffy Japanese strawberry shortcake slice with whipped cream, soft pastel watercolor, no text', img: makeImg('10011327', 'strawberry-shortcake-slice') },
+      { id: '10011328', cat: 'Cute Food', name: 'Matcha Latte Art Cup', prompt: 'Cozy ceramic mug of creamy matcha latte with cute foam heart, warm minimalist ink and wash, no text', img: makeImg('10011328', 'matcha-latte-art-cup') },
+      { id: '10011331', cat: 'Cute Food', name: 'Croissant Morning Bakery', prompt: 'Golden flaky croissant with butter curl on a speckled pastel plate, soft warm gouache, no text', img: makeImg('10011331', 'croissant-morning-bakery') },
+      { id: '10011351', cat: 'Craft & Clay', name: 'Polymer Clay Trinket', prompt: 'Handmade pastel polymer clay trinket look, matte soft texture, subtle finger-sculpt charm, no text', img: makeImg('10011351', 'polymer-clay-trinket') },
+      { id: '10011352', cat: 'Craft & Clay', name: 'Needle Felt Fuzzy Art', prompt: 'Soft needle-felted wool craft texture, gentle fuzzy fibers, warm cozy studio lighting, no text', img: makeImg('10011352', 'needle-felt-fuzzy-art') },
+      { id: '10011355', cat: 'Craft & Clay', name: 'Embroidery Hoop Stitch', prompt: 'Cute hand-stitched satin embroidery look on natural linen fabric, cozy pastel threads, no text', img: makeImg('10011355', 'embroidery-hoop-stitch') },
+      { id: '10011359', cat: 'Craft & Clay', name: 'Washi Tape Collage', prompt: 'Creative pastel washi tape strip collage style, slightly torn paper edges, airy layout, no text', img: makeImg('10011359', 'washi-tape-collage') },
+      { id: '10011376', cat: 'Pastel Animals', name: 'Fluffy Bunny Meadow', prompt: 'Adorable fluffy white bunny character style, rosy cheeks, soft pastel gouache meadow, no text', img: makeImg('10011376', 'fluffy-bunny-meadow') },
+      { id: '10011377', cat: 'Pastel Animals', name: 'Sleepy Calico Kitten', prompt: 'Cozy curled-up calico kitten style, soft cream orange black patches, warm ink and wash, no text', img: makeImg('10011377', 'sleepy-calico-kitten') },
+      { id: '10011378', cat: 'Pastel Animals', name: 'Chubby Capybara Onsen', prompt: 'Relaxed chubby cute capybara with tiny yuzu orange on head, calm pastel aesthetic, no text', img: makeImg('10011378', 'chubby-capybara-onsen') },
+      { id: '10011383', cat: 'Pastel Animals', name: 'Cozy Bear Scarf', prompt: 'Gentle little brown bear wearing a knitted pastel scarf, warm cozy gouache art, no text', img: makeImg('10011383', 'cozy-bear-scarf') },
+      { id: '10011001', cat: 'Ilustrasi & Storybook', name: 'Pastel Gouache Storybook', prompt: 'Soft pastel gouache children book illustration, gentle brush texture, warm sunlit meadow, no text', img: 'https://placehold.co/300x340/F5E2D6/6B5046?text=Pastel+Gouache' },
+      { id: '10011031', cat: 'Kawaii & 3D', name: '3D Clay Cute Character', prompt: 'Cute 3D clay render character, soft matte polymer clay texture, studio rim light, no text', img: 'https://placehold.co/300x340/E4ECE0/5C443B?text=3D+Clay+Cute' },
+      { id: '10011091', cat: 'Stiker & Clipart', name: 'Die-Cut Sticker Cute', prompt: 'Die-cut sticker illustration with clean white border, cute character, bright background, no text', img: 'https://placehold.co/300x340/FBE1E3/6B5046?text=Die-Cut+Sticker' },
+      { id: '10011121', cat: 'Seamless Pattern', name: 'Ditsy Floral Seamless', prompt: 'Repeating ditsy floral seamless pattern, tiny flowers, soft pastel background, no text', img: 'https://placehold.co/300x340/FCF2D9/6B5046?text=Ditsy+Floral' },
+      { id: '10011401', cat: 'Nusantara Cute', name: 'Wayang Chibi Cute', prompt: 'Cute chibi wayang puppet character with golden headdress, soft pastel batik patterns, storybook gouache, no text', img: makeImg('10011401', 'wayang-chibi-cute') },
+      { id: '10011402', cat: 'Nusantara Cute', name: 'Becak Pastel Ride', prompt: 'Adorable pastel becak pedicab with flower canopy on a cozy Indonesian street, kawaii illustration, no text', img: makeImg('10011402', 'becak-pastel-ride') },
+      { id: '10011403', cat: 'Nusantara Cute', name: 'Angklung Bamboo Music', prompt: 'Cute bamboo angklung instruments with musical notes and tropical leaves, warm pastel folk art, no text', img: makeImg('10011403', 'angklung-bamboo-music') },
+      { id: '10011404', cat: 'Nusantara Cute', name: 'Mega Mendung Batik', prompt: 'Flowing blue mega mendung batik cloud waves in soft pastel gradient, elegant Indonesian pattern art, no text', img: makeImg('10011404', 'mega-mendung-batik') },
+      { id: '10011405', cat: 'Nusantara Cute', name: 'Rendang Kawaii Bowl', prompt: 'Kawaii bowl of rendang with smiling face and steam hearts, cute Indonesian food illustration, no text', img: makeImg('10011405', 'rendang-kawaii-bowl') },
+      { id: '10011406', cat: 'Nusantara Cute', name: 'Sate Grill Cute', prompt: 'Cute satay skewers on a tiny charcoal grill with peanut sauce bowl, kawaii food art, no text', img: makeImg('10011406', 'sate-grill-cute') },
+      { id: '10011407', cat: 'Nusantara Cute', name: 'Rumah Gadang Mini', prompt: 'Miniature Minangkabau rumah gadang house with curved roofs and flower garden, pastel storybook art, no text', img: makeImg('10011407', 'rumah-gadang-mini') },
+      { id: '10011408', cat: 'Nusantara Cute', name: 'Penari Bali Chibi', prompt: 'Chibi Balinese dancer girl with frangipani flower and gold headdress, soft pastel illustration, no text', img: makeImg('10011408', 'penari-bali-chibi') },
+      { id: '10011409', cat: 'Nusantara Cute', name: 'Borobudur Sunrise Cute', prompt: 'Cute Borobudur temple at pastel sunrise with misty hills and frangipani, dreamy illustration, no text', img: makeImg('10011409', 'borobudur-sunrise-cute') },
+      { id: '10011410', cat: 'Nusantara Cute', name: 'Komodo Dragon Baby', prompt: 'Adorable baby Komodo dragon with big eyes among tropical flowers, cute pastel wildlife art, no text', img: makeImg('10011410', 'komodo-dragon-baby') },
+      { id: '10011411', cat: 'Nusantara Cute', name: 'Orangutan Rainforest Cute', prompt: 'Cute baby orangutan hugging a branch in lush rainforest, soft watercolor storybook, no text', img: makeImg('10011411', 'orangutan-rainforest-cute') },
+      { id: '10011412', cat: 'Nusantara Cute', name: 'Batik Parang Pastel', prompt: 'Pastel parang batik diagonal wave pattern in cream pink and sage, elegant textile art, no text', img: makeImg('10011412', 'batik-parang-pastel') },
+      { id: '10011413', cat: 'Nusantara Cute', name: 'Gamelan Gong Garden', prompt: 'Cute gamelan gongs and metallophones in a tropical garden, warm folk illustration, no text', img: makeImg('10011413', 'gamelan-gong-garden') },
+      { id: '10011414', cat: 'Nusantara Cute', name: 'Kopi Tubruk Warung', prompt: 'Cozy Indonesian warung coffee corner with kopi tubruk glass and banana fritters, warm ink wash, no text', img: makeImg('10011414', 'kopi-tubruk-warung') },
+      { id: '10011415', cat: 'Nusantara Cute', name: 'Pasar Tradisional Pagi', prompt: 'Cheerful traditional Indonesian morning market with colorful vegetable stalls, cute storybook scene, no text', img: makeImg('10011415', 'pasar-tradisional-pagi') },
+      { id: '10011416', cat: 'Nusantara Cute', name: 'Batik Kawung Cream', prompt: 'Cream and soft brown kawung batik circles pattern, gentle minimalist textile art, no text', img: makeImg('10011416', 'batik-kawung-cream') },
+      { id: '10011417', cat: 'Nusantara Cute', name: 'Rafflesia Bloom Cute', prompt: 'Cute giant rafflesia flower with smiling center in rainforest, kawaii botanical art, no text', img: makeImg('10011417', 'rafflesia-bloom-cute') },
+      { id: '10011418', cat: 'Nusantara Cute', name: 'Perahu Pinisi Pastel', prompt: 'Pastel Pinisi sailing ship on gentle turquoise waves at sunset, whimsical illustration, no text', img: makeImg('10011418', 'perahu-pinisi-pastel') },
+      { id: '10011419', cat: 'Nusantara Cute', name: 'Topeng Cirebon Cute', prompt: 'Cute Cirebon mask with ornate pastel colors and floral details, folk art illustration, no text', img: makeImg('10011419', 'topeng-cirebon-cute') },
+      { id: '10011420', cat: 'Nusantara Cute', name: 'Sawah Terasering Hijau', prompt: 'Lush green terraced rice fields with tiny farmer hut and morning mist, soft gouache landscape, no text', img: makeImg('10011420', 'sawah-terasering-hijau') },
+      { id: '10011421', cat: 'Nusantara Cute', name: 'Kebaya Pastel Girl', prompt: 'Sweet Indonesian girl in pastel kebaya holding jasmine flowers, gentle storybook illustration, no text', img: makeImg('10011421', 'kebaya-pastel-girl') },
+      { id: '10011422', cat: 'Nusantara Cute', name: 'Dangdut Stage Sparkle', prompt: 'Cheerful dangdut stage with disco lights and tropical flowers, playful retro illustration, no text', img: makeImg('10011422', 'dangdut-stage-sparkle') },
+      { id: '10011423', cat: 'Nusantara Cute', name: 'Es Campur Rainbow', prompt: 'Rainbow es campur shaved ice dessert in a cute glass bowl with straw, kawaii food art, no text', img: makeImg('10011423', 'es-campur-rainbow') },
+      { id: '10011424', cat: 'Nusantara Cute', name: 'Batik Truntum Star', prompt: 'Soft truntum batik tiny star flowers pattern in dusty pink and cream, delicate textile art, no text', img: makeImg('10011424', 'batik-truntum-star') },
+      { id: '10011425', cat: 'Nusantara Cute', name: 'Garuda Chibi Mascot', prompt: 'Cute chibi Garuda bird mascot with golden wings and friendly smile, pastel emblem illustration, no text', img: makeImg('10011425', 'garuda-chibi-mascot') },
+      { id: '10011426', cat: 'Kawaii Profesi & Aktivitas', name: 'Dokter Hewan Cilik', prompt: 'Little girl veterinarian examining a cute puppy with stethoscope, kawaii pastel illustration, no text', img: makeImg('10011426', 'dokter-hewan-cilik') },
+      { id: '10011427', cat: 'Kawaii Profesi & Aktivitas', name: 'Barista Kucing Cafe', prompt: 'Cat barista wearing apron pouring latte art in a cozy cafe, cute gouache illustration, no text', img: makeImg('10011427', 'barista-kucing-cafe') },
+      { id: '10011428', cat: 'Kawaii Profesi & Aktivitas', name: 'Astronaut Bayi Bintang', prompt: 'Baby astronaut floating among pastel stars and a tiny rocket, dreamy kawaii space art, no text', img: makeImg('10011428', 'astronaut-bayi-bintang') },
+      { id: '10011429', cat: 'Kawaii Profesi & Aktivitas', name: 'Pemadam Panda Berani', prompt: 'Brave panda firefighter with tiny red truck and water hose, cute children illustration, no text', img: makeImg('10011429', 'pemadam-panda-berani') },
+      { id: '10011430', cat: 'Kawaii Profesi & Aktivitas', name: 'Guru Kelinci Kelas', prompt: 'Bunny teacher with glasses in front of a cute classroom blackboard, pastel storybook art, no text', img: makeImg('10011430', 'guru-kelinci-kelas') },
+      { id: '10011431', cat: 'Kawaii Profesi & Aktivitas', name: 'Koki Beruang Dapur', prompt: 'Bear chef flipping pancakes in a warm pastel kitchen, kawaii cooking illustration, no text', img: makeImg('10011431', 'koki-beruang-dapur') },
+      { id: '10011432', cat: 'Kawaii Profesi & Aktivitas', name: 'Pilot Burung Langit', prompt: 'Little bird pilot flying a red propeller plane through fluffy clouds, whimsical illustration, no text', img: makeImg('10011432', 'pilot-burung-langit') },
+      { id: '10011433', cat: 'Kawaii Profesi & Aktivitas', name: 'Dokter Gigi Hippo', prompt: 'Hippo dentist gently checking a crocodile teeth, funny cute children illustration, no text', img: makeImg('10011433', 'dokter-gigi-hippo') },
+      { id: '10011434', cat: 'Kawaii Profesi & Aktivitas', name: 'Petani Kucing Sawah', prompt: 'Cat farmer with straw hat planting rice seedlings, soft green pastel illustration, no text', img: makeImg('10011434', 'petani-kucing-sawah') },
+      { id: '10011435', cat: 'Kawaii Profesi & Aktivitas', name: 'Penari Balet Swan', prompt: 'Graceful swan ballerina in pink tutu on a pastel stage, elegant cute illustration, no text', img: makeImg('10011435', 'penari-balet-swan') },
+      { id: '10011436', cat: 'Kawaii Profesi & Aktivitas', name: 'Musisi Panda Band', prompt: 'Panda playing drum in a tiny animal music band, cheerful pastel illustration, no text', img: makeImg('10011436', 'musisi-panda-band') },
+      { id: '10011437', cat: 'Kawaii Profesi & Aktivitas', name: 'Fotografer Rubah Hutan', prompt: 'Fox photographer with vintage camera in autumn forest, cozy storybook illustration, no text', img: makeImg('10011437', 'fotografer-rubah-hutan') },
+      { id: '10011438', cat: 'Kawaii Profesi & Aktivitas', name: 'Penjahit Tikus Butik', prompt: 'Tiny mouse tailor sewing a dress in a dollhouse boutique, detailed cute illustration, no text', img: makeImg('10011438', 'penjahit-tikus-butik') },
+      { id: '10011439', cat: 'Kawaii Profesi & Aktivitas', name: 'Arsitek Beaver Bangunan', prompt: 'Beaver architect with blueprint and hard hat building a dam house, kawaii illustration, no text', img: makeImg('10011439', 'arsitek-beaver-bangunan') },
+      { id: '10011440', cat: 'Kawaii Profesi & Aktivitas', name: 'Pustakawan Burung Hantu', prompt: 'Owl librarian with round glasses among tall bookshelves, warm cozy illustration, no text', img: makeImg('10011440', 'pustakawan-burung-hantu') },
+      { id: '10011441', cat: 'Kawaii Profesi & Aktivitas', name: 'Nelayan Kucing Perahu', prompt: 'Cat fisherman in a small boat with lantern at dawn, soft watercolor illustration, no text', img: makeImg('10011441', 'nelayan-kucing-perahu') },
+      { id: '10011442', cat: 'Kawaii Profesi & Aktivitas', name: 'Atlet Kelinci Lari', prompt: 'Bunny athlete with headband crossing a finish line with confetti, energetic cute illustration, no text', img: makeImg('10011442', 'atlet-kelinci-lari') },
+      { id: '10011443', cat: 'Kawaii Profesi & Aktivitas', name: 'Ilmuwan Kucing Lab', prompt: 'Cat scientist with bubbling pastel potion flasks in a cute laboratory, kawaii illustration, no text', img: makeImg('10011443', 'ilmuwan-kucing-lab') },
+      { id: '10011444', cat: 'Kawaii Profesi & Aktivitas', name: 'Tukang Pos Burung', prompt: 'Little bird postman delivering letters with a tiny mail bag, whimsical pastel illustration, no text', img: makeImg('10011444', 'tukang-pos-burung') },
+      { id: '10011445', cat: 'Kawaii Profesi & Aktivitas', name: 'Penjaga Mercusuar Penguin', prompt: 'Penguin lighthouse keeper with lantern on a rocky shore at dusk, cute storybook art, no text', img: makeImg('10011445', 'penjaga-mercusuar-penguin') },
+      { id: '10011446', cat: 'Kawaii Profesi & Aktivitas', name: 'Seniman Koala Lukis', prompt: 'Koala artist painting eucalyptus leaves on an easel, soft pastel illustration, no text', img: makeImg('10011446', 'seniman-koala-lukis') },
+      { id: '10011447', cat: 'Kawaii Profesi & Aktivitas', name: 'Penjual Bunga Hedgehog', prompt: 'Hedgehog florist with a cart of colorful flowers, charming cottagecore illustration, no text', img: makeImg('10011447', 'penjual-bunga-hedgehog') },
+      { id: '10011448', cat: 'Kawaii Profesi & Aktivitas', name: 'Montir Monyet Bengkel', prompt: 'Monkey mechanic fixing a tiny pastel scooter in a workshop, playful kawaii illustration, no text', img: makeImg('10011448', 'montir-monyet-bengkel') },
+      { id: '10011449', cat: 'Kawaii Profesi & Aktivitas', name: 'Penyelam Kura Laut', prompt: 'Sea turtle diver with snorkel exploring coral reef and fish, cute underwater illustration, no text', img: makeImg('10011449', 'penyelam-kura-laut') },
+      { id: '10011450', cat: 'Kawaii Profesi & Aktivitas', name: 'Pramugari Burung Terbang', prompt: 'Bird flight attendant with tiny suitcase and airplane window clouds, cute pastel illustration, no text', img: makeImg('10011450', 'pramugari-burung-terbang') },
+      { id: '10011451', cat: 'Dongeng & Magic Cute', name: 'Naga Bayi Api Kecil', prompt: 'Baby dragon breathing tiny heart-shaped flames, pastel fantasy illustration, no text', img: makeImg('10011451', 'naga-bayi-api-kecil') },
+      { id: '10011452', cat: 'Dongeng & Magic Cute', name: 'Unicorn Rainbow Mane', prompt: 'Cute unicorn with rainbow mane in a flower meadow, dreamy pastel illustration, no text', img: makeImg('10011452', 'unicorn-rainbow-mane') },
+      { id: '10011453', cat: 'Dongeng & Magic Cute', name: 'Peri Bunga Taman', prompt: 'Tiny flower fairy with petal dress and glowing wings in a garden, magical storybook art, no text', img: makeImg('10011453', 'peri-bunga-taman') },
+      { id: '10011454', cat: 'Dongeng & Magic Cute', name: 'Kastil Permen Pastel', prompt: 'Pastel candy castle with lollipop towers and gumdrop roof, sweet fantasy illustration, no text', img: makeImg('10011454', 'kastil-permen-pastel') },
+      { id: '10011455', cat: 'Dongeng & Magic Cute', name: 'Penyihir Cilik Bintang', prompt: 'Little witch girl with star hat and friendly black cat, cute magical illustration, no text', img: makeImg('10011455', 'penyihir-cilik-bintang') },
+      { id: '10011456', cat: 'Dongeng & Magic Cute', name: 'Putri Duyung Pastel', prompt: 'Pastel mermaid princess with pearl crown among coral and bubbles, dreamy illustration, no text', img: makeImg('10011456', 'putri-duyung-pastel') },
+      { id: '10011457', cat: 'Dongeng & Magic Cute', name: 'Rumah Jamur Peri', prompt: 'Fairy mushroom house with glowing windows and fireflies, cozy fantasy illustration, no text', img: makeImg('10011457', 'rumah-jamur-peri') },
+      { id: '10011458', cat: 'Dongeng & Magic Cute', name: 'Kuda Terbang Awan', prompt: 'Winged pony flying over pastel clouds and rainbow, whimsical children illustration, no text', img: makeImg('10011458', 'kuda-terbang-awan') },
+      { id: '10011459', cat: 'Dongeng & Magic Cute', name: 'Pohon Ajaib Bercahaya', prompt: 'Magical glowing tree with hanging lanterns and tiny doors, enchanted forest illustration, no text', img: makeImg('10011459', 'pohon-ajaib-bercahaya') },
+      { id: '10011460', cat: 'Dongeng & Magic Cute', name: 'Kelinci Bulan Bintang', prompt: 'Moon bunny sitting on a crescent moon making mochi, dreamy night illustration, no text', img: makeImg('10011460', 'kelinci-bulan-bintang') },
+      { id: '10011461', cat: 'Dongeng & Magic Cute', name: 'Naga Air Danau', prompt: 'Gentle water dragon swimming in a lotus lake at dawn, soft fantasy illustration, no text', img: makeImg('10011461', 'naga-air-danau') },
+      { id: '10011462', cat: 'Dongeng & Magic Cute', name: 'Peri Salju Winter', prompt: 'Snow fairy with crystal wings among pine trees and snowflakes, pastel winter illustration, no text', img: makeImg('10011462', 'peri-salju-winter') },
+      { id: '10011463', cat: 'Dongeng & Magic Cute', name: 'Penyihir Kucing Ramuan', prompt: 'Cat wizard stirring a sparkling purple potion cauldron, cute magical illustration, no text', img: makeImg('10011463', 'penyihir-kucing-ramuan') },
+      { id: '10011464', cat: 'Dongeng & Magic Cute', name: 'Istana Awan Pink', prompt: 'Pink cloud palace with rainbow bridge and tiny flags, dreamy fantasy illustration, no text', img: makeImg('10011464', 'istana-awan-pink') },
+      { id: '10011465', cat: 'Dongeng & Magic Cute', name: 'Rusa Bertanduk Bunga', prompt: 'Deer with flowering antlers and butterflies in a meadow, magical storybook illustration, no text', img: makeImg('10011465', 'rusa-bertanduk-bunga') },
+      { id: '10011466', cat: 'Dongeng & Magic Cute', name: 'Anak Peri Hujan', prompt: 'Rain fairy child with leaf umbrella and puddle boots, cute whimsical illustration, no text', img: makeImg('10011466', 'anak-peri-hujan') },
+      { id: '10011467', cat: 'Dongeng & Magic Cute', name: 'Phoenix Pastel Api', prompt: 'Pastel phoenix bird with flowing pink orange feathers, elegant fantasy illustration, no text', img: makeImg('10011467', 'phoenix-pastel-api') },
+      { id: '10011468', cat: 'Dongeng & Magic Cute', name: 'Gnome Taman Jamur', prompt: 'Cute garden gnome with red hat watering mushroom houses, cottagecore fantasy art, no text', img: makeImg('10011468', 'gnome-taman-jamur') },
+      { id: '10011469', cat: 'Dongeng & Magic Cute', name: 'Putri Bintang Tidur', prompt: 'Sleeping star princess on a cloud bed with moon blanket, dreamy pastel illustration, no text', img: makeImg('10011469', 'putri-bintang-tidur') },
+      { id: '10011470', cat: 'Dongeng & Magic Cute', name: 'Kucing Bulan Sabit', prompt: 'Cat sitting on a crescent moon fishing for stars, whimsical night illustration, no text', img: makeImg('10011470', 'kucing-bulan-sabit') },
+      { id: '10011471', cat: 'Dongeng & Magic Cute', name: 'Peri Teh Sore', prompt: 'Tea fairy pouring from a teapot house into flower cups, cozy magical illustration, no text', img: makeImg('10011471', 'peri-teh-sore') },
+      { id: '10011472', cat: 'Dongeng & Magic Cute', name: 'Naga Buku Perpustakaan', prompt: 'Tiny dragon reading a huge storybook in a cozy library, cute fantasy illustration, no text', img: makeImg('10011472', 'naga-buku-perpustakaan') },
+      { id: '10011473', cat: 'Dongeng & Magic Cute', name: 'Singa Matahari Kecil', prompt: 'Little sun lion with ray mane smiling over flower hills, cheerful storybook illustration, no text', img: makeImg('10011473', 'singa-matahari-kecil') },
+      { id: '10011474', cat: 'Dongeng & Magic Cute', name: 'Peri Pelangi Jembatan', prompt: 'Rainbow fairy painting colors across the sky with a big brush, magical pastel illustration, no text', img: makeImg('10011474', 'peri-pelangi-jembatan') },
+      { id: '10011475', cat: 'Dongeng & Magic Cute', name: 'Kastil Bulan Kaca', prompt: 'Glass moon castle on a hill with stars and aurora sky, dreamy fantasy illustration, no text', img: makeImg('10011475', 'kastil-bulan-kaca') },
+    ];
 
-const $ = id => document.getElementById(id);
-const grid = $("grid"), statusMuat = $("statusMuat"), infoJumlah = $("infoJumlah");
+    const CAT_ICONS = {
+      'Semua': '🌼',
+      'Ilustrasi & Buku Cerita Anak': '📖',
+      'Karakter Chibi, Kawaii & 3D Lucu': '🧸',
+      'Vektor, Line Art & Editorial': '✒️',
+      'Stiker, Clipart Bulk & Emoticon': '🏷️',
+      'Seamless Pattern & Tekstil': '🌸',
+      'Worksheet, Edukasi & Printable Anak': '📝',
+      'Foto Realistis & Lifestyle': '📸',
+      'Mockup Kemasan, Merch & Produk': '📦',
+      'Nuansa Musiman, Budaya & Spesial': '🎉',
+      'Cozy Cottagecore & Whimsical': '🏡',
+      'Cute Food, Café & Dessert': '🧁',
+      'Craft, Clay, Paper & Felt': '🧶',
+      'Pastel Animals & Woodland Cute': '🐰',
+      'Cozy Cottagecore': '🏡',
+      'Cute Food': '🧁',
+      'Craft & Clay': '🧶',
+      'Pastel Animals': '🐰',
+      'Ilustrasi & Storybook': '📖',
+      'Kawaii & 3D': '🧸',
+      'Stiker & Clipart': '🏷️',
+      'Seamless Pattern': '🌸',
+      'Nusantara Cute': '🌺',
+      'Kawaii Profesi & Aktivitas': '👩‍🎨',
+      'Dongeng & Magic Cute': '🦄',
+    };
 
-function toast(pesan){
-  const t = $("toast"); t.textContent = pesan; t.classList.add("tampil");
-  clearTimeout(t._timer); t._timer = setTimeout(()=>t.classList.remove("tampil"), 2600);
-}
-function esc(s){ return String(s||"").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c])); }
+    // ---------- Constants & App State ----------
+    const PAGE_SIZE = 12;
+    const TAPE_COLORS = ['#F3B6B9', '#C5D1B9', '#F2D28B', '#D8C7E8', '#B8D8E8'];
 
-/* ---------- Muat data ---------- */
-async function muatData(){
-  try{
-    const res = await fetch(URL_DATA);
-    if(!res.ok) throw new Error("HTTP " + res.status);
-    const data = await res.json();
-    semuaStyle = data.filter(s => s.kategori !== KATEGORI_DISEMBUNYIKAN);
-    bangunKategori();
-    renderGrid();
-    statusMuat.style.display = "none";
-  }catch(e){
-    statusMuat.innerHTML = "Aduh, data style-nya gagal dimuat. Cek koneksi internet kamu lalu muat ulang halaman ini ya.";
-  }
-}
+    const state = {
+      moduleId: MODULES[0].id,
+      category: 'Semua',
+      search: '',
+      page: 1,
+      selectedStyleIds: [STYLES[0].id],
+      localStyleName: null,
+      localStyleBase64: null,
+      localStyleMime: 'image/png',
+      productRefName: null,
+      productRefBase64: null,
+      productRefMime: 'image/png',
+      img2ArtName: null,
+      img2ArtBase64: null,
+      img2ArtMime: 'image/png',
+      img2ArtPreviewUrl: '',
+      mockupDesignName: null,
+      mockupDesignBase64: null,
+      mockupDesignMime: 'image/png',
+      mockupDesignPreviewUrl: '',
+      bulkCount: 4,
+      wsType: 'Coloring Page',
+      wsAge: '3–5 Tahun (PAUD / TK)',
+      wsColor: 'bw',
+      photoSetting: 'Minimalist Studio Pedestal',
+      photoLighting: 'Soft Natural Daylight',
+      imgHistory: [],
+      currentImgUrl: '',
+      bulkItems: [],
+      isGenerating: false,
+      apiKey: '',
+      locker: [],
+    };
 
-function bangunKategori(){
-  const daftar = ["Semua", "♥ Favorit", ...new Set(semuaStyle.map(s => s.kategori))];
-  const nav = $("kategori");
-  nav.innerHTML = "";
-  daftar.forEach(kat => {
-    const b = document.createElement("button");
-    b.type = "button"; b.textContent = kat;
-    if(kat === kategoriAktif) b.classList.add("aktif");
-    b.addEventListener("click", () => {
-      kategoriAktif = kat;
-      nav.querySelectorAll("button").forEach(x => x.classList.toggle("aktif", x.textContent === kat));
-      renderGrid();
-    });
-    nav.appendChild(b);
-  });
-}
-
-function styleTampil(){
-  const q = kataCari.trim().toLowerCase();
-  return semuaStyle.filter(s =>
-    (kategoriAktif === "Semua" || (kategoriAktif === "♥ Favorit" ? favorit.has(s.id) : s.kategori === kategoriAktif)) &&
-    (!q || s.nama_style.toLowerCase().includes(q) || s.kategori.toLowerCase().includes(q))
-  );
-}
-
-function renderGrid(){
-  const tampil = styleTampil();
-  infoJumlah.textContent = kategoriAktif === "♥ Favorit" && !tampil.length
-    ? "Belum ada style favorit. Ketuk ikon hati di kartu style untuk menyimpannya di sini."
-    : "Menampilkan " + tampil.length + " dari " + semuaStyle.length + " style" +
-      (kategoriAktif !== "Semua" ? " · " + kategoriAktif : "");
-  grid.innerHTML = "";
-  if(!tampil.length){
-    grid.innerHTML = '<p style="grid-column:1/-1;text-align:center;padding:36px 12px;color:#B49B82;font-weight:700">Tidak ada style yang cocok. Coba kata kunci lain ya.</p>';
-    return;
-  }
-  const frag = document.createDocumentFragment();
-  tampil.forEach((s, i) => {
-    const kartu = document.createElement("article");
-    kartu.className = "kartu" + (terpilih.includes(s.id) ? " terpilih" : "");
-    kartu.setAttribute("role","button");
-    kartu.setAttribute("aria-pressed", terpilih.includes(s.id) ? "true" : "false");
-    kartu.innerHTML =
-      '<div class="tape" style="background:' + WARNA_TAPE[i % WARNA_TAPE.length] + '"></div>' +
-      '<div class="centang">✓</div>' +
-      '<button type="button" class="hati' + (favorit.has(s.id) ? ' favorit' : '') + '" aria-label="Favorit ' + esc(s.nama_style) + '">' + (favorit.has(s.id) ? '♥' : '♡') + '</button>' +
-      '<div class="bingkai"><img loading="lazy" alt="' + esc(s.nama_style) + '" src="' + esc(s.image_url) + '"></div>' +
-      '<div class="nama">' + esc(s.nama_style) + '</div>' +
-      '<div class="kat">' + esc(s.kategori) + '</div>';
-    const img = kartu.querySelector("img");
-    img.addEventListener("error", () => {
-      img.parentNode.innerHTML = '<div class="placeholder">' + esc(s.nama_style) + '</div>';
-    });
-    kartu.querySelector(".hati").addEventListener("click", e => {
-      e.stopPropagation();
-      if(favorit.has(s.id)){ favorit.delete(s.id); toast("Dihapus dari favorit."); }
-      else{ favorit.add(s.id); toast("♥ " + s.nama_style + " masuk favorit."); }
-      localStorage.setItem("stilora_favorit", JSON.stringify([...favorit]));
-      renderGrid();
-    });
-    kartu.addEventListener("click", () => togglePilih(s.id));
-    frag.appendChild(kartu);
-  });
-  grid.appendChild(frag);
-}
-
-/* ---------- Pilih style (maks 3) ---------- */
-function togglePilih(id){
-  const idx = terpilih.indexOf(id);
-  if(idx >= 0){
-    terpilih.splice(idx, 1);
-  }else{
-    if(terpilih.length >= 3){
-      toast("Maksimal 3 style ya. Hapus salah satu dulu untuk mengganti.");
-      return;
+    try {
+      state.locker = JSON.parse(localStorage.getItem('stilora_locker') || '[]');
+      state.apiKey = localStorage.getItem('stilora_gemini_api_key') || '';
+    } catch (e) {
+      state.locker = [];
+      state.apiKey = '';
     }
-    terpilih.push(id);
-  }
-  renderChip();
-  renderGrid();
-  susunPrompt();
-}
 
-function renderChip(){
-  const wadah = $("chipTerpilih");
-  if(!terpilih.length){
-    wadah.innerHTML = '<span class="kosong">Belum ada style terpilih — ketuk kartu style di bawah ya.</span>';
-    return;
-  }
-  wadah.innerHTML = "";
-  terpilih.forEach(id => {
-    const s = semuaStyle.find(x => x.id === id);
-    if(!s) return;
-    const chip = document.createElement("span");
-    chip.className = "chip-pilih";
-    chip.innerHTML = esc(s.nama_style) + ' <button type="button" aria-label="Hapus ' + esc(s.nama_style) + '">×</button>';
-    chip.querySelector("button").addEventListener("click", () => togglePilih(id));
-    wadah.appendChild(chip);
-  });
-}
-
-/* ---------- Susun prompt ---------- */
-const NAMA_RASIO = {
-  "1:1":"square 1:1 aspect ratio",
-  "4:5":"vertical portrait 4:5 aspect ratio",
-  "3:4":"vertical portrait 3:4 aspect ratio",
-  "9:16":"vertical 9:16 aspect ratio, full-screen story format",
-  "16:9":"wide horizontal 16:9 aspect ratio"
-};
-function susunPrompt(){
-  const subjek = $("subjek").value.trim();
-  const detail = $("detail").value.trim();
-  const styles = terpilih.map(id => semuaStyle.find(s => s.id === id)).filter(Boolean);
-  if(!styles.length && !subjek){
-    promptTerakhir = "";
-    $("kotakPrompt").textContent = "Pilih style dan tulis subjek dulu ya, prompt-nya akan muncul di sini.";
-    susunSeo(styles, subjek);
-    return "";
-  }
-  const bagian = [];
-  bagian.push("Create an image of " + (subjek || "a charming main subject"));
-  bagian.push(MODUL[modulAktif]);
-  if(styles.length === 1){
-    bagian.push("in the style of: " + styles[0].prompt_patokan_cover.replace(/,?\s*no text\.?$/i,""));
-  }else if(styles.length > 1){
-    bagian.push("blending these styles together harmoniously: " +
-      styles.map(s => s.prompt_patokan_cover.replace(/,?\s*no text\.?$/i,"")).join(" + "));
-  }
-  if(detail) bagian.push(detail);
-  if(fotoRefBase64) bagian.push("use the attached reference photo as the main subject reference, keep the subject recognizable");
-  bagian.push(BORDER[borderAktif]);
-  bagian.push(NAMA_RASIO[rasioAktif]);
-  bagian.push("soft and cohesive, high quality, no text, no watermark");
-  promptTerakhir = bagian.join(", ") + ".";
-  $("kotakPrompt").textContent = promptTerakhir;
-  susunSeo(styles, subjek);
-  return promptTerakhir;
-}
-
-/* ---------- SEO & Tags ---------- */
-function susunSeo(styles, subjek){
-  if(!styles.length && !subjek){
-    seoTerakhir = "";
-    $("kotakSeo").textContent = "Judul, deskripsi, dan tags SEO akan muncul di sini setelah kamu memilih style / menulis subjek.";
-    return;
-  }
-  const namaStyle = styles.map(s => s.nama_style);
-  const subjekEn = subjek || "cute illustration";
-  const judul = (subjekEn + (namaStyle.length ? " — " + namaStyle.join(" x ") : "") + " | " + modulAktif)
-    .replace(/\s+/g, " ").slice(0, 110);
-  const deskripsi = "A " + modulAktif.toLowerCase() + " artwork of " + subjekEn +
-    (namaStyle.length ? " in " + namaStyle.join(" and ") + " style" : "") +
-    ". Perfect for microstock, printables, stickers, social media content and digital products. High quality, clean composition, ready to use.";
-  const kataSubjek = subjekEn.toLowerCase().replace(/[^a-z0-9 ]/g, " ").split(/\s+/).filter(k => k.length > 2);
-  const tags = [...new Set([
-    ...kataSubjek.slice(0, 5),
-    ...namaStyle.map(n => n.toLowerCase()),
-    modulAktif.toLowerCase(),
-    "cute illustration", "pastel art", "kawaii", "digital art", "clipart",
-    "printable", "microstock", "sticker design", "children book", "whimsical",
-    "aesthetic", "hand drawn", "storybook"
-  ])].slice(0, 15);
-  seoTerakhir = "Title: " + judul + "\n\nDescription: " + deskripsi + "\n\nTags (" + tags.length + "): " + tags.join(", ");
-  $("kotakSeo").textContent = seoTerakhir;
-}
-function salinTeks(teks, pesanSukses){
-  if(!teks){ toast("Belum ada yang bisa disalin — pilih style / tulis subjek dulu ya."); return; }
-  const cadangan = () => {
-    const ta = document.createElement("textarea");
-    ta.value = teks; document.body.appendChild(ta); ta.select();
-    try{ document.execCommand("copy"); toast(pesanSukses); }
-    catch(_){ toast("Gagal menyalin otomatis — salin manual dari kotaknya ya."); }
-    ta.remove();
-  };
-  if(navigator.clipboard && navigator.clipboard.writeText){
-    navigator.clipboard.writeText(teks).then(() => toast(pesanSukses)).catch(cadangan);
-  }else cadangan();
-}
-$("btnSalinSeo").addEventListener("click", () => { susunPrompt(); salinTeks(seoTerakhir, "SEO & tags tersalin."); });
-function gantiTab(seo){
-  $("tabPrompt").classList.toggle("aktif", !seo);
-  $("tabSeo").classList.toggle("aktif", seo);
-  $("kotakPrompt").style.display = seo ? "none" : "block";
-  $("kotakSeo").style.display = seo ? "block" : "none";
-  $("btnSalin").style.display = seo ? "none" : "";
-  $("btnSalinSeo").style.display = seo ? "" : "none";
-}
-$("tabPrompt").addEventListener("click", () => gantiTab(false));
-$("tabSeo").addEventListener("click", () => { susunPrompt(); gantiTab(true); });
-
-/* ---------- Modul & border ---------- */
-function bangunModul(){
-  const wadah = $("modulGrid");
-  wadah.innerHTML = "";
-  Object.keys(MODUL).forEach(nama => {
-    const b = document.createElement("button");
-    b.type = "button"; b.textContent = nama;
-    if(nama === modulAktif) b.classList.add("aktif");
-    b.addEventListener("click", () => {
-      modulAktif = nama;
-      wadah.querySelectorAll("button").forEach(x => x.classList.toggle("aktif", x.textContent === nama));
-      susunPrompt();
-    });
-    wadah.appendChild(b);
-  });
-}
-$("border").addEventListener("change", e => { borderAktif = e.target.value; susunPrompt(); });
-
-/* ---------- Locker ---------- */
-const KUNCI_LOCKER = "stilora_locker";
-function bacaLocker(){ try{ return JSON.parse(localStorage.getItem(KUNCI_LOCKER) || "[]"); }catch(_){ return []; } }
-function renderLocker(){
-  const daftar = bacaLocker();
-  const wadah = $("daftarLocker");
-  if(!daftar.length){
-    wadah.innerHTML = '<p style="font-size:13.5px;color:#B49B82;font-style:italic">Locker masih kosong. Simpan prompt &amp; style favoritmu pakai tombol kuning di atas ya.</p>';
-    return;
-  }
-  wadah.innerHTML = "";
-  daftar.forEach((item, i) => {
-    const div = document.createElement("div");
-    div.className = "locker-item";
-    div.innerHTML = '<div class="judul">' + esc(item.subjek || "(tanpa subjek)") + '</div>' +
-      '<div class="meta">' + esc(item.modul) + ' · ' + esc(item.rasio) +
-      (item.namaStyles && item.namaStyles.length ? ' · ' + esc(item.namaStyles.join(" + ")) : '') + '</div>' +
-      '<div class="aksi"><button type="button" class="btn-muat">Muat</button>' +
-      '<button type="button" class="btn-hapus-locker">Hapus</button></div>';
-    div.querySelector(".btn-muat").addEventListener("click", () => muatDariLocker(item));
-    div.querySelector(".btn-hapus-locker").addEventListener("click", () => {
-      const d = bacaLocker(); d.splice(i, 1);
-      localStorage.setItem(KUNCI_LOCKER, JSON.stringify(d));
-      renderLocker(); toast("Dihapus dari locker.");
-    });
-    wadah.appendChild(div);
-  });
-}
-function muatDariLocker(item){
-  $("subjek").value = item.subjek || "";
-  $("detail").value = item.detail || "";
-  modulAktif = MODUL[item.modul] ? item.modul : modulAktif;
-  borderAktif = BORDER[item.border] ? item.border : "bersih";
-  $("border").value = borderAktif;
-  rasioAktif = item.rasio || "1:1";
-  terpilih = (item.styleIds || []).filter(id => semuaStyle.some(s => s.id === id)).slice(0, 3);
-  bangunModul();
-  $("rasio").querySelectorAll("button").forEach(x => x.classList.toggle("aktif", x.dataset.rasio === rasioAktif));
-  renderChip(); renderGrid(); susunPrompt();
-  $("panelBuat").scrollIntoView({ behavior: "smooth" });
-  toast("Dimuat dari locker. Tinggal salin / generate ya.");
-}
-$("btnLocker").addEventListener("click", () => {
-  const prompt = susunPrompt();
-  if(!prompt){ toast("Pilih style atau tulis subjek dulu ya sebelum disimpan."); return; }
-  const styles = terpilih.map(id => semuaStyle.find(s => s.id === id)).filter(Boolean);
-  const daftar = bacaLocker();
-  daftar.unshift({
-    subjek: $("subjek").value.trim(), detail: $("detail").value.trim(),
-    modul: modulAktif, border: borderAktif, rasio: rasioAktif,
-    styleIds: [...terpilih], namaStyles: styles.map(s => s.nama_style),
-    prompt: prompt, waktu: Date.now()
-  });
-  localStorage.setItem(KUNCI_LOCKER, JSON.stringify(daftar.slice(0, 50)));
-  renderLocker();
-  toast("⭐ Tersimpan di locker.");
-});
-
-/* ---------- Salin prompt ---------- */
-$("btnSalin").addEventListener("click", async () => {
-  const p = susunPrompt();
-  if(!p){ toast("Pilih style atau tulis subjek dulu ya."); return; }
-  try{
-    await navigator.clipboard.writeText(p);
-    toast("Prompt tersalin. Tinggal tempel di Gemini ya.");
-  }catch(e){
-    const ta = document.createElement("textarea");
-    ta.value = p; document.body.appendChild(ta); ta.select();
-    try{ document.execCommand("copy"); toast("Prompt tersalin. Tinggal tempel di Gemini ya."); }
-    catch(_){ toast("Gagal menyalin otomatis — tekan lama kotak prompt untuk menyalin manual ya."); }
-    ta.remove();
-  }
-});
-
-/* ---------- Input subjek/detail/rasio/cari ---------- */
-$("subjek").addEventListener("input", susunPrompt);
-$("detail").addEventListener("input", susunPrompt);
-$("rasio").addEventListener("click", e => {
-  const b = e.target.closest("button[data-rasio]");
-  if(!b) return;
-  rasioAktif = b.dataset.rasio;
-  $("rasio").querySelectorAll("button").forEach(x => x.classList.toggle("aktif", x === b));
-  susunPrompt();
-});
-let timerCari;
-$("cari").addEventListener("input", e => {
-  clearTimeout(timerCari);
-  timerCari = setTimeout(() => { kataCari = e.target.value; renderGrid(); }, 180);
-});
-
-/* ---------- Foto referensi ---------- */
-$("fotoRef").addEventListener("change", e => {
-  const file = e.target.files[0];
-  if(!file){ fotoRefBase64 = null; $("pratinjauRef").style.display = "none"; $("petunjukRef").style.display = "none"; susunPrompt(); return; }
-  const reader = new FileReader();
-  reader.onload = () => {
-    const hasil = String(reader.result);
-    fotoRefBase64 = { mime: file.type || "image/png", data: hasil.split(",")[1] || "" };
-    const img = $("pratinjauRef"); img.src = hasil; img.style.display = "block";
-    $("petunjukRef").style.display = "block";
-    susunPrompt();
-  };
-  reader.readAsDataURL(file);
-});
-
-/* ---------- API Key (localStorage saja) ---------- */
-const KUNCI_KEY = "stilora_api_key";
-function perbaruiStatusKey(){
-  const ada = !!localStorage.getItem(KUNCI_KEY);
-  const el = $("statusKey");
-  el.className = "api-status " + (ada ? "ok" : "belum");
-  el.textContent = ada
-    ? "API Key tersimpan di HP ini. Kamu bisa generate langsung di Stilora."
-    : "Belum ada API Key tersimpan — mode prompt tetap bisa dipakai penuh.";
-}
-$("btnSimpanKey").addEventListener("click", () => {
-  const v = $("apiKey").value.trim();
-  if(!v){ toast("Tempel API Key-nya dulu ya."); return; }
-  localStorage.setItem(KUNCI_KEY, v);
-  $("apiKey").value = "";
-  perbaruiStatusKey();
-  toast("API Key tersimpan di HP ini.");
-});
-$("btnHapusKey").addEventListener("click", () => {
-  localStorage.removeItem(KUNCI_KEY);
-  $("apiKey").value = "";
-  perbaruiStatusKey();
-  toast("API Key sudah dihapus dari HP ini.");
-});
-
-/* ---------- Generate gambar ---------- */
-const RASIO_API = { "1:1":"1:1", "4:5":"3:4", "3:4":"3:4", "9:16":"9:16", "16:9":"16:9" };
-function pesanGenerate(teks, jenis){
-  const el = $("pesan"); el.textContent = teks; el.className = jenis || "";
-}
-$("btnGenerate").addEventListener("click", async () => {
-  const key = localStorage.getItem(KUNCI_KEY);
-  if(!key){
-    pesanGenerate("Isi dan simpan API Key kamu dulu ya untuk generate langsung. Atau pakai mode prompt gratis di atas.", "error");
-    $("apiKey").focus();
-    return;
-  }
-  const prompt = susunPrompt();
-  if(!prompt){
-    pesanGenerate("Pilih style atau tulis subjek gambar dulu ya.", "error");
-    return;
-  }
-  const btn = $("btnGenerate");
-  btn.disabled = true;
-  btn.innerHTML = '<span class="spinner"></span> Sedang menggambar...';
-  pesanGenerate("Sebentar ya, gambarnya sedang dibuat...", "");
-  $("hasilWrap").style.display = "none";
-
-  const parts = [{ text: prompt }];
-  if(fotoRefBase64 && fotoRefBase64.data){
-    parts.push({ inlineData: { mimeType: fotoRefBase64.mime, data: fotoRefBase64.data } });
-  }
-  try{
-    const res = await fetch("https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-image:generateContent", {
-      method: "POST",
-      headers: { "Content-Type": "application/json", "x-goog-api-key": key },
-      body: JSON.stringify({
-        contents: [{ parts: parts }],
-        generationConfig: {
-          responseModalities: ["TEXT", "IMAGE"],
-          imageConfig: { aspectRatio: RASIO_API[rasioAktif] || "1:1" }
-        }
-      })
-    });
-    const data = await res.json().catch(() => null);
-    if(!res.ok){
-      const kode = res.status;
-      if(kode === 400 || kode === 401 || kode === 403){
-        pesanGenerate("API Key-nya sepertinya tidak valid atau belum aktif. Cek lagi key dari Google AI Studio, lalu simpan ulang ya.", "error");
-      }else if(kode === 429){
-        pesanGenerate("Kuota API Key kamu lagi habis / kena batas. Tunggu sebentar lalu coba lagi, atau pakai mode prompt gratis dulu ya.", "error");
-      }else{
-        pesanGenerate("Generate gagal (kode " + kode + "). Coba lagi sebentar lagi ya, atau pakai mode prompt gratis.", "error");
+    function updateApiKeyBadge() {
+      const iconEl = document.getElementById('apiKeyBtnIcon');
+      const textEl = document.getElementById('apiKeyBtnText');
+      const btn = document.getElementById('openApiKeyBtn');
+      if (!btn) return;
+      if (state.apiKey && state.apiKey.trim()) {
+        if (iconEl) iconEl.textContent = '✅';
+        if (textEl) textEl.textContent = 'Key Aktif';
+        btn.classList.add('border-[#A6B698]', 'bg-[#EEF3E8]');
+        btn.classList.remove('border-[#E5D4C3]', 'bg-[#FFFDF9]');
+      } else {
+        if (iconEl) iconEl.textContent = '🔑';
+        if (textEl) textEl.textContent = 'API Key';
+        btn.classList.remove('border-[#A6B698]', 'bg-[#EEF3E8]');
+        btn.classList.add('border-[#E5D4C3]', 'bg-[#FFFDF9]');
       }
-      return;
     }
-    const partsHasil = (data && data.candidates && data.candidates[0] &&
-      data.candidates[0].content && data.candidates[0].content.parts) || [];
-    const gambar = partsHasil.find(p => p.inlineData && p.inlineData.data);
-    if(!gambar){
-      pesanGenerate("Gemini belum mengembalikan gambar untuk prompt ini. Coba ubah subjeknya sedikit, lalu generate lagi ya.", "error");
-      return;
-    }
-    const mime = gambar.inlineData.mimeType || "image/png";
-    const src = "data:" + mime + ";base64," + gambar.inlineData.data;
-    $("hasilGambar").src = src;
-    const unduh = $("btnUnduh");
-    unduh.href = src;
-    unduh.download = "stilora-hasil." + (mime.includes("jpeg") || mime.includes("jpg") ? "jpg" : "png");
-    $("hasilWrap").style.display = "block";
-    pesanGenerate("Jadi! Gambarnya sudah siap, bisa langsung kamu unduh.", "sukses");
-    $("hasilWrap").scrollIntoView({ behavior: "smooth", block: "center" });
-  }catch(e){
-    pesanGenerate("Koneksi ke Google gagal. Cek internet kamu lalu coba lagi ya.", "error");
-  }finally{
-    btn.disabled = false;
-    btn.textContent = "✨ Buat Gambar Sekarang →";
-  }
-});
 
-/* ---------- Mulai ---------- */
-perbaruiStatusKey();
-bangunModul();
-renderChip();
-renderLocker();
-muatData();
-</script>
+    function saveLockerStorage() {
+      try {
+        localStorage.setItem('stilora_locker', JSON.stringify(state.locker));
+      } catch (e) {
+        // Ignore storage errors inside restricted preview sandboxes
+      }
+    }
+
+    // ---------- Helpers ----------
+    let toastTimer = null;
+    function showToast(msg) {
+      const el = document.getElementById('toast');
+      if (!el) return;
+      el.textContent = msg;
+      el.classList.remove('opacity-0', 'translate-y-2', 'pointer-events-none');
+      el.classList.add('opacity-100', 'translate-y-0');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        el.classList.add('opacity-0', 'translate-y-2', 'pointer-events-none');
+        el.classList.remove('opacity-100', 'translate-y-0');
+      }, 2400);
+    }
+
+    function copyText(text) {
+      if (!text) return;
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand('copy');
+        showToast('📋 Berhasil disalin!');
+      } catch (e) {
+        showToast('Gagal menyalin teks.');
+      }
+      document.body.removeChild(ta);
+    }
+
+    function stripBorderWords(prompt) {
+      return (prompt || '')
+        .replace(/\bdie-?cut sticker\b/gi, 'clean illustration')
+        .replace(/\bwith clean white border\b/gi, '')
+        .replace(/\bwith thick white outline\b/gi, '')
+        .replace(/\bwith white sticker (border|edge|outline)\b/gi, '')
+        .replace(/\bwith white (border|edge|outline|contour)\b/gi, '')
+        .replace(/\bwith crisp white (border|edge|outline)\b/gi, '')
+        .replace(/\bsticker (design|illustration|edge|border|outline)\b/gi, 'illustration')
+        .replace(/,\s*,+/g, ',')
+        .replace(/\s{2,}/g, ' ')
+        .trim();
+    }
+
+    // ---------- Render Modules ----------
+    const MOD_SHAPE_COLORS = {
+      clipart_bulk: ['#F3B6B9', '#D9858A'],
+      stiker: ['#F2D28B', '#D9A84E'],
+      worksheet: ['#C5D1B9', '#8EA57B'],
+      pattern: ['#D8C7E8', '#A58BBE'],
+      ilustrasi: ['#B8D8E8', '#7FAEC6'],
+      foto_produk: ['#F8CFAF', '#D99E73'],
+      mockup: ['#E5D4C3', '#B89B82'],
+      img2art: ['#F5C4D8', '#CC8BA6'],
+    };
+
+    function renderModules() {
+      const grid = document.getElementById('moduleGrid');
+      const badge = document.getElementById('activeModuleBadge');
+      const borderWrap = document.getElementById('borderOptionWrap');
+      if (!grid) return;
+
+      grid.innerHTML = MODULES.map((m, idx) => {
+        const active = m.id === state.moduleId;
+        const [bg1, border1] = MOD_SHAPE_COLORS[m.id] || ['#F3B6B9', '#D9858A'];
+        const delay = (idx * 0.22).toFixed(2);
+        return `
+          <button data-mod="${m.id}" style="${active ? '' : `background:${bg1}33; border-color:${border1};`} animation-delay:-${delay}s;" class="mod-pill ${active ? 'mod-pill-active bg-[#EAA5A8] border-2 border-solid border-[#D9858A] text-white shadow-sm' : 'border-2 border-dashed text-[#6B5046] hover:brightness-95'} flex items-center justify-center px-3 py-3 text-center cursor-pointer">
+            <span class="text-[11px] sm:text-xs font-extrabold leading-tight tracking-wide">${m.name}</span>
+          </button>
+        `;
+      }).join('');
+
+      const activeMod = MODULES.find(m => m.id === state.moduleId) || MODULES[0];
+      if (badge) badge.textContent = activeMod.name;
+      if (borderWrap) {
+        const isSingle = activeMod.id === 'clipart_bulk' || activeMod.id === 'stiker';
+        borderWrap.classList.toggle('hidden', !isSingle);
+      }
+
+      renderExtraControls();
+
+      grid.querySelectorAll('button[data-mod]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.moduleId = btn.dataset.mod;
+          renderModules();
+          syncPromptAndSeo();
+        });
+      });
+    }
+
+    // ---------- Render Extra Module Controls (Clipart Bulk, Worksheet & Foto Produk) ----------
+    function renderExtraControls() {
+      const box = document.getElementById('extraControls');
+      if (!box) return;
+
+      if (state.moduleId === 'clipart_bulk') {
+        box.classList.remove('hidden');
+        box.innerHTML = `
+          <p class="text-[11px] font-extrabold text-[#49553E]">🎁 Jumlah Item Terpisah (Clipart Bulk)</p>
+          <div>
+            <select id="bulkCountSelect" class="w-full px-3 py-2 rounded-xl bg-[#FFFDF9] border border-[#C5D1B9] text-[11px] font-bold text-[#5C443B]">
+              <option value="1">1 Item Tunggal (Fokus Maksimal)</option>
+              <option value="4">4 Item Terpisah (Grid 2×2)</option>
+              <option value="6">6 Item Terpisah (Grid 2×3)</option>
+              <option value="9">9 Item Terpisah (Grid 3×3)</option>
+            </select>
+          </div>
+          <p class="text-[10px] font-bold text-[#5F6F52]">Tip: Jarak antar item akan diatur lebar &amp; rapi supaya gampang dipotong satu-satu di Canva/Photoshop.</p>
+        `;
+        const bulkEl = document.getElementById('bulkCountSelect');
+        bulkEl.value = String(state.bulkCount);
+        bulkEl.addEventListener('change', e => {
+          state.bulkCount = Number(e.target.value);
+          syncPromptAndSeo();
+        });
+      } else if (state.moduleId === 'worksheet') {
+        box.classList.remove('hidden');
+        box.innerHTML = `
+          <p class="text-[11px] font-extrabold text-[#49553E]">📝 Pengaturan Khusus Worksheet Anak</p>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-2">
+            <div>
+              <label class="block text-[10px] font-extrabold text-[#5F6F52] mb-1">Jenis Aktivitas</label>
+              <select id="wsTypeSelect" class="w-full px-2.5 py-2 rounded-xl bg-[#FFFDF9] border border-[#C5D1B9] text-[11px] font-bold text-[#5C443B]">
+                <option value="Coloring Page">Coloring Page (Mewarnai)</option>
+                <option value="Tracing & Garis">Tracing &amp; Garis (Pre-Writing)</option>
+                <option value="Berhitung Objek">Berhitung Objek (Counting Grid)</option>
+                <option value="Maze / Labirin">Maze / Labirin Sederhana</option>
+                <option value="Matching Shadow">Matching Shadow (Cocokkan Bayangan)</option>
+                <option value="Cut & Paste">Cut &amp; Paste (Gunting &amp; Tempel)</option>
+                <option value="Connect the Dots">Connect the Dots (Hubungkan Titik)</option>
+                <option value="Symmetry Drawing">Symmetry Drawing (Gambar Simetris)</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-[10px] font-extrabold text-[#5F6F52] mb-1">Rentang Usia</label>
+              <select id="wsAgeSelect" class="w-full px-2.5 py-2 rounded-xl bg-[#FFFDF9] border border-[#C5D1B9] text-[11px] font-bold text-[#5C443B]">
+                <option value="3–5 Tahun (PAUD / TK)">3–5 Tahun (PAUD / TK)</option>
+                <option value="6–8 Tahun (SD Awal)">6–8 Tahun (SD Awal)</option>
+                <option value="9–12 Tahun (SD Atas)">9–12 Tahun (SD Atas)</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-[10px] font-extrabold text-[#5F6F52] mb-1">Tampilan Warna</label>
+              <select id="wsColorSelect" class="w-full px-2.5 py-2 rounded-xl bg-[#FFFDF9] border border-[#C5D1B9] text-[11px] font-bold text-[#5C443B]">
+                <option value="bw">Hitam-Putih Bersih (Siap Cetak)</option>
+                <option value="pastel">Berwarna Pastel Lembut</option>
+              </select>
+            </div>
+          </div>
+        `;
+        const wsTypeEl = document.getElementById('wsTypeSelect');
+        const wsAgeEl = document.getElementById('wsAgeSelect');
+        const wsColorEl = document.getElementById('wsColorSelect');
+        wsTypeEl.value = state.wsType;
+        wsAgeEl.value = state.wsAge;
+        wsColorEl.value = state.wsColor;
+        wsTypeEl.addEventListener('change', e => { state.wsType = e.target.value; syncPromptAndSeo(); });
+        wsAgeEl.addEventListener('change', e => { state.wsAge = e.target.value; syncPromptAndSeo(); });
+        wsColorEl.addEventListener('change', e => { state.wsColor = e.target.value; syncPromptAndSeo(); });
+      } else if (state.moduleId === 'foto_produk') {
+        box.classList.remove('hidden');
+        box.innerHTML = `
+          <p class="text-[11px] font-extrabold text-[#49553E]">📸 Pengaturan Khusus Foto Produk</p>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+            <div>
+              <label class="block text-[10px] font-extrabold text-[#5F6F52] mb-1">Latar / Setting Foto</label>
+              <select id="photoSettingSelect" class="w-full px-2.5 py-2 rounded-xl bg-[#FFFDF9] border border-[#C5D1B9] text-[11px] font-bold text-[#5C443B]">
+                <option value="Minimalist Studio Pedestal">Minimalist Studio Pedestal</option>
+                <option value="Sunlit Wooden Cafe Table">Sunlit Wooden Cafe Table</option>
+                <option value="Lush Botanical Garden">Lush Botanical Garden</option>
+                <option value="Marble & Pastel Linen">Marble &amp; Pastel Linen</option>
+                <option value="Clean Pure White E-Commerce">Clean Pure White E-Commerce</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-[10px] font-extrabold text-[#5F6F52] mb-1">Pencahayaan</label>
+              <select id="photoLightingSelect" class="w-full px-2.5 py-2 rounded-xl bg-[#FFFDF9] border border-[#C5D1B9] text-[11px] font-bold text-[#5C443B]">
+                <option value="Soft Natural Daylight">Soft Natural Daylight</option>
+                <option value="Warm Golden Hour">Warm Golden Hour</option>
+                <option value="Crisp Commercial Studio Light">Crisp Commercial Studio Light</option>
+                <option value="Airy Morning Window Shadow">Airy Morning Window Shadow</option>
+              </select>
+            </div>
+          </div>
+          <div class="flex items-center justify-between gap-2 pt-1">
+            <label class="cursor-pointer px-3 py-1.5 rounded-full bg-[#FFFDF9] border border-[#A6B698] text-[11px] font-extrabold text-[#49553E] hover:bg-[#F8EFE2]">
+              📷 Upload Foto Produk Asli
+              <input id="productRefUpload" type="file" accept="image/*" class="hidden" />
+            </label>
+            <span id="productRefStatus" class="text-[10px] font-bold text-[#5F6F52] truncate">${state.productRefName ? '✅ ' + state.productRefName : 'Opsional'}</span>
+          </div>
+        `;
+        const sEl = document.getElementById('photoSettingSelect');
+        const lEl = document.getElementById('photoLightingSelect');
+        sEl.value = state.photoSetting;
+        lEl.value = state.photoLighting;
+        sEl.addEventListener('change', e => { state.photoSetting = e.target.value; syncPromptAndSeo(); });
+        lEl.addEventListener('change', e => { state.photoLighting = e.target.value; syncPromptAndSeo(); });
+        document.getElementById('productRefUpload').addEventListener('change', e => {
+          const file = e.target.files?.[0];
+          if (!file) return;
+          const reader = new FileReader();
+          reader.onload = () => {
+            state.productRefName = file.name;
+            state.productRefMime = file.type || 'image/png';
+            state.productRefBase64 = String(reader.result).split(',')[1];
+            const st = document.getElementById('productRefStatus');
+            if (st) st.textContent = '✅ ' + file.name;
+            showToast('Foto produk asli siap dijadikan referensi!');
+          };
+          reader.readAsDataURL(file);
+        });
+      } else if (state.moduleId === 'img2art') {
+        box.classList.remove('hidden');
+        box.innerHTML = `
+          <p class="text-[11px] font-extrabold text-[#49553E]">🪄 Unggah Foto untuk Diubah Jadi Art</p>
+          <div class="flex flex-wrap items-center gap-2.5">
+            <label class="cursor-pointer px-3.5 py-2 rounded-full bg-[#FFFDF9] border-2 border-[#A6B698] text-[11px] font-extrabold text-[#49553E] hover:bg-[#F8EFE2] transition">
+              📷 Pilih Foto Asli
+              <input id="img2ArtUpload" type="file" accept="image/*" class="hidden" />
+            </label>
+            <span id="img2ArtStatus" class="text-[10px] font-bold text-[#5F6F52] truncate flex-1 min-w-[120px]">
+              ${state.img2ArtName ? '✅ ' + state.img2ArtName : 'Belum ada foto dipilih'}
+            </span>
+            ${state.img2ArtPreviewUrl ? `
+              <button id="clearImg2ArtBtn" class="px-2.5 py-1 rounded-full bg-[#F3B6B9] text-[10px] font-extrabold text-[#5C443B] cursor-pointer">
+                Hapus
+              </button>
+            ` : ''}
+          </div>
+          ${state.img2ArtPreviewUrl ? `
+            <div class="pt-1">
+              <img src="${state.img2ArtPreviewUrl}" alt="Preview Foto Image to Art" class="w-24 h-24 rounded-2xl object-cover border-2 border-[#C5D1B9] bg-white shadow-sm" />
+            </div>
+          ` : ''}
+          <p class="text-[10px] font-bold text-[#5F6F52]">Tip: Foto yang kamu unggah akan diubah mengikuti style polaroid yang kamu pilih di bagian 3.</p>
+        `;
+        document.getElementById('img2ArtUpload')?.addEventListener('change', e => {
+          const file = e.target.files?.[0];
+          if (!file) return;
+          const reader = new FileReader();
+          reader.onload = () => {
+            const dataUrl = String(reader.result);
+            state.img2ArtName = file.name;
+            state.img2ArtMime = file.type || 'image/png';
+            state.img2ArtBase64 = dataUrl.split(',')[1];
+            state.img2ArtPreviewUrl = dataUrl;
+            renderExtraControls();
+            syncPromptAndSeo();
+            showToast('🪄 Foto siap diubah jadi Art!');
+          };
+          reader.readAsDataURL(file);
+        });
+        document.getElementById('clearImg2ArtBtn')?.addEventListener('click', () => {
+          state.img2ArtName = null;
+          state.img2ArtBase64 = null;
+          state.img2ArtPreviewUrl = '';
+          renderExtraControls();
+          syncPromptAndSeo();
+        });
+      } else if (state.moduleId === 'mockup') {
+        box.classList.remove('hidden');
+        box.innerHTML = `
+          <p class="text-[11px] font-extrabold text-[#49553E]">📦 Unggah Desain / Foto untuk Mockup</p>
+          <div class="flex flex-wrap items-center gap-2.5">
+            <label class="cursor-pointer px-3.5 py-2 rounded-full bg-[#FFFDF9] border-2 border-[#A6B698] text-[11px] font-extrabold text-[#49553E] hover:bg-[#F8EFE2] transition">
+              📷 Pilih Desain / Foto
+              <input id="mockupDesignUpload" type="file" accept="image/*" class="hidden" />
+            </label>
+            <span id="mockupDesignStatus" class="text-[10px] font-bold text-[#5F6F52] truncate flex-1 min-w-[120px]">
+              ${state.mockupDesignName ? '✅ ' + state.mockupDesignName : 'Belum ada desain dipilih'}
+            </span>
+            ${state.mockupDesignPreviewUrl ? `
+              <button id="clearMockupDesignBtn" class="px-2.5 py-1 rounded-full bg-[#F3B6B9] text-[10px] font-extrabold text-[#5C443B] cursor-pointer">
+                Hapus
+              </button>
+            ` : ''}
+          </div>
+          ${state.mockupDesignPreviewUrl ? `
+            <div class="pt-1">
+              <img src="${state.mockupDesignPreviewUrl}" alt="Preview Desain Mockup" class="w-24 h-24 rounded-2xl object-cover border-2 border-[#C5D1B9] bg-white shadow-sm" />
+            </div>
+          ` : ''}
+          <p class="text-[10px] font-bold text-[#5F6F52]">Tip: Desain ini akan otomatis ditempelkan ke produk mockup sesuai style polaroid yang kamu pilih.</p>
+        `;
+        document.getElementById('mockupDesignUpload')?.addEventListener('change', e => {
+          const file = e.target.files?.[0];
+          if (!file) return;
+          const reader = new FileReader();
+          reader.onload = () => {
+            const dataUrl = String(reader.result);
+            state.mockupDesignName = file.name;
+            state.mockupDesignMime = file.type || 'image/png';
+            state.mockupDesignBase64 = dataUrl.split(',')[1];
+            state.mockupDesignPreviewUrl = dataUrl;
+            renderExtraControls();
+            syncPromptAndSeo();
+            showToast('📦 Desain mockup siap digunakan!');
+          };
+          reader.readAsDataURL(file);
+        });
+        document.getElementById('clearMockupDesignBtn')?.addEventListener('click', () => {
+          state.mockupDesignName = null;
+          state.mockupDesignBase64 = null;
+          state.mockupDesignPreviewUrl = '';
+          renderExtraControls();
+          syncPromptAndSeo();
+        });
+      } else {
+        box.classList.add('hidden');
+        box.innerHTML = '';
+      }
+    }
+
+    // ---------- Render Style Polaroid Cards ----------
+    function renderStyles() {
+      const q = state.search.toLowerCase().trim();
+      const filtered = STYLES.filter(s => {
+        const matchCat = state.category === 'Semua' || s.cat === state.category;
+        const matchQ = !q || s.name.toLowerCase().includes(q) || s.cat.toLowerCase().includes(q) || s.id.includes(q);
+        return matchCat && matchQ;
+      });
+
+      const totalPages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
+      if (state.page > totalPages) state.page = totalPages;
+      const slice = filtered.slice((state.page - 1) * PAGE_SIZE, state.page * PAGE_SIZE);
+
+      document.getElementById('styleCountBadge').textContent = `${filtered.length} Style`;
+      document.getElementById('pageInfo').textContent = `Halaman ${state.page} / ${totalPages}`;
+      document.getElementById('prevPageBtn').disabled = state.page <= 1;
+      document.getElementById('nextPageBtn').disabled = state.page >= totalPages;
+
+      const grid = document.getElementById('styleGrid');
+      if (slice.length === 0) {
+        grid.innerHTML = `<div class="col-span-2 sm:col-span-3 text-center py-6 text-xs font-bold text-[#8C6D60]">Tidak ada style yang cocok dengan pencarianmu.</div>`;
+        return;
+      }
+
+      grid.innerHTML = slice.map((s, idx) => {
+        const isSelected = state.selectedStyleIds.includes(s.id);
+        const tapeColor = TAPE_COLORS[(idx + state.page) % TAPE_COLORS.length];
+        const fallback = `https://placehold.co/300x340/F5E2D6/6B5046?text=${encodeURIComponent(s.name)}`;
+        return `
+          <button data-style="${s.id}" class="polaroid-card relative p-2 pt-3 text-left flex flex-col cursor-pointer ${isSelected ? 'selected' : ''}">
+            <div class="washi-tape" style="background:${tapeColor};"></div>
+            <div class="polaroid-arch aspect-[4/5] w-full bg-[#F5EADC] border border-[#E5D4C3]">
+              <img src="${s.img}" alt="${s.name}" onerror="this.onerror=null;this.src='${fallback}'" class="w-full h-full object-cover" />
+            </div>
+            <div class="mt-2 px-1 space-y-0.5">
+              <div class="flex items-start justify-between gap-1">
+                <span class="text-[11px] font-extrabold text-[#5C443B] leading-snug">${s.name}</span>
+                <span class="text-xs shrink-0">${isSelected ? '💖' : '🤍'}</span>
+              </div>
+              <p class="text-[10px] font-bold text-[#8C6D60] leading-tight">${s.cat}</p>
+            </div>
+          </button>
+        `;
+      }).join('');
+
+      grid.querySelectorAll('button').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const id = btn.dataset.style;
+          if (state.selectedStyleIds.includes(id)) {
+            state.selectedStyleIds = state.selectedStyleIds.filter(x => x !== id);
+          } else {
+            if (state.selectedStyleIds.length >= 3) {
+              showToast('✨ Maksimal 3 style untuk collab! Hapus salah satu dulu ya.');
+              return;
+            }
+            state.selectedStyleIds = [...state.selectedStyleIds, id];
+          }
+          renderSelectedStyles();
+          renderStyles();
+          syncPromptAndSeo();
+        });
+      });
+    }
+
+    // ---------- Build Detailed English Prompt & Full English SEO ----------
+    function syncPromptAndSeo() {
+      const mod = MODULES.find(m => m.id === state.moduleId) || MODULES[0];
+      const rawConcept = (document.getElementById('conceptInput').value || '').trim();
+      const concept = rawConcept || 'your chosen subject';
+      const ratio = document.getElementById('aspectRatio').value;
+      const borderMode = document.getElementById('borderMode').value;
+
+      const selected = state.selectedStyleIds.map(id => STYLES.find(s => s.id === id)).filter(Boolean);
+      let stylePrompt = selected.map(s => s.prompt).join(', ');
+      if (state.localStyleName) {
+        stylePrompt = `${stylePrompt ? stylePrompt + ', ' : ''}closely matching the artistic medium, brushwork, and color palette of the uploaded reference image (${state.localStyleName})`;
+      }
+      if (!stylePrompt) {
+        stylePrompt = 'charming soft pastel hand-drawn illustration, balanced warm-neutral color harmony, delicate surface texture, crisp clean contours';
+      }
+
+      const isSingleMod = mod.id === 'stiker' || (mod.id === 'clipart_bulk' && state.bulkCount === 1);
+      const isBulkGrid = mod.id === 'clipart_bulk' && state.bulkCount > 1;
+      if ((isSingleMod || isBulkGrid) && borderMode === 'none') {
+        stylePrompt = stripBorderWords(stylePrompt);
+      }
+
+      const rules = [];
+      if (isBulkGrid || isSingleMod) {
+        rules.push('ONE single isolated subject perfectly centered with balanced negative space inside the frame, NO grid, NO collage, NO sticker sheet, NO multiple objects');
+        if (borderMode === 'none') {
+          rules.push('isolated directly on a pure solid #FFFFFF white background, NO die-cut white border, NO sticker outline, NO drop shadow');
+        } else {
+          rules.push('clean uniform thick white die-cut sticker border wrapping the single subject, centered on a plain light background');
+        }
+      } else if (mod.id === 'pattern') {
+        rules.push('true seamless repeating tile pattern, balanced even element distribution, harmonious scale variation, edge-to-edge tiling with zero visible seams');
+      } else if (mod.id === 'worksheet') {
+        const wsRulesMap = {
+          'Coloring Page': 'simple bold coloring book page featuring ONE clear centered subject, large open shapes easy for children to color, smooth closed black outlines of consistent thickness, zero clutter, zero distorted anatomy, zero random text',
+          'Tracing & Garis': 'structured pre-writing tracing worksheet layout with neat horizontal dashed guide lines (straight, wavy, zigzag, gentle loops), clear start-point dot and finish icon on each row, evenly spaced margins, zero garbled letters or stray text',
+          'Berhitung Objek': 'clean counting activity worksheet organized in neat rectangular grid boxes, identical clearly separated countable objects inside each box, uniform sizing, generous padding, zero merged objects, zero deformed shapes, zero random numbers',
+          'Maze / Labirin': 'kid-friendly printable maze puzzle with ONE clear entry opening and ONE clear exit opening, wide unobstructed solvable pathways, crisp uniform dark walls, zero impossible blocked walls, zero messy intersecting lines',
+          'Matching Shadow': 'neat shadow-matching worksheet with two balanced vertical columns: 4 distinct cute object illustrations on the left column and their exact matching solid black silhouettes on the right column, evenly spaced, zero extra limbs, zero text',
+          'Cut & Paste': 'printable cut-and-paste craft activity sheet featuring clean dashed scissor-cutting outlines around each distinct piece, wide spacing between shapes, flat 2D print-ready layout, zero overlapping pieces, zero text',
+          'Connect the Dots': 'simple connect-the-dots silhouette outline constructed from evenly spaced bold round dots forming one recognizable cute shape, smooth clear contour, generous whitespace, zero messy crisscrossing lines',
+          'Symmetry Drawing': 'clean symmetry drawing practice sheet divided straight down the center by one crisp vertical dashed mirror axis, LEFT half displays a finished crisp half-illustration, RIGHT half provides completely blank mirror space over a faint light grid for kids to complete',
+        };
+        rules.push(`printable kids ${state.wsType} worksheet specifically tailored for ages ${state.wsAge}, ${wsRulesMap[state.wsType] || 'clean neat educational page, zero anomalies, zero distorted shapes'}`);
+        if (state.wsColor === 'bw') {
+          rules.push('crisp thick pure black-and-white line art on a solid pure white print-ready page, high contrast, zero gray shading, zero gradients, zero paper noise');
+        } else {
+          rules.push('clean soft pastel educational illustration on a solid pure white printable page, crisp outlines, balanced readable whitespace');
+        }
+      } else if (mod.id === 'foto_produk') {
+        rules.push(`commercial product photography set in ${state.photoSetting}, illuminated by ${state.photoLighting}, sharp realistic textures, shallow depth of field`);
+      }
+
+      const finalPrompt = [
+        `${mod.enLabel} of ${concept}`,
+        stylePrompt,
+        ...rules,
+        'clean composition, harmonious color balance, crisp edges',
+        `no text, no letters, no watermark, no signature, no logo --ar ${ratio}`
+      ].filter(Boolean).join(', ');
+
+      const promptEl = document.getElementById('promptOutput');
+      if (promptEl) promptEl.value = finalPrompt;
+
+      // Full English SEO (Title, Description, Tags)
+      const styleLabel = selected.length ? selected.map(s => s.name).join(' ') : 'Pastel Cute';
+      const titleSubject = rawConcept || 'Cute Illustration';
+      const titleEl = document.getElementById('seoTitle');
+      const descEl = document.getElementById('seoDesc');
+      const tagsEl = document.getElementById('seoTags');
+      if (titleEl) {
+        titleEl.value = `${titleSubject} - ${styleLabel} ${mod.enLabel} Digital Download`;
+      }
+      if (descEl) {
+        descEl.value = `High-resolution ${titleSubject.toLowerCase()} created in a refined ${styleLabel.toLowerCase()} aesthetic (${mod.enLabel.toLowerCase()}). Clean, print-ready composition with crisp details and zero text or watermarks. Perfect for digital downloads, stickers, stationery, printables, kids activities, social media, and commercial creative projects.`;
+      }
+      if (tagsEl) {
+        const baseTags = [
+          titleSubject.toLowerCase(),
+          styleLabel.toLowerCase(),
+          mod.enLabel.toLowerCase(),
+          'cute illustration',
+          'pastel art',
+          'digital download',
+          'printable art',
+          'clipart',
+          'kawaii aesthetic',
+          'commercial use',
+          'stationery design',
+          'high resolution png'
+        ];
+        if (mod.id === 'worksheet') baseTags.push('kids worksheet', 'printable activity', 'educational printable');
+        if (mod.id === 'foto_produk') baseTags.push('product photography', 'commercial mockup', 'studio lighting');
+        if (mod.id === 'pattern') baseTags.push('seamless pattern', 'repeating tile', 'fabric design');
+        tagsEl.value = [...new Set(baseTags)].join(', ');
+      }
+    }
+
+    // ---------- Render Categories ----------
+    function renderCategories() {
+      const wrap = document.getElementById('categoryChips');
+      if (!wrap) return;
+      const cats = ['Semua', ...new Set(STYLES.map(s => s.cat))];
+      wrap.innerHTML = cats.map(c => {
+        const active = c === state.category;
+        const icon = CAT_ICONS[c] || '✨';
+        return `
+          <button data-cat="${c}" class="px-3 py-1.5 rounded-full border-2 text-[11px] font-extrabold whitespace-nowrap flex items-center gap-1 transition cursor-pointer shrink-0 ${
+            active
+              ? 'bg-[#EAA5A8] border-[#D9858A] text-white shadow-sm'
+              : 'bg-[#FFFDF9] border-[#E5D4C3] text-[#6B5046] hover:bg-[#F8EFE2]'
+          }">
+            <span>${icon}</span>
+            <span>${c}</span>
+          </button>
+        `;
+      }).join('');
+
+      wrap.querySelectorAll('button[data-cat]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.category = btn.dataset.cat;
+          state.page = 1;
+          renderCategories();
+          renderStyles();
+        });
+      });
+    }
+
+    // ---------- Render Selected Styles Bar ----------
+    function renderSelectedStyles() {
+      const bar = document.getElementById('selectedStylesBar');
+      const list = document.getElementById('selectedStylesList');
+      if (!bar || !list) return;
+
+      const items = [];
+      state.selectedStyleIds.forEach(id => {
+        const s = STYLES.find(x => x.id === id);
+        if (s) items.push({ key: id, label: s.name });
+      });
+      if (state.localStyleName) {
+        items.push({ key: '__local__', label: `📷 ${state.localStyleName}` });
+      }
+
+      if (!items.length) {
+        bar.classList.add('hidden');
+        list.innerHTML = '';
+        return;
+      }
+
+      bar.classList.remove('hidden');
+      list.innerHTML = items.map(it => `
+        <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-[#FFFDF9] border border-[#EBD29B] text-[11px] font-extrabold text-[#6B5046]">
+          <span>${it.label}</span>
+          <button data-rm="${it.key}" class="text-[#B85C62] font-black leading-none ml-0.5 cursor-pointer">×</button>
+        </span>
+      `).join('');
+
+      list.querySelectorAll('button[data-rm]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const k = btn.dataset.rm;
+          if (k === '__local__') {
+            state.localStyleName = null;
+            state.localStyleBase64 = null;
+          } else {
+            state.selectedStyleIds = state.selectedStyleIds.filter(x => x !== k);
+          }
+          renderSelectedStyles();
+          renderStyles();
+          syncPromptAndSeo();
+        });
+      });
+    }
+
+    // ---------- Render Locker ----------
+    function renderLocker() {
+      const countEl = document.getElementById('savedCount');
+      const list = document.getElementById('lockerList');
+      if (countEl) countEl.textContent = String(state.locker.length);
+      if (!list) return;
+
+      if (!state.locker.length) {
+        list.innerHTML = `<p class="text-center text-xs font-bold text-[#8C6D60] py-6">Belum ada prompt atau style yang disimpan.</p>`;
+        return;
+      }
+
+      list.innerHTML = state.locker.map((item, idx) => `
+        <div class="rounded-2xl bg-[#FBF3E7] border border-[#E5D4C3] p-3 flex items-start gap-3">
+          ${item.imgUrl ? `<img src="${item.imgUrl}" alt="${item.concept}" class="w-16 h-16 rounded-xl object-cover border border-[#E5D4C3] bg-white shrink-0" />` : `<div class="w-16 h-16 rounded-xl bg-[#FFFDF9] border border-[#E5D4C3] flex items-center justify-center text-xl shrink-0">📝</div>`}
+          <div class="flex-1 min-w-0 space-y-1">
+            <div class="flex items-start justify-between gap-2">
+              <div class="min-w-0">
+                <p class="text-xs font-extrabold text-[#5C443B] truncate">${item.concept}</p>
+                <p class="text-[10px] font-bold text-[#8C6D60] truncate">${item.modName} • ${item.styleName}</p>
+              </div>
+              <div class="flex items-center gap-1 shrink-0">
+                <button data-lcopy="${idx}" class="px-2 py-1 rounded-full bg-[#C5D1B9] text-[10px] font-extrabold text-[#3F4A35]">Salin</button>
+                <button data-ldel="${idx}" class="px-2 py-1 rounded-full bg-[#F3B6B9] text-[10px] font-extrabold text-[#5C443B]">Hapus</button>
+              </div>
+            </div>
+            <p class="text-[10px] font-semibold text-[#6B5046] line-clamp-2">${item.prompt}</p>
+          </div>
+        </div>
+      `).join('');
+
+      list.querySelectorAll('button[data-lcopy]').forEach(btn => {
+        btn.addEventListener('click', () => copyText(state.locker[Number(btn.dataset.lcopy)]?.prompt || ''));
+      });
+      list.querySelectorAll('button[data-ldel]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.locker.splice(Number(btn.dataset.ldel), 1);
+          saveLockerStorage();
+          renderLocker();
+        });
+      });
+    }
+
+    // ---------- Load 475 Styles from GitHub CSV ----------
+    function parseCsvLine(line) {
+      const out = [];
+      let cur = '';
+      let inQuotes = false;
+      for (let i = 0; i < line.length; i++) {
+        const ch = line[i];
+        if (ch === '"') {
+          if (inQuotes && line[i + 1] === '"') { cur += '"'; i++; }
+          else inQuotes = !inQuotes;
+        } else if (ch === ',' && !inQuotes) {
+          out.push(cur);
+          cur = '';
+        } else {
+          cur += ch;
+        }
+      }
+      out.push(cur);
+      return out;
+    }
+
+    async function loadStylesFromGitHub() {
+      try {
+        const res = await fetch(CSV_URL);
+        if (!res.ok) return;
+        const text = await res.text();
+        const lines = text.split(/\r?\n/).filter(l => l.trim());
+        if (lines.length < 2) return;
+        const parsed = [];
+        for (let i = 1; i < lines.length; i++) {
+          const cols = parseCsvLine(lines[i]);
+          if (cols.length < 4) continue;
+          const id = (cols[0] || '').trim();
+          const cat = (cols[1] || '').trim();
+          const name = (cols[2] || '').trim();
+          const prompt = (cols[3] || '').trim();
+          const col4 = (cols[4] || '').trim();
+          const col5 = (cols[5] || '').trim();
+
+          if (cat.toLowerCase().includes('carousel')) continue;
+
+          let img = '';
+          if (col4.startsWith('http')) {
+            img = col4;
+          } else if (col5.startsWith('http')) {
+            img = col5;
+          } else if (col4.endsWith('.webp') || col4.endsWith('.png') || col4.endsWith('.jpg')) {
+            img = `${GH_BASE}${col4}`;
+          } else {
+            const slug = name.toLowerCase().replace(/&/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+            img = makeImg(id, slug);
+          }
+
+          if (id && name) parsed.push({ id, cat, name, prompt, img });
+        }
+        if (parsed.length > 0) {
+          STYLES = parsed;
+          renderCategories();
+          renderSelectedStyles();
+          renderStyles();
+          syncPromptAndSeo();
+        }
+      } catch (e) {
+        // Fallback silently to embedded STYLES
+      }
+    }
+
+    // ---------- Image Generation (Gemini 3.1 Flash Image) ----------
+    function updateImageDimInfo(url) {
+      const img = document.getElementById('generatedImg');
+      if (!img) return;
+      img.onload = () => {
+        const w = img.naturalWidth;
+        const h = img.naturalHeight;
+        const mp = ((w * h) / 1000000).toFixed(1);
+        const dimEl = document.getElementById('imgDimInfo');
+        if (dimEl) dimEl.textContent = `Dimensi: ${w} × ${h} px (${mp} MP)`;
+      };
+      img.src = url;
+    }
+
+    function renderBulkGallery() {
+      const wrap = document.getElementById('bulkGalleryWrap');
+      const grid = document.getElementById('bulkGalleryGrid');
+      const title = document.getElementById('bulkGalleryTitle');
+      if (!wrap || !grid) return;
+
+      if (!state.bulkItems.length) {
+        wrap.classList.add('hidden');
+        grid.innerHTML = '';
+        return;
+      }
+
+      wrap.classList.remove('hidden');
+      const selectedCount = state.bulkItems.filter(it => it.selected).length;
+      if (title) {
+        title.textContent = `🎁 ${state.bulkItems.length} Hasil Terpisah (${selectedCount} dipilih)`;
+      }
+
+      grid.innerHTML = state.bulkItems.map((item, idx) => `
+        <div class="relative rounded-xl border-2 p-1.5 bg-[#FFFDF9] ${item.url === state.currentImgUrl ? 'border-[#D9858A]' : 'border-[#E5D4C3]'}">
+          <button data-bulk-view="${idx}" class="w-full aspect-square rounded-lg overflow-hidden checker-bg block">
+            <img src="${item.url}" alt="Clipart ${idx + 1}" class="w-full h-full object-contain" />
+          </button>
+          <div class="flex items-center justify-between gap-1 mt-1 px-0.5">
+            <label class="flex items-center gap-1 text-[10px] font-extrabold text-[#6B5046] cursor-pointer">
+              <input type="checkbox" data-bulk-check="${idx}" ${item.selected ? 'checked' : ''} class="accent-[#D9858A]" />
+              <span>#${idx + 1}</span>
+            </label>
+            <button data-bulk-dl="${idx}" class="text-[10px] font-extrabold text-[#A8755E] hover:underline">PNG</button>
+          </div>
+        </div>
+      `).join('');
+
+      grid.querySelectorAll('button[data-bulk-view]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const item = state.bulkItems[Number(btn.dataset.bulkView)];
+          if (!item) return;
+          state.currentImgUrl = item.url;
+          updateImageDimInfo(item.url);
+          renderBulkGallery();
+        });
+      });
+
+      grid.querySelectorAll('input[data-bulk-check]').forEach(cb => {
+        cb.addEventListener('change', () => {
+          const item = state.bulkItems[Number(cb.dataset.bulkCheck)];
+          if (!item) return;
+          item.selected = cb.checked;
+          const selectedCount = state.bulkItems.filter(it => it.selected).length;
+          if (title) {
+            title.textContent = `🎁 ${state.bulkItems.length} Hasil Terpisah (${selectedCount} dipilih)`;
+          }
+        });
+      });
+
+      grid.querySelectorAll('button[data-bulk-dl]').forEach(btn => {
+        btn.addEventListener('click', async () => {
+          const idx = Number(btn.dataset.bulkDl);
+          const item = state.bulkItems[idx];
+          if (!item) return;
+          const res = await fetch(item.url);
+          const blob = await res.blob();
+          await triggerBlobDownload(blob, `stilora-clipart-${idx + 1}-${Date.now()}.png`, 'image/png');
+        });
+      });
+    }
+
+    async function generateImage(continueFromCurrent = false) {
+      if (state.isGenerating) return;
+      syncPromptAndSeo();
+
+      const nextSceneText = (document.getElementById('nextSceneInput')?.value || '').trim();
+      const promptText = document.getElementById('promptOutput').value;
+      const ratio = document.getElementById('aspectRatio').value;
+      const wrap = document.getElementById('imageResultWrap');
+      const loading = document.getElementById('imageLoading');
+      const previewBox = document.getElementById('imagePreviewBox');
+      const btn = document.getElementById('generateBtn');
+      const btnText = document.getElementById('generateBtnText');
+      const totalToMake = (!continueFromCurrent && state.moduleId === 'clipart_bulk') ? state.bulkCount : 1;
+
+      if (continueFromCurrent && !state.currentImgUrl) {
+        showToast('Belum ada gambar untuk dilanjutkan.');
+        return;
+      }
+      if (continueFromCurrent && !nextSceneText) {
+        showToast('Tulis ide adegan selanjutnya dulu ya!');
+        return;
+      }
+
+      const prevRefUrl = continueFromCurrent ? state.currentImgUrl : '';
+
+      state.isGenerating = true;
+      btn.disabled = true;
+      wrap.classList.remove('hidden');
+      loading.classList.remove('hidden');
+      loading.classList.add('flex');
+      previewBox.classList.add('hidden');
+      if (!continueFromCurrent) {
+        state.bulkItems = [];
+        renderBulkGallery();
+      }
+
+      const basePrompt = promptText.replace(/--ar\s+\S+/g, '').trim();
+      const apiKey = (state.apiKey || '').trim();
+      const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-image:generateContent?key=${apiKey}`;
+
+      try {
+        for (let idx = 0; idx < totalToMake; idx++) {
+          btnText.textContent = continueFromCurrent
+            ? 'Membuat Adegan Berikutnya...'
+            : totalToMake > 1
+              ? `Membuat Gambar ${idx + 1}/${totalToMake}...`
+              : 'Sedang Membuat Gambar...';
+
+          const variationSuffix = totalToMake > 1
+            ? `, unique cute pose and subtle design variation #${idx + 1}, still ONE single isolated subject`
+            : '';
+
+          let finalText = basePrompt + variationSuffix;
+          const parts = [];
+
+          if (continueFromCurrent && prevRefUrl) {
+            finalText = `Keep the EXACT same character design, face, hair/hijab, outfit, colors, and artistic style from the attached reference image. Create the next scene showing the same character: ${nextSceneText}. ${basePrompt}`;
+            parts.push({ text: finalText });
+            const p = prevRefUrl.split(',');
+            const m = p[0].match(/data:(.*?);base64/);
+            parts.push({
+              inlineData: { mimeType: m ? m[1] : 'image/png', data: p[1] || '' }
+            });
+          } else {
+            parts.push({ text: finalText });
+            if (state.moduleId === 'foto_produk' && state.productRefBase64) {
+              parts.push({
+                inlineData: { mimeType: state.productRefMime, data: state.productRefBase64 }
+              });
+            } else if (state.moduleId === 'mockup' && state.mockupDesignBase64) {
+              parts.push({
+                inlineData: { mimeType: state.mockupDesignMime, data: state.mockupDesignBase64 }
+              });
+            } else if (state.moduleId === 'img2art' && state.img2ArtBase64) {
+              parts.push({
+                inlineData: { mimeType: state.img2ArtMime, data: state.img2ArtBase64 }
+              });
+            } else if (state.localStyleBase64) {
+              parts.push({
+                inlineData: { mimeType: state.localStyleMime, data: state.localStyleBase64 }
+              });
+            }
+          }
+
+          const payload = {
+            contents: [{ role: 'user', parts }],
+            generationConfig: {
+              responseModalities: ['IMAGE'],
+              imageConfig: { aspectRatio: ratio }
+            }
+          };
+
+          let res = null;
+          for (let attempt = 0; attempt < 3; attempt++) {
+            res = await fetch(apiUrl, {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify(payload)
+            });
+            if (res.ok) break;
+            await new Promise(r => setTimeout(r, 1000 * Math.pow(2, attempt)));
+          }
+          const data = await res.json();
+          const imgPart = data?.candidates?.[0]?.content?.parts?.find(p => p.inlineData?.data);
+          if (!imgPart) {
+            const errMsg = data?.error?.message || `Gambar #${idx + 1} gagal dibuat oleh AI.`;
+            if (errMsg.toLowerCase().includes('api key') || errMsg.toLowerCase().includes('permission')) {
+              document.getElementById('apiKeyModal')?.classList.remove('hidden');
+            }
+            throw new Error(errMsg);
+          }
+
+          const mime = imgPart.inlineData.mimeType || 'image/png';
+          const dataUrl = `data:${mime};base64,${imgPart.inlineData.data}`;
+
+          if (totalToMake > 1) {
+            state.bulkItems.push({ url: dataUrl, selected: true });
+            state.currentImgUrl = dataUrl;
+            updateImageDimInfo(dataUrl);
+            renderBulkGallery();
+          } else {
+            if (continueFromCurrent && state.currentImgUrl) {
+              state.imgHistory.push(state.currentImgUrl);
+            } else {
+              state.imgHistory = [];
+            }
+            state.currentImgUrl = dataUrl;
+            updateImageDimInfo(dataUrl);
+          }
+        }
+
+        loading.classList.add('hidden');
+        loading.classList.remove('flex');
+        previewBox.classList.remove('hidden');
+        if (continueFromCurrent) {
+          const inp = document.getElementById('nextSceneInput');
+          if (inp) inp.value = '';
+          showToast('🎬 Adegan berikutnya selesai dengan karakter sama!');
+        } else {
+          showToast(totalToMake > 1 ? `✨ ${totalToMake} gambar selesai dibuat!` : '✨ Gambar berhasil dibuat!');
+        }
+      } catch (err) {
+        console.error('Generate error:', err);
+        loading.classList.add('hidden');
+        loading.classList.remove('flex');
+        showToast(`❌ ${err?.message || 'Gagal membuat gambar. Coba lagi ya!'}`);
+      } finally {
+        state.isGenerating = false;
+        btn.disabled = false;
+        btnText.textContent = 'Buat Gambar Sekarang';
+      }
+    }
+
+    // ---------- Mobile-Friendly Auto Download Helper (PNG, PDF, EPS, ZIP) ----------
+    async function triggerBlobDownload(blob, fileName, mimeType) {
+      try {
+        const blobUrl = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = blobUrl;
+        a.download = fileName;
+        a.rel = 'noopener';
+        a.style.display = 'none';
+        document.body.appendChild(a);
+        a.click();
+        setTimeout(() => {
+          document.body.removeChild(a);
+          URL.revokeObjectURL(blobUrl);
+        }, 2500);
+        showToast(`✅ ${fileName} langsung disimpan!`);
+      } catch (err) {
+        showToast('💡 Browser memblokir unduhan otomatis. Coba buka di Chrome atau tekan lama gambar.');
+      }
+    }
+
+    function removeWhiteBackground() {
+      if (!state.currentImgUrl) return;
+      showToast('✂️ Menghapus latar putih...');
+      const img = new Image();
+      img.onload = () => {
+        const canvas = document.createElement('canvas');
+        canvas.width = img.naturalWidth;
+        canvas.height = img.naturalHeight;
+        const ctx = canvas.getContext('2d');
+        ctx.drawImage(img, 0, 0);
+        const imageData = ctx.getImageData(0, 0, canvas.width, canvas.height);
+        const d = imageData.data;
+        for (let i = 0; i < d.length; i += 4) {
+          if (d[i] > 235 && d[i + 1] > 235 && d[i + 2] > 235) {
+            d[i + 3] = 0;
+          }
+        }
+        ctx.putImageData(imageData, 0, 0);
+        state.imgHistory.push(state.currentImgUrl);
+        const oldUrl = state.currentImgUrl;
+        const newUrl = canvas.toDataURL('image/png');
+        const bulkItem = state.bulkItems.find(it => it.url === oldUrl);
+        if (bulkItem) bulkItem.url = newUrl;
+        state.currentImgUrl = newUrl;
+        updateImageDimInfo(state.currentImgUrl);
+        renderBulkGallery();
+        showToast('✅ Latar belakang berhasil dihapus!');
+      };
+      img.src = state.currentImgUrl;
+    }
+
+    function upscaleImageHD() {
+      if (!state.currentImgUrl) return;
+      showToast('🔍 Meningkatkan resolusi ke HD...');
+      const img = new Image();
+      img.onload = () => {
+        const scale = 2;
+        const canvas = document.createElement('canvas');
+        canvas.width = img.naturalWidth * scale;
+        canvas.height = img.naturalHeight * scale;
+        const ctx = canvas.getContext('2d');
+        ctx.imageSmoothingEnabled = true;
+        ctx.imageSmoothingQuality = 'high';
+        ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+        state.imgHistory.push(state.currentImgUrl);
+        const oldUrl = state.currentImgUrl;
+        const newUrl = canvas.toDataURL('image/png');
+        const bulkItem = state.bulkItems.find(it => it.url === oldUrl);
+        if (bulkItem) bulkItem.url = newUrl;
+        state.currentImgUrl = newUrl;
+        updateImageDimInfo(state.currentImgUrl);
+        renderBulkGallery();
+        showToast('✅ Gambar berhasil di-upscale ke HD!');
+      };
+      img.src = state.currentImgUrl;
+    }
+
+    async function downloadCurrentImage() {
+      if (!state.currentImgUrl) return;
+      const fileName = `stilora-${Date.now()}.png`;
+      try {
+        const res = await fetch(state.currentImgUrl);
+        const blob = await res.blob();
+        await triggerBlobDownload(blob, fileName, 'image/png');
+      } catch (err) {
+        showToast('💡 Tekan lama gambar lalu pilih "Simpan Gambar"');
+      }
+    }
+
+    async function downloadCurrentPdf() {
+      if (!state.currentImgUrl) return;
+      if (!window.jspdf || !window.jspdf.jsPDF) {
+        showToast('Library PDF belum siap. Coba sebentar lagi!');
+        return;
+      }
+      showToast('📄 Menyiapkan file PDF...');
+      const img = new Image();
+      img.onload = async () => {
+        const { jsPDF } = window.jspdf;
+        const w = img.naturalWidth;
+        const h = img.naturalHeight;
+        const orientation = w > h ? 'landscape' : 'portrait';
+        const pdf = new jsPDF({ orientation, unit: 'px', format: [w, h] });
+        pdf.addImage(state.currentImgUrl, 'PNG', 0, 0, w, h);
+        const blob = pdf.output('blob');
+        await triggerBlobDownload(blob, `stilora-${Date.now()}.pdf`, 'application/pdf');
+      };
+      img.src = state.currentImgUrl;
+    }
+
+    async function downloadCurrentEps() {
+      if (!state.currentImgUrl) return;
+      showToast('📐 Menyiapkan file EPS...');
+      const img = new Image();
+      img.onload = async () => {
+        const w = img.naturalWidth;
+        const h = img.naturalHeight;
+        const canvas = document.createElement('canvas');
+        canvas.width = w;
+        canvas.height = h;
+        const ctx = canvas.getContext('2d');
+        ctx.fillStyle = '#FFFFFF';
+        ctx.fillRect(0, 0, w, h);
+        ctx.drawImage(img, 0, 0);
+        const imgData = ctx.getImageData(0, 0, w, h).data;
+
+        let hex = '';
+        for (let i = 0; i < imgData.length; i += 4) {
+          hex += imgData[i].toString(16).padStart(2, '0');
+          hex += imgData[i + 1].toString(16).padStart(2, '0');
+          hex += imgData[i + 2].toString(16).padStart(2, '0');
+          if ((i / 4 + 1) % 16 === 0) hex += '\n';
+        }
+
+        const epsContent = [
+          '%!PS-Adobe-3.0 EPSF-3.0',
+          `%%BoundingBox: 0 0 ${w} ${h}`,
+          '%%Creator: Stilora Studio',
+          '%%LanguageLevel: 2',
+          '%%EndComments',
+          'gsave',
+          `${w} ${h} scale`,
+          `${w} ${h} 8 [${w} 0 0 -${h} 0 ${h}]`,
+          `{ currentfile ${w * 3} string readhexstring pop } bind`,
+          'false 3 colorimage',
+          hex,
+          'grestore',
+          'showpage',
+          '%%EOF'
+        ].join('\n');
+
+        const blob = new Blob([epsContent], { type: 'application/postscript' });
+        await triggerBlobDownload(blob, `stilora-${Date.now()}.eps`, 'application/postscript');
+      };
+      img.src = state.currentImgUrl;
+    }
+
+    // ---------- Events ----------
+    document.getElementById('conceptInput')?.addEventListener('input', syncPromptAndSeo);
+    document.getElementById('aspectRatio')?.addEventListener('change', syncPromptAndSeo);
+    document.getElementById('borderMode')?.addEventListener('change', syncPromptAndSeo);
+    document.getElementById('styleSearch')?.addEventListener('input', e => {
+      state.search = e.target.value;
+      state.page = 1;
+      renderStyles();
+    });
+    document.getElementById('prevPageBtn')?.addEventListener('click', () => {
+      if (state.page > 1) { state.page--; renderStyles(); }
+    });
+    document.getElementById('nextPageBtn')?.addEventListener('click', () => {
+      state.page++; renderStyles();
+    });
+    document.getElementById('clearAllStylesBtn')?.addEventListener('click', () => {
+      state.selectedStyleIds = [];
+      state.localStyleName = null;
+      renderSelectedStyles();
+      renderStyles();
+      syncPromptAndSeo();
+    });
+    document.getElementById('localStyleUpload')?.addEventListener('change', e => {
+      const file = e.target.files?.[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = () => {
+        state.localStyleName = file.name;
+        state.localStyleMime = file.type || 'image/png';
+        state.localStyleBase64 = String(reader.result).split(',')[1];
+        renderSelectedStyles();
+        syncPromptAndSeo();
+        showToast('Style lokal ditambahkan!');
+      };
+      reader.readAsDataURL(file);
+    });
+    document.getElementById('generateBtn')?.addEventListener('click', () => generateImage(false));
+    document.getElementById('continueSceneBtn')?.addEventListener('click', () => generateImage(true));
+    document.getElementById('removeBgBtn')?.addEventListener('click', removeWhiteBackground);
+    document.getElementById('upscaleBtn')?.addEventListener('click', upscaleImageHD);
+    document.getElementById('undoImgBtn')?.addEventListener('click', () => {
+      if (!state.imgHistory.length) {
+        showToast('Belum ada riwayat Undo.');
+        return;
+      }
+      const oldUrl = state.currentImgUrl;
+      const prevUrl = state.imgHistory.pop();
+      const bulkItem = state.bulkItems.find(it => it.url === oldUrl);
+      if (bulkItem) bulkItem.url = prevUrl;
+      state.currentImgUrl = prevUrl;
+      updateImageDimInfo(state.currentImgUrl);
+      renderBulkGallery();
+      showToast('↩️ Dikembalikan ke versi sebelumnya.');
+    });
+    document.getElementById('downloadImgBtn')?.addEventListener('click', downloadCurrentImage);
+    document.getElementById('downloadPdfBtn')?.addEventListener('click', downloadCurrentPdf);
+    document.getElementById('downloadEpsBtn')?.addEventListener('click', downloadCurrentEps);
+    document.getElementById('bulkSelectAllBtn')?.addEventListener('click', () => {
+      const allSelected = state.bulkItems.every(it => it.selected);
+      state.bulkItems.forEach(it => { it.selected = !allSelected; });
+      renderBulkGallery();
+    });
+    document.getElementById('bulkDownloadSelectedBtn')?.addEventListener('click', async () => {
+      const chosen = state.bulkItems.filter(it => it.selected);
+      if (!chosen.length) {
+        showToast('Pilih minimal 1 gambar dulu ya!');
+        return;
+      }
+      for (let i = 0; i < chosen.length; i++) {
+        const res = await fetch(chosen[i].url);
+        const blob = await res.blob();
+        await triggerBlobDownload(blob, `stilora-terpilih-${i + 1}-${Date.now()}.png`, 'image/png');
+        await new Promise(r => setTimeout(r, 350));
+      }
+    });
+    document.getElementById('bulkDownloadAllBtn')?.addEventListener('click', async () => {
+      if (!state.bulkItems.length) return;
+      for (let i = 0; i < state.bulkItems.length; i++) {
+        const res = await fetch(state.bulkItems[i].url);
+        const blob = await res.blob();
+        await triggerBlobDownload(blob, `stilora-semua-${i + 1}-${Date.now()}.png`, 'image/png');
+        await new Promise(r => setTimeout(r, 350));
+      }
+    });
+    document.getElementById('bulkDownloadZipBtn')?.addEventListener('click', async () => {
+      const chosen = state.bulkItems.filter(it => it.selected);
+      const targets = chosen.length ? chosen : state.bulkItems;
+      if (!targets.length) {
+        showToast('Belum ada gambar untuk dijadikan ZIP.');
+        return;
+      }
+      if (!window.JSZip) {
+        showToast('Library ZIP belum siap. Coba sebentar lagi!');
+        return;
+      }
+      showToast(`🗜️ Membungkus ${targets.length} gambar ke ZIP...`);
+      try {
+        const zip = new window.JSZip();
+        const folder = zip.folder('stilora-clipart');
+        for (let i = 0; i < targets.length; i++) {
+          const base64Data = String(targets[i].url).split(',')[1];
+          if (base64Data) {
+            folder.file(`clipart-${i + 1}.png`, base64Data, { base64: true });
+          }
+        }
+        const zipBlob = await zip.generateAsync({ type: 'blob' });
+        await triggerBlobDownload(zipBlob, `stilora-clipart-${Date.now()}.zip`, 'application/zip');
+      } catch (err) {
+        console.error('ZIP error:', err);
+        showToast('❌ Gagal membuat file ZIP. Coba lagi ya!');
+      }
+    });
+    document.getElementById('saveImgToLockerBtn')?.addEventListener('click', () => {
+      const mod = MODULES.find(m => m.id === state.moduleId) || MODULES[0];
+      const st = state.selectedStyleIds.map(id => STYLES.find(s => s.id === id)?.name).filter(Boolean).join(', ') || state.localStyleName || 'Custom';
+      state.locker.unshift({
+        concept: document.getElementById('conceptInput').value || 'Untitled',
+        modName: mod.name,
+        styleName: st,
+        prompt: document.getElementById('promptOutput').value,
+        imgUrl: state.currentImgUrl || '',
+      });
+      saveLockerStorage();
+      renderLocker();
+      showToast('💾 Gambar & prompt disimpan ke Locker!');
+    });
+    document.getElementById('sendToMockupBtn')?.addEventListener('click', () => {
+      if (state.currentImgUrl) {
+        const parts = state.currentImgUrl.split(',');
+        const mimeMatch = parts[0].match(/data:(.*?);base64/);
+        state.mockupDesignName = 'desain-stilora.png';
+        state.mockupDesignMime = mimeMatch ? mimeMatch[1] : 'image/png';
+        state.mockupDesignBase64 = parts[1] || null;
+        state.mockupDesignPreviewUrl = state.currentImgUrl;
+      }
+      state.moduleId = 'mockup';
+      renderModules();
+      syncPromptAndSeo();
+      showToast('📦 Desain otomatis masuk ke modul Mockup!');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+    document.getElementById('copyPromptBtn')?.addEventListener('click', () => {
+      copyText(document.getElementById('promptOutput').value);
+    });
+    document.querySelectorAll('.copy-mini').forEach(btn => {
+      btn.addEventListener('click', () => copyText(document.getElementById(btn.dataset.copy).value));
+    });
+    document.querySelectorAll('.tab-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const tab = btn.dataset.tab;
+        document.querySelectorAll('.tab-btn').forEach(b => {
+          b.className = 'tab-btn py-2.5 px-3 bg-[#FFFDF9] text-[#6B5046] transition';
+        });
+        btn.className = 'tab-btn py-2.5 px-3 bg-[#EAA5A8] text-white transition';
+        document.getElementById('tab-prompt').classList.toggle('hidden', tab !== 'prompt');
+        document.getElementById('tab-seo').classList.toggle('hidden', tab !== 'seo');
+      });
+    });
+    document.getElementById('saveLockerBtn')?.addEventListener('click', () => {
+      const mod = MODULES.find(m => m.id === state.moduleId) || MODULES[0];
+      const st = state.selectedStyleIds.map(id => STYLES.find(s => s.id === id)?.name).filter(Boolean).join(', ') || state.localStyleName || 'Custom';
+      state.locker.unshift({
+        concept: document.getElementById('conceptInput').value || 'Untitled',
+        modName: mod.name,
+        styleName: st,
+        prompt: document.getElementById('promptOutput').value,
+        imgUrl: state.currentImgUrl || '',
+      });
+      saveLockerStorage();
+      renderLocker();
+      showToast('⭐ Disimpan ke Locker!');
+    });
+    document.getElementById('openLockerBtn')?.addEventListener('click', () => {
+      renderLocker();
+      document.getElementById('lockerModal').classList.remove('hidden');
+    });
+    document.getElementById('openFavBtn')?.addEventListener('click', () => {
+      renderLocker();
+      document.getElementById('lockerModal').classList.remove('hidden');
+    });
+    document.getElementById('closeLockerBtn')?.addEventListener('click', () => {
+      document.getElementById('lockerModal').classList.add('hidden');
+    });
+
+    // ---------- API Key Modal Events ----------
+    document.getElementById('openApiKeyBtn')?.addEventListener('click', () => {
+      const inp = document.getElementById('apiKeyInput');
+      if (inp) inp.value = state.apiKey || '';
+      document.getElementById('apiKeyModal')?.classList.remove('hidden');
+    });
+    document.getElementById('closeApiKeyBtn')?.addEventListener('click', () => {
+      document.getElementById('apiKeyModal')?.classList.add('hidden');
+    });
+    document.getElementById('toggleApiKeyVisBtn')?.addEventListener('click', () => {
+      const inp = document.getElementById('apiKeyInput');
+      if (!inp) return;
+      inp.type = inp.type === 'password' ? 'text' : 'password';
+    });
+    document.getElementById('saveApiKeyBtn')?.addEventListener('click', () => {
+      const inp = document.getElementById('apiKeyInput');
+      const val = (inp?.value || '').trim();
+      state.apiKey = val;
+      try {
+        if (val) localStorage.setItem('stilora_gemini_api_key', val);
+        else localStorage.removeItem('stilora_gemini_api_key');
+      } catch (e) {}
+      updateApiKeyBadge();
+      document.getElementById('apiKeyModal')?.classList.add('hidden');
+      showToast(val ? '✅ API Key tersimpan di browsermu!' : 'API Key dikosongkan.');
+    });
+    document.getElementById('clearApiKeyBtn')?.addEventListener('click', () => {
+      state.apiKey = '';
+      const inp = document.getElementById('apiKeyInput');
+      if (inp) inp.value = '';
+      try {
+        localStorage.removeItem('stilora_gemini_api_key');
+      } catch (e) {}
+      updateApiKeyBadge();
+      showToast('API Key dihapus.');
+    });
+
+    // ---------- Init ----------
+    function initApp() {
+      try {
+        updateApiKeyBadge();
+        if (typeof renderModules === 'function') renderModules();
+        if (typeof renderCategories === 'function') renderCategories();
+        if (typeof renderSelectedStyles === 'function') renderSelectedStyles();
+        if (typeof renderStyles === 'function') renderStyles();
+        if (typeof renderLocker === 'function') renderLocker();
+        if (typeof syncPromptAndSeo === 'function') syncPromptAndSeo();
+        if (typeof loadStylesFromGitHub === 'function') loadStylesFromGitHub();
+      } catch (err) {
+        console.error('Stilora init error:', err);
+      }
+    }
+
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', initApp);
+    } else {
+      initApp();
+    }
+  </script>
 </body>
 </html>
