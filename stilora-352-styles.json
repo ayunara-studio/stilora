@@ -1,0 +1,2466 @@
+[
+  {
+    "id": "10011001",
+    "kategori": "Ilustrasi & Buku Cerita Anak",
+    "nama_style": "Pastel Gouache Storybook",
+    "prompt_patokan_cover": "soft opaque gouache painting, visible gentle brush texture, matte layered color, warm cozy tones palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011001-pastel-gouache-storybook.webp"
+  },
+  {
+    "id": "10011002",
+    "kategori": "Ilustrasi & Buku Cerita Anak",
+    "nama_style": "Whimsical Watercolor Tale",
+    "prompt_patokan_cover": "translucent watercolor wash, soft color bleeds, delicate paper grain, soft pastel palette palette, dreamy serene mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011002-whimsical-watercolor-tale.webp"
+  },
+  {
+    "id": "10011003",
+    "kategori": "Ilustrasi & Buku Cerita Anak",
+    "nama_style": "Cozy Cottagecore Ink",
+    "prompt_patokan_cover": "fine hand-drawn ink lines, clean contours, light wash accents, warm cozy tones palette, cozy warm mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011003-cozy-cottagecore-ink.webp"
+  },
+  {
+    "id": "10011004",
+    "kategori": "Ilustrasi & Buku Cerita Anak",
+    "nama_style": "Scandinavian Folk Picturebook",
+    "prompt_patokan_cover": "flat folk-art shapes, decorative symmetry, warm muted palette, muted soft tones palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011004-scandinavian-folk-picturebook.webp"
+  },
+  {
+    "id": "10011005",
+    "kategori": "Ilustrasi & Buku Cerita Anak",
+    "nama_style": "Velvet Pencil Sketch",
+    "prompt_patokan_cover": "colored pencil rendering, soft wax grain, gentle layered shading, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011005-velvet-pencil-sketch.webp"
+  },
+  {
+    "id": "10011006",
+    "kategori": "Ilustrasi & Buku Cerita Anak",
+    "nama_style": "Dreamy Cloud Pastel",
+    "prompt_patokan_cover": "soft pastel illustration, gentle gradients, airy light palette, lavender and sky blue palette, dreamy serene mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011006-dreamy-cloud-pastel.webp"
+  },
+  {
+    "id": "10011007",
+    "kategori": "Ilustrasi & Buku Cerita Anak",
+    "nama_style": "Vintage French Picturebook",
+    "prompt_patokan_cover": "fine ink line work with soft translucent wash shading, soft pastel palette palette, nostalgic gentle mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011007-vintage-french-picturebook.webp"
+  },
+  {
+    "id": "10011008",
+    "kategori": "Ilustrasi & Buku Cerita Anak",
+    "nama_style": "Paper Cutout Diorama",
+    "prompt_patokan_cover": "layered paper cutout collage, crisp cut edges, subtle layer shadows, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011008-paper-cutout-diorama.webp"
+  },
+  {
+    "id": "10011009",
+    "kategori": "Ilustrasi & Buku Cerita Anak",
+    "nama_style": "Honeydew Meadow Illustration",
+    "prompt_patokan_cover": "children storybook illustration, gentle brush texture, warm soft palette, mint and cream palette, fresh airy mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011009-honeydew-meadow-illustration.webp"
+  },
+  {
+    "id": "10011010",
+    "kategori": "Ilustrasi & Buku Cerita Anak",
+    "nama_style": "Mellow Watercolor Wash",
+    "prompt_patokan_cover": "translucent watercolor wash, soft color bleeds, delicate paper grain, warm cream palette, calm peaceful mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011010-sunlit-nursery-watercolor.webp"
+  },
+  {
+    "id": "10011011",
+    "kategori": "Ilustrasi & Buku Cerita Anak",
+    "nama_style": "Enchanted Forest Gouache",
+    "prompt_patokan_cover": "soft opaque gouache painting, visible gentle brush texture, matte layered color, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011011-enchanted-forest-gouache.webp"
+  },
+  {
+    "id": "10011012",
+    "kategori": "Ilustrasi & Buku Cerita Anak",
+    "nama_style": "Minimalist Editorial Story",
+    "prompt_patokan_cover": "modern editorial illustration, simplified forms, balanced negative space, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011012-minimalist-editorial-story.webp"
+  },
+  {
+    "id": "10011013",
+    "kategori": "Ilustrasi & Buku Cerita Anak",
+    "nama_style": "Soft Crayon Kids Art",
+    "prompt_patokan_cover": "wax crayon texture, tactile grain, cheerful broken-color strokes, soft pastel palette palette, cheerful lighthearted mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011013-soft-crayon-kids-art.webp"
+  },
+  {
+    "id": "10011014",
+    "kategori": "Ilustrasi & Buku Cerita Anak",
+    "nama_style": "Midnight Starlight Tale",
+    "prompt_patokan_cover": "children storybook illustration, gentle brush texture, warm soft palette, deep indigo and soft gold palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011014-midnight-starlight-tale.webp"
+  },
+  {
+    "id": "10011015",
+    "kategori": "Ilustrasi & Buku Cerita Anak",
+    "nama_style": "Golden Soft Pastel",
+    "prompt_patokan_cover": "soft pastel illustration, gentle gradients, airy light palette, soft pastel palette palette, whimsical charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011015-botanical-fairy-tale.webp"
+  },
+  {
+    "id": "10011016",
+    "kategori": "Ilustrasi & Buku Cerita Anak",
+    "nama_style": "Retro 70s Children Book",
+    "prompt_patokan_cover": "retro print illustration, warm earthy palette, rounded simplified forms, warm earth tones palette, nostalgic gentle mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011016-retro-70s-children-book.webp"
+  },
+  {
+    "id": "10011017",
+    "kategori": "Ilustrasi & Buku Cerita Anak",
+    "nama_style": "Soft Pastel Marker",
+    "prompt_patokan_cover": "alcohol marker rendering, smooth gradients, subtle stroke texture, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011017-soft-pastel-marker.webp"
+  },
+  {
+    "id": "10011018",
+    "kategori": "Ilustrasi & Buku Cerita Anak",
+    "nama_style": "Nordic Winter Storybook",
+    "prompt_patokan_cover": "children storybook illustration, gentle brush texture, warm soft palette, warm amber palette, cozy warm mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011018-nordic-winter-storybook.webp"
+  },
+  {
+    "id": "10011019",
+    "kategori": "Ilustrasi & Buku Cerita Anak",
+    "nama_style": "Quiet Soft Pastel",
+    "prompt_patokan_cover": "soft pastel illustration, gentle gradients, airy light palette, soft pastel palette palette, cheerful lighthearted mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011019-spring-picnic-illustration.webp"
+  },
+  {
+    "id": "10011020",
+    "kategori": "Ilustrasi & Buku Cerita Anak",
+    "nama_style": "Gentle Wash & Charcoal",
+    "prompt_patokan_cover": "soft charcoal sketch lines with light pastel wash tint, soft pastel palette palette, calm peaceful mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011020-gentle-wash-charcoal.webp"
+  },
+  {
+    "id": "10011021",
+    "kategori": "Ilustrasi & Buku Cerita Anak",
+    "nama_style": "Toybox Fantasy Art",
+    "prompt_patokan_cover": "soft pastel illustration, gentle gradients, airy light palette, soft pastel palette palette, cheerful lighthearted mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011021-toybox-fantasy-art.webp"
+  },
+  {
+    "id": "10011022",
+    "kategori": "Ilustrasi & Buku Cerita Anak",
+    "nama_style": "Sunset Lagoon Storybook",
+    "prompt_patokan_cover": "children storybook illustration, gentle brush texture, warm soft palette, coral and turquoise palette, calm peaceful mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011022-sunset-lagoon-storybook.webp"
+  },
+  {
+    "id": "10011023",
+    "kategori": "Ilustrasi & Buku Cerita Anak",
+    "nama_style": "Woven Tapestry Illustration",
+    "prompt_patokan_cover": "woven textile texture, visible thread grain, warm folk palette, warm cozy tones palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011023-woven-tapestry-illustration.webp"
+  },
+  {
+    "id": "10011024",
+    "kategori": "Ilustrasi & Buku Cerita Anak",
+    "nama_style": "Little Baker Pastel Art",
+    "prompt_patokan_cover": "soft pastel illustration, gentle gradients, airy light palette, warm cream palette, cozy warm mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011024-little-baker-pastel-art.webp"
+  },
+  {
+    "id": "10011025",
+    "kategori": "Ilustrasi & Buku Cerita Anak",
+    "nama_style": "Quiet Library Illustration",
+    "prompt_patokan_cover": "soft pastel illustration, gentle gradients, airy light palette, warm cozy tones palette, cozy warm mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011025-quiet-library-illustration.webp"
+  },
+  {
+    "id": "10011026",
+    "kategori": "Ilustrasi & Buku Cerita Anak",
+    "nama_style": "Dewdrop Garden Art",
+    "prompt_patokan_cover": "soft pastel illustration, gentle gradients, airy light palette, soft pastel palette palette, fresh airy mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011026-dewdrop-garden-art.webp"
+  },
+  {
+    "id": "10011027",
+    "kategori": "Ilustrasi & Buku Cerita Anak",
+    "nama_style": "Honeyed Watercolor Wash",
+    "prompt_patokan_cover": "translucent watercolor wash, soft color bleeds, delicate paper grain, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011027-travel-journal-sketchbook.webp"
+  },
+  {
+    "id": "10011028",
+    "kategori": "Ilustrasi & Buku Cerita Anak",
+    "nama_style": "Blush Ink Line Art",
+    "prompt_patokan_cover": "fine hand-drawn ink lines, clean contours, light wash accents, blush pink and cream palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011028-cotton-candy-sky-art.webp"
+  },
+  {
+    "id": "10011029",
+    "kategori": "Ilustrasi & Buku Cerita Anak",
+    "nama_style": "Autumn Acorn Storybook",
+    "prompt_patokan_cover": "children storybook illustration, gentle brush texture, warm soft palette, warm golden and cream palette, cozy warm mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011029-autumn-acorn-storybook.webp"
+  },
+  {
+    "id": "10011030",
+    "kategori": "Ilustrasi & Buku Cerita Anak",
+    "nama_style": "Serene Pond Illustration",
+    "prompt_patokan_cover": "soft pastel illustration, gentle gradients, airy light palette, soft pastel palette palette, calm peaceful mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011030-serene-pond-illustration.webp"
+  },
+  {
+    "id": "10011031",
+    "kategori": "Chibi, Kawaii & 3D",
+    "nama_style": "3D Clay Cute Character",
+    "prompt_patokan_cover": "3D clay render, soft matte polymer texture, gentle studio rim light, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011031-3d-clay-cute-character.webp"
+  },
+  {
+    "id": "10011032",
+    "kategori": "Chibi, Kawaii & 3D",
+    "nama_style": "Pastel Chibi Plush",
+    "prompt_patokan_cover": "chibi proportions, big-head cute rendering, soft cel shading, pastel palette, blush pink and cream palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011032-pastel-chibi-plush.webp"
+  },
+  {
+    "id": "10011033",
+    "kategori": "Chibi, Kawaii & 3D",
+    "nama_style": "Kawaii Vinyl Toy",
+    "prompt_patokan_cover": "kawaii pastel illustration, rounded forms, clean soft shading, rosy warmth, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011033-kawaii-vinyl-toy.webp"
+  },
+  {
+    "id": "10011034",
+    "kategori": "Chibi, Kawaii & 3D",
+    "nama_style": "Mochi Squishy Character",
+    "prompt_patokan_cover": "soft pastel illustration, gentle gradients, airy light palette, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011034-mochi-squishy-character.webp"
+  },
+  {
+    "id": "10011035",
+    "kategori": "Chibi, Kawaii & 3D",
+    "nama_style": "3D Felt Wool Doll",
+    "prompt_patokan_cover": "needle-felted wool texture, fuzzy fibers, soft rounded forms, warm cozy tones palette, cozy warm mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011035-3d-felt-wool-doll.webp"
+  },
+  {
+    "id": "10011036",
+    "kategori": "Chibi, Kawaii & 3D",
+    "nama_style": "Sanrio-Inspired Pastel Cute",
+    "prompt_patokan_cover": "kawaii pastel illustration, rounded forms, clean soft shading, rosy warmth, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011036-sanrio-inspired-pastel-cute.webp"
+  },
+  {
+    "id": "10011037",
+    "kategori": "Chibi, Kawaii & 3D",
+    "nama_style": "Chibi Retro Anime",
+    "prompt_patokan_cover": "chibi proportions, big-head cute rendering, soft cel shading, pastel palette, soft pastel palette palette, nostalgic gentle mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011037-chibi-retro-anime.webp"
+  },
+  {
+    "id": "10011038",
+    "kategori": "Chibi, Kawaii & 3D",
+    "nama_style": "Puffy Marshmallow 3D",
+    "prompt_patokan_cover": "soft pastel illustration, gentle gradients, airy light palette, warm cream palette, playful happy mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011038-puffy-marshmallow-3d.webp"
+  },
+  {
+    "id": "10011039",
+    "kategori": "Chibi, Kawaii & 3D",
+    "nama_style": "Mini Gachapon Figure",
+    "prompt_patokan_cover": "soft pastel illustration, gentle gradients, airy light palette, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011039-mini-gachapon-figure.webp"
+  },
+  {
+    "id": "10011040",
+    "kategori": "Chibi, Kawaii & 3D",
+    "nama_style": "Crochet Amigurumi Cute",
+    "prompt_patokan_cover": "crocheted yarn texture, visible stitch loops, cozy handmade feel, soft pastel palette palette, cozy warm mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011040-crochet-amigurumi-cute.webp"
+  },
+  {
+    "id": "10011041",
+    "kategori": "Chibi, Kawaii & 3D",
+    "nama_style": "Gentle Kawaii Pastel",
+    "prompt_patokan_cover": "kawaii pastel illustration, rounded forms, clean soft shading, rosy warmth, blush pink and cream palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011041-strawberry-milk-kawaii.webp"
+  },
+  {
+    "id": "10011042",
+    "kategori": "Chibi, Kawaii & 3D",
+    "nama_style": "Dreamy Kawaii Pastel",
+    "prompt_patokan_cover": "kawaii pastel illustration, rounded forms, clean soft shading, rosy warmth, warm cream palette, calm peaceful mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011042-matcha-mochi-cute.webp"
+  },
+  {
+    "id": "10011043",
+    "kategori": "Chibi, Kawaii & 3D",
+    "nama_style": "3D Porcelain Doll",
+    "prompt_patokan_cover": "smooth glazed porcelain finish, delicate sheen, soft studio lighting, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011043-3d-porcelain-doll.webp"
+  },
+  {
+    "id": "10011044",
+    "kategori": "Chibi, Kawaii & 3D",
+    "nama_style": "Warm Soft Pastel",
+    "prompt_patokan_cover": "soft pastel illustration, gentle gradients, airy light palette, soft pastel palette palette, cheerful lighthearted mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011044-chubby-animal-mascot.webp"
+  },
+  {
+    "id": "10011045",
+    "kategori": "Chibi, Kawaii & 3D",
+    "nama_style": "Jelly Candy 3D",
+    "prompt_patokan_cover": "translucent jelly 3D rendering, soft refraction, glossy sheen, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011045-jelly-candy-3d.webp"
+  },
+  {
+    "id": "10011046",
+    "kategori": "Chibi, Kawaii & 3D",
+    "nama_style": "Cozy Hoodie Chibi",
+    "prompt_patokan_cover": "chibi proportions, big-head cute rendering, soft cel shading, pastel palette, warm cozy tones palette, cozy warm mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011046-cozy-hoodie-chibi.webp"
+  },
+  {
+    "id": "10011047",
+    "kategori": "Chibi, Kawaii & 3D",
+    "nama_style": "Starry Eyed Kawaii",
+    "prompt_patokan_cover": "kawaii pastel illustration, rounded forms, clean soft shading, rosy warmth, lavender and sky blue palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011047-starry-eyed-kawaii.webp"
+  },
+  {
+    "id": "10011048",
+    "kategori": "Chibi, Kawaii & 3D",
+    "nama_style": "Wooden Peg Doll Cute",
+    "prompt_patokan_cover": "soft pastel illustration, gentle gradients, airy light palette, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011048-wooden-peg-doll-cute.webp"
+  },
+  {
+    "id": "10011049",
+    "kategori": "Chibi, Kawaii & 3D",
+    "nama_style": "Creamy Chibi Pastel",
+    "prompt_patokan_cover": "chibi proportions, big-head cute rendering, soft cel shading, pastel palette, warm cozy tones palette, cozy warm mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011049-chibi-cafe-barista.webp"
+  },
+  {
+    "id": "10011050",
+    "kategori": "Chibi, Kawaii & 3D",
+    "nama_style": "Fluffy Cloud Critter",
+    "prompt_patokan_cover": "soft pastel illustration, gentle gradients, airy light palette, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011050-fluffy-cloud-critter.webp"
+  },
+  {
+    "id": "10011051",
+    "kategori": "Chibi, Kawaii & 3D",
+    "nama_style": "Mini 3D Diorama Cute",
+    "prompt_patokan_cover": "soft pastel illustration, gentle gradients, airy light palette, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011051-mini-3d-diorama-cute.webp"
+  },
+  {
+    "id": "10011052",
+    "kategori": "Chibi, Kawaii & 3D",
+    "nama_style": "Pastel Pop Chibi",
+    "prompt_patokan_cover": "chibi proportions, big-head cute rendering, soft cel shading, pastel palette, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011052-pastel-pop-chibi.webp"
+  },
+  {
+    "id": "10011054",
+    "kategori": "Chibi, Kawaii & 3D",
+    "nama_style": "Bubblegum Pop Cute",
+    "prompt_patokan_cover": "fine hand-drawn ink lines, clean contours, light wash accents, blush pink and cream palette, playful happy mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011054-bubblegum-pop-cute.webp"
+  },
+  {
+    "id": "10011055",
+    "kategori": "Chibi, Kawaii & 3D",
+    "nama_style": "Soft Pixel Kawaii",
+    "prompt_patokan_cover": "kawaii pastel illustration, rounded forms, clean soft shading, rosy warmth, soft pastel palette palette, cozy warm mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011055-soft-pixel-kawaii.webp"
+  },
+  {
+    "id": "10011056",
+    "kategori": "Chibi, Kawaii & 3D",
+    "nama_style": "Sleepy Cloud Chibi",
+    "prompt_patokan_cover": "chibi proportions, big-head cute rendering, soft cel shading, pastel palette, soft pastel palette palette, cozy warm mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011056-sleepy-cloud-chibi.webp"
+  },
+  {
+    "id": "10011057",
+    "kategori": "Chibi, Kawaii & 3D",
+    "nama_style": "Fruity Sorbet Kawaii",
+    "prompt_patokan_cover": "kawaii pastel illustration, rounded forms, clean soft shading, rosy warmth, peach and cream palette, fresh airy mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011057-fruity-sorbet-kawaii.webp"
+  },
+  {
+    "id": "10011058",
+    "kategori": "Chibi, Kawaii & 3D",
+    "nama_style": "3D Matte Toy",
+    "prompt_patokan_cover": "soft pastel illustration, gentle gradients, airy light palette, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011058-3d-matte-toy.webp"
+  },
+  {
+    "id": "10011059",
+    "kategori": "Chibi, Kawaii & 3D",
+    "nama_style": "Doodled Cute Mascot",
+    "prompt_patokan_cover": "fine hand-drawn ink lines, clean contours, light wash accents, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011059-doodled-cute-mascot.webp"
+  },
+  {
+    "id": "10011060",
+    "kategori": "Chibi, Kawaii & 3D",
+    "nama_style": "Chibi Garden Explorer",
+    "prompt_patokan_cover": "chibi proportions, big-head cute rendering, soft cel shading, pastel palette, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011060-chibi-garden-explorer.webp"
+  },
+  {
+    "id": "10011061",
+    "kategori": "Vektor, Line Art & Editorial",
+    "nama_style": "Flat Pastel Vector",
+    "prompt_patokan_cover": "clean flat vector shapes, smooth curves, solid color blocks, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011061-flat-pastel-vector.webp"
+  },
+  {
+    "id": "10011062",
+    "kategori": "Vektor, Line Art & Editorial",
+    "nama_style": "Monoline Minimalist Art",
+    "prompt_patokan_cover": "single-weight monoline drawing, clean open forms, generous white space, soft pastel palette palette, calm peaceful mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011062-monoline-minimalist-art.webp"
+  },
+  {
+    "id": "10011063",
+    "kategori": "Vektor, Line Art & Editorial",
+    "nama_style": "Boho Abstract Vector",
+    "prompt_patokan_cover": "clean vector shapes, smooth curves, flat color blocks, sage and olive palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011063-boho-abstract-vector.webp"
+  },
+  {
+    "id": "10011064",
+    "kategori": "Vektor, Line Art & Editorial",
+    "nama_style": "Mid-Century Modern Art",
+    "prompt_patokan_cover": "retro print illustration, warm earthy palette, rounded simplified forms, warm cozy tones palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011064-mid-century-modern-art.webp"
+  },
+  {
+    "id": "10011065",
+    "kategori": "Vektor, Line Art & Editorial",
+    "nama_style": "Fine Ink Botanical",
+    "prompt_patokan_cover": "fine hand-drawn ink lines, clean contours, light wash accents, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011065-fine-ink-botanical.webp"
+  },
+  {
+    "id": "10011066",
+    "kategori": "Vektor, Line Art & Editorial",
+    "nama_style": "Editorial Magazine Spot",
+    "prompt_patokan_cover": "modern editorial illustration, simplified forms, balanced negative space, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011066-editorial-magazine-spot.webp"
+  },
+  {
+    "id": "10011067",
+    "kategori": "Vektor, Line Art & Editorial",
+    "nama_style": "Bauhaus Geometric Cute",
+    "prompt_patokan_cover": "playful geometric shapes, organic balance, flat harmonious color, soft pastel palette palette, playful happy mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011067-bauhaus-geometric-cute.webp"
+  },
+  {
+    "id": "10011068",
+    "kategori": "Vektor, Line Art & Editorial",
+    "nama_style": "Risograph Print Aesthetic",
+    "prompt_patokan_cover": "fine hand-drawn ink lines, clean contours, light wash accents, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011068-risograph-print-aesthetic.webp"
+  },
+  {
+    "id": "10011069",
+    "kategori": "Vektor, Line Art & Editorial",
+    "nama_style": "Clean Doodle Line Art",
+    "prompt_patokan_cover": "fine hand-drawn ink lines, clean contours, light wash accents, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011069-clean-doodle-line-art.webp"
+  },
+  {
+    "id": "10011070",
+    "kategori": "Vektor, Line Art & Editorial",
+    "nama_style": "Matisse Cutout Style",
+    "prompt_patokan_cover": "soft opaque gouache painting, visible gentle brush texture, matte layered color, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011070-matisse-cutout-style.webp"
+  },
+  {
+    "id": "10011071",
+    "kategori": "Vektor, Line Art & Editorial",
+    "nama_style": "Soft Gradient Vector",
+    "prompt_patokan_cover": "clean vector shapes, smooth curves, flat color blocks, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011071-soft-gradient-vector.webp"
+  },
+  {
+    "id": "10011072",
+    "kategori": "Vektor, Line Art & Editorial",
+    "nama_style": "Architectural Line Sketch",
+    "prompt_patokan_cover": "translucent watercolor wash, soft color bleeds, delicate paper grain, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011072-architectural-line-sketch.webp"
+  },
+  {
+    "id": "10011073",
+    "kategori": "Vektor, Line Art & Editorial",
+    "nama_style": "Japanese Woodblock Modern",
+    "prompt_patokan_cover": "woodblock print look, carved clean edges, flat serene color areas, soft pastel palette palette, serene quiet mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011073-japanese-woodblock-modern.webp"
+  },
+  {
+    "id": "10011074",
+    "kategori": "Vektor, Line Art & Editorial",
+    "nama_style": "Minimalist Brand Mascot",
+    "prompt_patokan_cover": "clean vector shapes, smooth curves, flat color blocks, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011074-minimalist-brand-mascot.webp"
+  },
+  {
+    "id": "10011075",
+    "kategori": "Vektor, Line Art & Editorial",
+    "nama_style": "Hatching Engraving Art",
+    "prompt_patokan_cover": "fine cross-hatching engraving, classic contrast, detailed line work, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011075-hatching-engraving-art.webp"
+  },
+  {
+    "id": "10011076",
+    "kategori": "Vektor, Line Art & Editorial",
+    "nama_style": "Soft Pastel Blockprint",
+    "prompt_patokan_cover": "fine hand-drawn ink lines, clean contours, light wash accents, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011076-soft-pastel-blockprint.webp"
+  },
+  {
+    "id": "10011077",
+    "kategori": "Vektor, Line Art & Editorial",
+    "nama_style": "Contemporary Whimsy Vector",
+    "prompt_patokan_cover": "clean vector shapes, smooth curves, flat color blocks, soft pastel palette palette, playful happy mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011077-contemporary-whimsy-vector.webp"
+  },
+  {
+    "id": "10011078",
+    "kategori": "Vektor, Line Art & Editorial",
+    "nama_style": "Contour Line Portrait Art",
+    "prompt_patokan_cover": "soft pastel illustration, gentle gradients, airy light palette, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011078-contour-line-portrait-art.webp"
+  },
+  {
+    "id": "10011079",
+    "kategori": "Vektor, Line Art & Editorial",
+    "nama_style": "Neo-Brutalist Soft Pastel",
+    "prompt_patokan_cover": "soft pastel illustration, gentle gradients, airy light palette, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011079-neo-brutalist-soft-pastel.webp"
+  },
+  {
+    "id": "10011080",
+    "kategori": "Vektor, Line Art & Editorial",
+    "nama_style": "Folk Floral Vector",
+    "prompt_patokan_cover": "flat folk-art shapes, decorative symmetry, warm muted palette, warm cozy tones palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011080-folk-floral-vector.webp"
+  },
+  {
+    "id": "10011081",
+    "kategori": "Vektor, Line Art & Editorial",
+    "nama_style": "Clean Flat Isometric",
+    "prompt_patokan_cover": "clean flat vector shapes, smooth curves, solid color blocks, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011081-clean-flat-isometric.webp"
+  },
+  {
+    "id": "10011082",
+    "kategori": "Vektor, Line Art & Editorial",
+    "nama_style": "Brush Pen Calligraphy Art",
+    "prompt_patokan_cover": "fine hand-drawn ink lines, clean contours, light wash accents, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011082-brush-pen-calligraphy-art.webp"
+  },
+  {
+    "id": "10011083",
+    "kategori": "Vektor, Line Art & Editorial",
+    "nama_style": "Pastel Retro Poster Art",
+    "prompt_patokan_cover": "retro print illustration, warm earthy palette, rounded simplified forms, warm cozy tones palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011083-pastel-retro-poster-art.webp"
+  },
+  {
+    "id": "10011084",
+    "kategori": "Vektor, Line Art & Editorial",
+    "nama_style": "Minimalist Line & Cream",
+    "prompt_patokan_cover": "clean line art, even stroke weight, open uncluttered forms, warm cream palette, calm peaceful mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011084-minimalist-line-cream.webp"
+  },
+  {
+    "id": "10011085",
+    "kategori": "Vektor, Line Art & Editorial",
+    "nama_style": "Playful Shape Collage",
+    "prompt_patokan_cover": "playful geometric shapes, organic balance, flat harmonious color, warm earth tones palette, playful happy mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011085-playful-shape-collage.webp"
+  },
+  {
+    "id": "10011086",
+    "kategori": "Vektor, Line Art & Editorial",
+    "nama_style": "Botanical Silhouette Art",
+    "prompt_patokan_cover": "soft pastel illustration, gentle gradients, airy light palette, sage and olive palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011086-botanical-silhouette-art.webp"
+  },
+  {
+    "id": "10011087",
+    "kategori": "Vektor, Line Art & Editorial",
+    "nama_style": "Clean Iconographic Scene",
+    "prompt_patokan_cover": "soft pastel illustration, gentle gradients, airy light palette, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011087-clean-iconographic-scene.webp"
+  },
+  {
+    "id": "10011088",
+    "kategori": "Vektor, Line Art & Editorial",
+    "nama_style": "Soft Pastel Halftone",
+    "prompt_patokan_cover": "halftone dot shading, soft print texture, pastel ink, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011088-soft-pastel-halftone.webp"
+  },
+  {
+    "id": "10011089",
+    "kategori": "Vektor, Line Art & Editorial",
+    "nama_style": "Modern Nordic Minimal",
+    "prompt_patokan_cover": "soft pastel illustration, gentle gradients, airy light palette, muted soft tones palette, calm peaceful mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011089-modern-nordic-minimal.webp"
+  },
+  {
+    "id": "10011090",
+    "kategori": "Vektor, Line Art & Editorial",
+    "nama_style": "Hand-Drawn Ink & Mint",
+    "prompt_patokan_cover": "fine hand-drawn ink lines, clean contours, light wash accents, mint and cream palette, fresh airy mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011090-hand-drawn-ink-mint.webp"
+  },
+  {
+    "id": "10011091",
+    "kategori": "Stiker & Clipart",
+    "nama_style": "Die-Cut Sticker Cute",
+    "prompt_patokan_cover": "die-cut sticker rendering, clean white border, crisp readable silhouette, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011091-die-cut-sticker-cute.webp"
+  },
+  {
+    "id": "10011092",
+    "kategori": "Stiker & Clipart",
+    "nama_style": "K-Pop / Cute Reaction Sticker",
+    "prompt_patokan_cover": "sticker illustration, clean white outline, crisp readable silhouette, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011092-k-pop-cute-reaction-sticker.webp"
+  },
+  {
+    "id": "10011093",
+    "kategori": "Stiker & Clipart",
+    "nama_style": "Pastel Puffy Sticker",
+    "prompt_patokan_cover": "sticker illustration, clean white outline, crisp readable silhouette, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011093-pastel-puffy-sticker.webp"
+  },
+  {
+    "id": "10011094",
+    "kategori": "Stiker & Clipart",
+    "nama_style": "Cozy Daily Routine Clipart",
+    "prompt_patokan_cover": "sticker illustration, clean white outline, crisp readable silhouette, warm cozy tones palette, cozy warm mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011094-cozy-daily-routine-clipart.webp"
+  },
+  {
+    "id": "10011095",
+    "kategori": "Stiker & Clipart",
+    "nama_style": "Pastel Sticker Style",
+    "prompt_patokan_cover": "sticker illustration, clean white outline, crisp readable silhouette, soft pastel palette palette, playful happy mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011095-cute-pet-sticker-pack-vibe.webp"
+  },
+  {
+    "id": "10011096",
+    "kategori": "Stiker & Clipart",
+    "nama_style": "Golden Kawaii Pastel",
+    "prompt_patokan_cover": "kawaii pastel illustration, rounded forms, clean soft shading, rosy warmth, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011096-kawaii-food-drink-clipart.webp"
+  },
+  {
+    "id": "10011097",
+    "kategori": "Stiker & Clipart",
+    "nama_style": "Doodle Sticker Set Style",
+    "prompt_patokan_cover": "sticker illustration, clean white outline, crisp readable silhouette, soft pastel palette palette, cheerful lighthearted mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011097-doodle-sticker-set-style.webp"
+  },
+  {
+    "id": "10011098",
+    "kategori": "Stiker & Clipart",
+    "nama_style": "Holographic Border Cute",
+    "prompt_patokan_cover": "sticker illustration, clean white outline, crisp readable silhouette, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011098-holographic-border-cute.webp"
+  },
+  {
+    "id": "10011099",
+    "kategori": "Stiker & Clipart",
+    "nama_style": "Gentle Soft Pastel",
+    "prompt_patokan_cover": "soft pastel illustration, gentle gradients, airy light palette, soft pastel palette palette, cozy warm mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011099-cozy-desk-stationery-clipart.webp"
+  },
+  {
+    "id": "10011100",
+    "kategori": "Stiker & Clipart",
+    "nama_style": "Soft Ink Line Art",
+    "prompt_patokan_cover": "fine hand-drawn ink lines, clean contours, light wash accents, blush pink and cream palette, fresh airy mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011100-mini-plant-flower-clipart.webp"
+  },
+  {
+    "id": "10011101",
+    "kategori": "Stiker & Clipart",
+    "nama_style": "Chibi Mood Emote",
+    "prompt_patokan_cover": "chibi proportions, big-head cute rendering, soft cel shading, pastel palette, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011101-chibi-mood-emote.webp"
+  },
+  {
+    "id": "10011104",
+    "kategori": "Stiker & Clipart",
+    "nama_style": "Soft Pastel Badge Art",
+    "prompt_patokan_cover": "soft pastel illustration, gentle gradients, airy light palette, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011104-soft-pastel-badge-art.webp"
+  },
+  {
+    "id": "10011105",
+    "kategori": "Stiker & Clipart",
+    "nama_style": "Airy Soft Pastel",
+    "prompt_patokan_cover": "soft pastel illustration, gentle gradients, airy light palette, aqua and coral palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011105-cute-sea-creature-clipart.webp"
+  },
+  {
+    "id": "10011106",
+    "kategori": "Stiker & Clipart",
+    "nama_style": "Velvet Soft Pastel",
+    "prompt_patokan_cover": "soft pastel illustration, gentle gradients, airy light palette, mint and cream palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011106-self-care-spa-clipart.webp"
+  },
+  {
+    "id": "10011107",
+    "kategori": "Stiker & Clipart",
+    "nama_style": "Honeyed Soft Pastel",
+    "prompt_patokan_cover": "soft pastel illustration, gentle gradients, airy light palette, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011107-mini-weather-sky-clipart.webp"
+  },
+  {
+    "id": "10011108",
+    "kategori": "Stiker & Clipart",
+    "nama_style": "Festive Celebration Clipart",
+    "prompt_patokan_cover": "soft pastel illustration, gentle gradients, airy light palette, soft pastel palette palette, festive joyful mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011108-festive-celebration-clipart.webp"
+  },
+  {
+    "id": "10011111",
+    "kategori": "Stiker & Clipart",
+    "nama_style": "Glossy Enamel Pin Style",
+    "prompt_patokan_cover": "enamel pin rendering, smooth enamel fill, thin metal-like edge, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011111-glossy-enamel-pin-style.webp"
+  },
+  {
+    "id": "10011113",
+    "kategori": "Stiker & Clipart",
+    "nama_style": "Playful Ink Line Art",
+    "prompt_patokan_cover": "fine hand-drawn ink lines, clean contours, light wash accents, blush pink and cream palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011113-baby-nursery-clipart.webp"
+  },
+  {
+    "id": "10011114",
+    "kategori": "Stiker & Clipart",
+    "nama_style": "Whimsical Kawaii Pastel",
+    "prompt_patokan_cover": "kawaii pastel illustration, rounded forms, clean soft shading, rosy warmth, soft pastel palette palette, fresh airy mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011114-fruit-berry-kawaii.webp"
+  },
+  {
+    "id": "10011115",
+    "kategori": "Stiker & Clipart",
+    "nama_style": "Cozy Autumn Clipart",
+    "prompt_patokan_cover": "soft pastel illustration, gentle gradients, airy light palette, warm cozy tones palette, cozy warm mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011115-cozy-autumn-clipart.webp"
+  },
+  {
+    "id": "10011120",
+    "kategori": "Stiker & Clipart",
+    "nama_style": "Clean Sticker Sheet Item",
+    "prompt_patokan_cover": "sticker illustration, clean white outline, crisp readable silhouette, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011120-clean-sticker-sheet-item.webp"
+  },
+  {
+    "id": "10011121",
+    "kategori": "Seamless Pattern & Tekstil",
+    "nama_style": "Ditsy Floral Seamless",
+    "prompt_patokan_cover": "seamless repeating pattern, balanced spacing, even motif distribution, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011121-ditsy-floral-seamless.webp"
+  },
+  {
+    "id": "10011122",
+    "kategori": "Seamless Pattern & Tekstil",
+    "nama_style": "Pastel Gingham & Check",
+    "prompt_patokan_cover": "repeating pattern layout, balanced spacing, harmonious scale, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011122-pastel-gingham-check.webp"
+  },
+  {
+    "id": "10011123",
+    "kategori": "Seamless Pattern & Tekstil",
+    "nama_style": "Cozy Seamless Repeat",
+    "prompt_patokan_cover": "seamless repeating pattern, balanced spacing, even motif distribution, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011123-cute-animal-seamless-pattern.webp"
+  },
+  {
+    "id": "10011124",
+    "kategori": "Seamless Pattern & Tekstil",
+    "nama_style": "Botanical Leaf Repeat",
+    "prompt_patokan_cover": "seamless repeating pattern, balanced spacing, even motif distribution, sage and olive palette, fresh airy mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011124-botanical-leaf-repeat.webp"
+  },
+  {
+    "id": "10011125",
+    "kategori": "Seamless Pattern & Tekstil",
+    "nama_style": "Retro Polka & Swirl",
+    "prompt_patokan_cover": "retro print illustration, warm earthy palette, rounded simplified forms, warm cozy tones palette, nostalgic gentle mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011125-retro-polka-swirl.webp"
+  },
+  {
+    "id": "10011126",
+    "kategori": "Seamless Pattern & Tekstil",
+    "nama_style": "Velvet Kawaii Pastel",
+    "prompt_patokan_cover": "kawaii pastel illustration, rounded forms, clean soft shading, rosy warmth, warm cream palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011126-kawaii-dessert-seamless.webp"
+  },
+  {
+    "id": "10011127",
+    "kategori": "Seamless Pattern & Tekstil",
+    "nama_style": "Terracotta Boho Pattern",
+    "prompt_patokan_cover": "repeating pattern layout, balanced spacing, harmonious scale, terracotta and cream palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011127-terracotta-boho-pattern.webp"
+  },
+  {
+    "id": "10011128",
+    "kategori": "Seamless Pattern & Tekstil",
+    "nama_style": "Starry Night Seamless",
+    "prompt_patokan_cover": "seamless repeating pattern, balanced spacing, even motif distribution, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011128-starry-night-seamless.webp"
+  },
+  {
+    "id": "10011129",
+    "kategori": "Seamless Pattern & Tekstil",
+    "nama_style": "Striped Pastel Candy",
+    "prompt_patokan_cover": "fine hand-drawn ink lines, clean contours, light wash accents, blush pink and cream palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011129-striped-pastel-candy.webp"
+  },
+  {
+    "id": "10011130",
+    "kategori": "Seamless Pattern & Tekstil",
+    "nama_style": "Liberty Style Tiny Flowers",
+    "prompt_patokan_cover": "vintage print illustration, nostalgic muted hues, soft grain, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011130-liberty-style-tiny-flowers.webp"
+  },
+  {
+    "id": "10011131",
+    "kategori": "Seamless Pattern & Tekstil",
+    "nama_style": "Cute Doodle Seamless",
+    "prompt_patokan_cover": "seamless repeating pattern, balanced spacing, even motif distribution, soft pastel palette palette, cheerful lighthearted mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011131-cute-doodle-seamless.webp"
+  },
+  {
+    "id": "10011132",
+    "kategori": "Seamless Pattern & Tekstil",
+    "nama_style": "Nordic Folk Seamless",
+    "prompt_patokan_cover": "flat folk-art shapes, decorative symmetry, warm muted palette, muted soft tones palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011132-nordic-folk-seamless.webp"
+  },
+  {
+    "id": "10011133",
+    "kategori": "Seamless Pattern & Tekstil",
+    "nama_style": "Playful Pattern Repeat",
+    "prompt_patokan_cover": "repeating pattern layout, balanced spacing, harmonious scale, sage and olive palette, fresh airy mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011133-lemon-citrus-grove.webp"
+  },
+  {
+    "id": "10011134",
+    "kategori": "Seamless Pattern & Tekstil",
+    "nama_style": "Whimsical Pattern Repeat",
+    "prompt_patokan_cover": "repeating pattern layout, balanced spacing, harmonious scale, warm cream palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011134-strawberry-patch-pattern.webp"
+  },
+  {
+    "id": "10011135",
+    "kategori": "Seamless Pattern & Tekstil",
+    "nama_style": "Watercolor Wash Repeat",
+    "prompt_patokan_cover": "translucent watercolor wash, soft color bleeds, delicate paper grain, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011135-watercolor-wash-repeat.webp"
+  },
+  {
+    "id": "10011136",
+    "kategori": "Seamless Pattern & Tekstil",
+    "nama_style": "Checkerboard Pastel",
+    "prompt_patokan_cover": "repeating pattern layout, balanced spacing, harmonious scale, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011136-checkerboard-pastel.webp"
+  },
+  {
+    "id": "10011137",
+    "kategori": "Seamless Pattern & Tekstil",
+    "nama_style": "Ocean Shell & Wave Repeat",
+    "prompt_patokan_cover": "soft pastel illustration, gentle gradients, airy light palette, aqua and coral palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011137-ocean-shell-wave-repeat.webp"
+  },
+  {
+    "id": "10011138",
+    "kategori": "Seamless Pattern & Tekstil",
+    "nama_style": "Cozy Knit Pattern",
+    "prompt_patokan_cover": "chunky knit yarn texture, visible loops, warm cozy softness, warm cream palette, cozy warm mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011138-cozy-knit-pattern.webp"
+  },
+  {
+    "id": "10011139",
+    "kategori": "Seamless Pattern & Tekstil",
+    "nama_style": "Butterfly Meadow Repeat",
+    "prompt_patokan_cover": "repeating pattern layout, balanced spacing, harmonious scale, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011139-butterfly-meadow-repeat.webp"
+  },
+  {
+    "id": "10011140",
+    "kategori": "Seamless Pattern & Tekstil",
+    "nama_style": "Modern Terrazzo Pastel",
+    "prompt_patokan_cover": "repeating pattern layout, balanced spacing, harmonious scale, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011140-modern-terrazzo-pastel.webp"
+  },
+  {
+    "id": "10011143",
+    "kategori": "Seamless Pattern & Tekstil",
+    "nama_style": "Geometric Scallop Repeat",
+    "prompt_patokan_cover": "playful geometric shapes, organic balance, flat harmonious color, warm cream palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011143-geometric-scallop-repeat.webp"
+  },
+  {
+    "id": "10011145",
+    "kategori": "Seamless Pattern & Tekstil",
+    "nama_style": "Rainbow Cloud Seamless",
+    "prompt_patokan_cover": "seamless repeating pattern, balanced spacing, even motif distribution, soft pastel palette palette, cheerful lighthearted mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011145-rainbow-cloud-seamless.webp"
+  },
+  {
+    "id": "10011146",
+    "kategori": "Seamless Pattern & Tekstil",
+    "nama_style": "Vintage Damask Soft",
+    "prompt_patokan_cover": "vintage print illustration, nostalgic muted hues, soft grain, muted soft tones palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011146-vintage-damask-soft.webp"
+  },
+  {
+    "id": "10011148",
+    "kategori": "Seamless Pattern & Tekstil",
+    "nama_style": "Cloud Marble Pastel",
+    "prompt_patokan_cover": "fine hand-drawn ink lines, clean contours, light wash accents, blush pink and cream palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011148-cloud-marble-pastel.webp"
+  },
+  {
+    "id": "10011149",
+    "kategori": "Seamless Pattern & Tekstil",
+    "nama_style": "Minimalist Dot Grid Art",
+    "prompt_patokan_cover": "repeating pattern layout, balanced spacing, harmonious scale, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011149-minimalist-dot-grid-art.webp"
+  },
+  {
+    "id": "10011150",
+    "kategori": "Seamless Pattern & Tekstil",
+    "nama_style": "Spring Tulip Seamless",
+    "prompt_patokan_cover": "seamless repeating pattern, balanced spacing, even motif distribution, soft pastel palette palette, fresh airy mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011150-spring-tulip-seamless.webp"
+  },
+  {
+    "id": "10011151",
+    "kategori": "Worksheet & Printable Anak",
+    "nama_style": "Clean Coloring Book Line",
+    "prompt_patokan_cover": "clean line art, even stroke weight, open uncluttered forms, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011151-clean-coloring-book-line.webp"
+  },
+  {
+    "id": "10011152",
+    "kategori": "Worksheet & Printable Anak",
+    "nama_style": "Preschool Pastel Activity",
+    "prompt_patokan_cover": "soft pastel illustration, gentle gradients, airy light palette, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011152-preschool-pastel-activity.webp"
+  },
+  {
+    "id": "10011153",
+    "kategori": "Worksheet & Printable Anak",
+    "nama_style": "Playful Soft Pastel",
+    "prompt_patokan_cover": "soft pastel illustration, gentle gradients, airy light palette, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011153-cute-animal-flashcard-art.webp"
+  },
+  {
+    "id": "10011154",
+    "kategori": "Worksheet & Printable Anak",
+    "nama_style": "Montessori Natural Wood",
+    "prompt_patokan_cover": "soft pastel illustration, gentle gradients, airy light palette, soft pastel palette palette, calm peaceful mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011154-montessori-natural-wood.webp"
+  },
+  {
+    "id": "10011155",
+    "kategori": "Worksheet & Printable Anak",
+    "nama_style": "Misty Soft Pastel",
+    "prompt_patokan_cover": "soft pastel illustration, gentle gradients, airy light palette, soft pastel palette palette, cheerful lighthearted mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011155-friendly-number-counting.webp"
+  },
+  {
+    "id": "10011156",
+    "kategori": "Worksheet & Printable Anak",
+    "nama_style": "Sunlit Soft Pastel",
+    "prompt_patokan_cover": "soft pastel illustration, gentle gradients, airy light palette, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011156-maze-path-adventure.webp"
+  },
+  {
+    "id": "10011157",
+    "kategori": "Worksheet & Printable Anak",
+    "nama_style": "Spot-the-Difference Scene",
+    "prompt_patokan_cover": "soft pastel illustration, gentle gradients, airy light palette, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011157-spot-the-difference-scene.webp"
+  },
+  {
+    "id": "10011158",
+    "kategori": "Worksheet & Printable Anak",
+    "nama_style": "Dreamy Soft Pastel",
+    "prompt_patokan_cover": "soft pastel illustration, gentle gradients, airy light palette, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011158-alphabet-object-illustration.webp"
+  },
+  {
+    "id": "10011159",
+    "kategori": "Worksheet & Printable Anak",
+    "nama_style": "Cozy Soft Pastel",
+    "prompt_patokan_cover": "soft pastel illustration, gentle gradients, airy light palette, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011159-weather-seasons-chart-art.webp"
+  },
+  {
+    "id": "10011160",
+    "kategori": "Worksheet & Printable Anak",
+    "nama_style": "Blush Soft Pastel",
+    "prompt_patokan_cover": "soft pastel illustration, gentle gradients, airy light palette, soft pastel palette palette, cheerful lighthearted mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011160-healthy-food-kids-guide.webp"
+  },
+  {
+    "id": "10011161",
+    "kategori": "Worksheet & Printable Anak",
+    "nama_style": "Creamy Soft Pastel",
+    "prompt_patokan_cover": "soft pastel illustration, gentle gradients, airy light palette, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011161-cute-dino-kids-learning.webp"
+  },
+  {
+    "id": "10011164",
+    "kategori": "Worksheet & Printable Anak",
+    "nama_style": "Warm Washi Collage",
+    "prompt_patokan_cover": "washi tape collage texture, torn translucent edges, airy layered layout, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011164-body-hygiene-kids-art.webp"
+  },
+  {
+    "id": "10011168",
+    "kategori": "Worksheet & Printable Anak",
+    "nama_style": "Blush Geometric Shapes",
+    "prompt_patokan_cover": "playful geometric shapes, organic balance, flat harmonious color, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011168-shapes-colors-learning.webp"
+  },
+  {
+    "id": "10011177",
+    "kategori": "Worksheet & Printable Anak",
+    "nama_style": "Gentle Islamic / Moral Story",
+    "prompt_patokan_cover": "soft pastel illustration, gentle gradients, airy light palette, warm cozy tones palette, serene quiet mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011177-gentle-islamic-moral-story.webp"
+  },
+  {
+    "id": "10011180",
+    "kategori": "Worksheet & Printable Anak",
+    "nama_style": "Activity Book Cover Art",
+    "prompt_patokan_cover": "soft pastel illustration, gentle gradients, airy light palette, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011180-activity-book-cover-art.webp"
+  },
+  {
+    "id": "10011211",
+    "kategori": "Foto Realistis & Lifestyle",
+    "nama_style": "Natural Daylight Editorial",
+    "prompt_patokan_cover": "modern editorial illustration, simplified forms, balanced negative space, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011211-natural-daylight-editorial.webp"
+  },
+  {
+    "id": "10011212",
+    "kategori": "Foto Realistis & Lifestyle",
+    "nama_style": "Golden Hour Warm Photo",
+    "prompt_patokan_cover": "realistic photography, natural textures, soft diffused light, authentic detail, warm golden and cream palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011212-golden-hour-warm-photo.webp"
+  },
+  {
+    "id": "10011213",
+    "kategori": "Foto Realistis & Lifestyle",
+    "nama_style": "Cozy Home Interior Photo",
+    "prompt_patokan_cover": "realistic photography, natural textures, soft diffused light, authentic detail, warm cozy tones palette, cozy warm mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011213-cozy-home-interior-photo.webp"
+  },
+  {
+    "id": "10011214",
+    "kategori": "Foto Realistis & Lifestyle",
+    "nama_style": "Minimalist Studio Still Life",
+    "prompt_patokan_cover": "realistic photography, natural textures, soft diffused light, authentic detail, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011214-minimalist-studio-still-life.webp"
+  },
+  {
+    "id": "10011215",
+    "kategori": "Foto Realistis & Lifestyle",
+    "nama_style": "Pastel Realistic Photo",
+    "prompt_patokan_cover": "realistic photography, natural textures, soft diffused light, authentic detail, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011215-morning-coffee-pastry.webp"
+  },
+  {
+    "id": "10011216",
+    "kategori": "Foto Realistis & Lifestyle",
+    "nama_style": "Lush Botanical Garden Photo",
+    "prompt_patokan_cover": "realistic photography, natural textures, soft diffused light, authentic detail, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011216-lush-botanical-garden-photo.webp"
+  },
+  {
+    "id": "10011217",
+    "kategori": "Foto Realistis & Lifestyle",
+    "nama_style": "Soft Pastel Studio Photo",
+    "prompt_patokan_cover": "realistic photography, natural textures, soft diffused light, authentic detail, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011217-soft-pastel-studio-photo.webp"
+  },
+  {
+    "id": "10011218",
+    "kategori": "Foto Realistis & Lifestyle",
+    "nama_style": "Candid Lifestyle Flat-Lay",
+    "prompt_patokan_cover": "realistic photography, natural textures, soft diffused light, authentic detail, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011218-candid-lifestyle-flat-lay.webp"
+  },
+  {
+    "id": "10011219",
+    "kategori": "Foto Realistis & Lifestyle",
+    "nama_style": "Rainy Window Cozy Photo",
+    "prompt_patokan_cover": "realistic photography, natural textures, soft diffused light, authentic detail, soft pastel palette palette, cozy warm mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011219-rainy-window-cozy-photo.webp"
+  },
+  {
+    "id": "10011220",
+    "kategori": "Foto Realistis & Lifestyle",
+    "nama_style": "Beach & Coastal Breeze Photo",
+    "prompt_patokan_cover": "realistic photography, natural textures, soft diffused light, authentic detail, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011220-beach-coastal-breeze-photo.webp"
+  },
+  {
+    "id": "10011222",
+    "kategori": "Foto Realistis & Lifestyle",
+    "nama_style": "Crisp Commercial Product",
+    "prompt_patokan_cover": "realistic photography, natural textures, soft diffused light, authentic detail, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011222-crisp-commercial-product.webp"
+  },
+  {
+    "id": "10011223",
+    "kategori": "Foto Realistis & Lifestyle",
+    "nama_style": "Soft Film Grain Portrait",
+    "prompt_patokan_cover": "realistic photography, natural textures, soft diffused light, authentic detail, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011223-soft-film-grain-portrait.webp"
+  },
+  {
+    "id": "10011224",
+    "kategori": "Foto Realistis & Lifestyle",
+    "nama_style": "Fresh Market & Harvest",
+    "prompt_patokan_cover": "realistic photography, natural textures, soft diffused light, authentic detail, soft pastel palette palette, fresh airy mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011224-fresh-market-harvest.webp"
+  },
+  {
+    "id": "10011226",
+    "kategori": "Foto Realistis & Lifestyle",
+    "nama_style": "Cozy Reading Corner Photo",
+    "prompt_patokan_cover": "realistic photography, natural textures, soft diffused light, authentic detail, warm cozy tones palette, cozy warm mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011226-cozy-reading-corner-photo.webp"
+  },
+  {
+    "id": "10011228",
+    "kategori": "Foto Realistis & Lifestyle",
+    "nama_style": "Pastel Ceramic & Tableware",
+    "prompt_patokan_cover": "handmade ceramic glaze texture, speckled matte finish, warm soft light, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011228-pastel-ceramic-tableware.webp"
+  },
+  {
+    "id": "10011229",
+    "kategori": "Foto Realistis & Lifestyle",
+    "nama_style": "Misty Mountain Morning",
+    "prompt_patokan_cover": "realistic photography, natural textures, soft diffused light, authentic detail, soft pastel palette palette, serene quiet mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011229-misty-mountain-morning.webp"
+  },
+  {
+    "id": "10011230",
+    "kategori": "Foto Realistis & Lifestyle",
+    "nama_style": "Sweet Patisserie Display",
+    "prompt_patokan_cover": "realistic photography, natural textures, soft diffused light, authentic detail, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011230-sweet-patisserie-display.webp"
+  },
+  {
+    "id": "10011232",
+    "kategori": "Foto Realistis & Lifestyle",
+    "nama_style": "Urban Walk Daylight",
+    "prompt_patokan_cover": "realistic photography, natural textures, soft diffused light, authentic detail, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011232-urban-walk-daylight.webp"
+  },
+  {
+    "id": "10011233",
+    "kategori": "Foto Realistis & Lifestyle",
+    "nama_style": "Warm Candlelight Evening",
+    "prompt_patokan_cover": "realistic photography, natural textures, soft diffused light, authentic detail, warm cozy tones palette, cozy warm mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011233-warm-candlelight-evening.webp"
+  },
+  {
+    "id": "10011234",
+    "kategori": "Foto Realistis & Lifestyle",
+    "nama_style": "Botanical Flat-Lay Studio",
+    "prompt_patokan_cover": "realistic photography, natural textures, soft diffused light, authentic detail, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011234-botanical-flat-lay-studio.webp"
+  },
+  {
+    "id": "10011235",
+    "kategori": "Foto Realistis & Lifestyle",
+    "nama_style": "Clean Skincare / Beauty Shot",
+    "prompt_patokan_cover": "realistic photography, natural textures, soft diffused light, authentic detail, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011235-clean-skincare-beauty-shot.webp"
+  },
+  {
+    "id": "10011237",
+    "kategori": "Foto Realistis & Lifestyle",
+    "nama_style": "Modern Boutique Interior",
+    "prompt_patokan_cover": "realistic photography, natural textures, soft diffused light, authentic detail, warm cozy tones palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011237-modern-boutique-interior.webp"
+  },
+  {
+    "id": "10011238",
+    "kategori": "Foto Realistis & Lifestyle",
+    "nama_style": "Crisp Macro Texture Shot",
+    "prompt_patokan_cover": "realistic photography, natural textures, soft diffused light, authentic detail, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011238-crisp-macro-texture-shot.webp"
+  },
+  {
+    "id": "10011239",
+    "kategori": "Foto Realistis & Lifestyle",
+    "nama_style": "Sunny Balcony / Terrace",
+    "prompt_patokan_cover": "realistic photography, natural textures, soft diffused light, authentic detail, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011239-sunny-balcony-terrace.webp"
+  },
+  {
+    "id": "10011240",
+    "kategori": "Foto Realistis & Lifestyle",
+    "nama_style": "Neutral Editorial Portrait",
+    "prompt_patokan_cover": "modern editorial illustration, simplified forms, balanced negative space, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011240-neutral-editorial-portrait.webp"
+  },
+  {
+    "id": "10011241",
+    "kategori": "Mockup Produk",
+    "nama_style": "Gentle Studio Mockup",
+    "prompt_patokan_cover": "realistic studio mockup photography, clean presentation, soft shadows, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011241-standing-pouch-studio-mockup.webp"
+  },
+  {
+    "id": "10011242",
+    "kategori": "Mockup Produk",
+    "nama_style": "Dreamy Studio Mockup",
+    "prompt_patokan_cover": "realistic studio mockup photography, clean presentation, soft shadows, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011242-pastel-tote-bag-mockup.webp"
+  },
+  {
+    "id": "10011243",
+    "kategori": "Mockup Produk",
+    "nama_style": "Cozy Studio Mockup",
+    "prompt_patokan_cover": "realistic studio mockup photography, clean presentation, soft shadows, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011243-kraft-pastel-box-mockup.webp"
+  },
+  {
+    "id": "10011244",
+    "kategori": "Mockup Produk",
+    "nama_style": "Warm Ceramic Glaze",
+    "prompt_patokan_cover": "handmade ceramic glaze texture, speckled matte finish, warm soft light, soft pastel palette palette, cozy warm mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011244-ceramic-mug-tabletop-mockup.webp"
+  },
+  {
+    "id": "10011245",
+    "kategori": "Mockup Produk",
+    "nama_style": "Airy Sticker Style",
+    "prompt_patokan_cover": "sticker illustration, clean white outline, crisp readable silhouette, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011245-sticker-sheet-desk-mockup.webp"
+  },
+  {
+    "id": "10011246",
+    "kategori": "Mockup Produk",
+    "nama_style": "Printed Book / Worksheet Mockup",
+    "prompt_patokan_cover": "realistic studio mockup photography, clean presentation, soft shadows, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011246-printed-book-worksheet-mockup.webp"
+  },
+  {
+    "id": "10011247",
+    "kategori": "Mockup Produk",
+    "nama_style": "Honeyed Studio Mockup",
+    "prompt_patokan_cover": "realistic studio mockup photography, clean presentation, soft shadows, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011247-acrylic-keychain-charm-mockup.webp"
+  },
+  {
+    "id": "10011248",
+    "kategori": "Mockup Produk",
+    "nama_style": "Blush Studio Mockup",
+    "prompt_patokan_cover": "realistic studio mockup photography, clean presentation, soft shadows, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011248-paper-bag-boutique-mockup.webp"
+  },
+  {
+    "id": "10011249",
+    "kategori": "Mockup Produk",
+    "nama_style": "Creamy Studio Mockup",
+    "prompt_patokan_cover": "realistic studio mockup photography, clean presentation, soft shadows, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011249-dropper-bottle-packaging.webp"
+  },
+  {
+    "id": "10011250",
+    "kategori": "Mockup Produk",
+    "nama_style": "Mellow Studio Mockup",
+    "prompt_patokan_cover": "realistic studio mockup photography, clean presentation, soft shadows, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011250-notebook-spiral-planner.webp"
+  },
+  {
+    "id": "10011251",
+    "kategori": "Mockup Produk",
+    "nama_style": "Tender Ink Line Art",
+    "prompt_patokan_cover": "fine hand-drawn ink lines, clean contours, light wash accents, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011251-tumbler-drinkware-mockup.webp"
+  },
+  {
+    "id": "10011252",
+    "kategori": "Mockup Produk",
+    "nama_style": "Serene Soft Pastel",
+    "prompt_patokan_cover": "soft pastel illustration, gentle gradients, airy light palette, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011252-greeting-card-envelope.webp"
+  },
+  {
+    "id": "10011253",
+    "kategori": "Mockup Produk",
+    "nama_style": "Playful Studio Mockup",
+    "prompt_patokan_cover": "realistic studio mockup photography, clean presentation, soft shadows, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011253-hang-tag-packaging-detail.webp"
+  },
+  {
+    "id": "10011254",
+    "kategori": "Mockup Produk",
+    "nama_style": "Whimsical Studio Mockup",
+    "prompt_patokan_cover": "realistic studio mockup photography, clean presentation, soft shadows, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011254-cushion-throw-pillow-mockup.webp"
+  },
+  {
+    "id": "10011255",
+    "kategori": "Mockup Produk",
+    "nama_style": "Pastel Pattern Repeat",
+    "prompt_patokan_cover": "repeating pattern layout, balanced spacing, harmonious scale, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011255-fabric-swatch-roll-mockup.webp"
+  },
+  {
+    "id": "10011262",
+    "kategori": "Mockup Produk",
+    "nama_style": "Matte Tube Packaging Mockup",
+    "prompt_patokan_cover": "realistic studio mockup photography, clean presentation, soft shadows, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011262-matte-tube-packaging-mockup.webp"
+  },
+  {
+    "id": "10011264",
+    "kategori": "Mockup Produk",
+    "nama_style": "Warm Enamel Pin",
+    "prompt_patokan_cover": "enamel pin rendering, smooth enamel fill, thin metal-like edge, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011264-enamel-pin-card-mockup.webp"
+  },
+  {
+    "id": "10011270",
+    "kategori": "Mockup Produk",
+    "nama_style": "Mellow Geometric Shapes",
+    "prompt_patokan_cover": "playful geometric shapes, organic balance, flat harmonious color, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011270-clean-pedestal-showcase.webp"
+  },
+  {
+    "id": "10011271",
+    "kategori": "Palet Musiman & Mood",
+    "nama_style": "Tender Soft Pastel",
+    "prompt_patokan_cover": "soft pastel illustration, gentle gradients, airy light palette, warm cozy tones palette, festive joyful mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011271-warm-lantern-festive-night.webp"
+  },
+  {
+    "id": "10011272",
+    "kategori": "Palet Musiman & Mood",
+    "nama_style": "Tropical Lush Palm & Sun",
+    "prompt_patokan_cover": "soft pastel illustration, gentle gradients, airy light palette, warm cozy tones palette, fresh airy mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011272-tropical-lush-palm-sun.webp"
+  },
+  {
+    "id": "10011273",
+    "kategori": "Palet Musiman & Mood",
+    "nama_style": "Sakura Spring Blossom",
+    "prompt_patokan_cover": "fine hand-drawn ink lines, clean contours, light wash accents, blush pink and cream palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011273-sakura-spring-blossom.webp"
+  },
+  {
+    "id": "10011274",
+    "kategori": "Palet Musiman & Mood",
+    "nama_style": "Whimsical Soft Pastel",
+    "prompt_patokan_cover": "soft pastel illustration, gentle gradients, airy light palette, warm cozy tones palette, cozy warm mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011274-cozy-rainy-day-tea.webp"
+  },
+  {
+    "id": "10011275",
+    "kategori": "Palet Musiman & Mood",
+    "nama_style": "Mellow Soft Pastel",
+    "prompt_patokan_cover": "soft pastel illustration, gentle gradients, airy light palette, warm cream palette, cheerful lighthearted mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011275-sunny-summer-gelato-vibe.webp"
+  },
+  {
+    "id": "10011276",
+    "kategori": "Palet Musiman & Mood",
+    "nama_style": "Autumn Pumpkin & Maple",
+    "prompt_patokan_cover": "soft pastel illustration, gentle gradients, airy light palette, warm golden and cream palette, cozy warm mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011276-autumn-pumpkin-maple.webp"
+  },
+  {
+    "id": "10011277",
+    "kategori": "Palet Musiman & Mood",
+    "nama_style": "Winter Snow & Warm Lights",
+    "prompt_patokan_cover": "soft pastel illustration, gentle gradients, airy light palette, warm cozy tones palette, cozy warm mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011277-winter-snow-warm-lights.webp"
+  },
+  {
+    "id": "10011278",
+    "kategori": "Palet Musiman & Mood",
+    "nama_style": "Batik / Traditional Motif Soft",
+    "prompt_patokan_cover": "batik-inspired ornamental motif, flowing wax-resist lines, harmonious warm palette, warm cozy tones palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011278-batik-traditional-motif-soft.webp"
+  },
+  {
+    "id": "10011279",
+    "kategori": "Palet Musiman & Mood",
+    "nama_style": "Botanical Herbal Apothecary",
+    "prompt_patokan_cover": "soft pastel illustration, gentle gradients, airy light palette, soft pastel palette palette, calm peaceful mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011279-botanical-herbal-apothecary.webp"
+  },
+  {
+    "id": "10011280",
+    "kategori": "Palet Musiman & Mood",
+    "nama_style": "Morning Dew Meadow",
+    "prompt_patokan_cover": "soft pastel illustration, gentle gradients, airy light palette, soft pastel palette palette, fresh airy mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011280-morning-dew-meadow.webp"
+  },
+  {
+    "id": "10011282",
+    "kategori": "Palet Musiman & Mood",
+    "nama_style": "Cozy Weekend Slow Living",
+    "prompt_patokan_cover": "soft pastel illustration, gentle gradients, airy light palette, soft pastel palette palette, cozy warm mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011282-cozy-weekend-slow-living.webp"
+  },
+  {
+    "id": "10011284",
+    "kategori": "Palet Musiman & Mood",
+    "nama_style": "Moonlit Garden Serenity",
+    "prompt_patokan_cover": "soft pastel illustration, gentle gradients, airy light palette, lavender and sky blue palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011284-moonlit-garden-serenity.webp"
+  },
+  {
+    "id": "10011285",
+    "kategori": "Palet Musiman & Mood",
+    "nama_style": "Cheerful Birthday Pastel",
+    "prompt_patokan_cover": "soft pastel illustration, gentle gradients, airy light palette, soft pastel palette palette, cheerful lighthearted mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011285-cheerful-birthday-pastel.webp"
+  },
+  {
+    "id": "10011286",
+    "kategori": "Palet Musiman & Mood",
+    "nama_style": "Calm Zen Pebble & Water",
+    "prompt_patokan_cover": "soft pastel illustration, gentle gradients, airy light palette, soft pastel palette palette, calm peaceful mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011286-calm-zen-pebble-water.webp"
+  },
+  {
+    "id": "10011287",
+    "kategori": "Palet Musiman & Mood",
+    "nama_style": "Vintage Postage Stamp Vibe",
+    "prompt_patokan_cover": "vintage print illustration, nostalgic muted hues, soft grain, soft pastel palette palette, nostalgic gentle mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011287-vintage-postage-stamp-vibe.webp"
+  },
+  {
+    "id": "10011289",
+    "kategori": "Palet Musiman & Mood",
+    "nama_style": "Citrus Sunshine Fresh",
+    "prompt_patokan_cover": "soft pastel illustration, gentle gradients, airy light palette, soft pastel palette palette, fresh airy mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011289-citrus-sunshine-fresh.webp"
+  },
+  {
+    "id": "10011290",
+    "kategori": "Palet Musiman & Mood",
+    "nama_style": "Soft Pastel Butterfly Garden",
+    "prompt_patokan_cover": "soft pastel illustration, gentle gradients, airy light palette, soft pastel palette palette, calm peaceful mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011290-soft-pastel-butterfly-garden.webp"
+  },
+  {
+    "id": "10011291",
+    "kategori": "Palet Musiman & Mood",
+    "nama_style": "Warm Terracotta Sunset",
+    "prompt_patokan_cover": "soft pastel illustration, gentle gradients, airy light palette, terracotta and cream palette, calm peaceful mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011291-warm-terracotta-sunset.webp"
+  },
+  {
+    "id": "10011293",
+    "kategori": "Palet Musiman & Mood",
+    "nama_style": "Gentle Lavender Field",
+    "prompt_patokan_cover": "soft pastel illustration, gentle gradients, airy light palette, lavender and sky blue palette, calm peaceful mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011293-gentle-lavender-field.webp"
+  },
+  {
+    "id": "10011294",
+    "kategori": "Palet Musiman & Mood",
+    "nama_style": "Playful Confetti & Stars",
+    "prompt_patokan_cover": "soft pastel illustration, gentle gradients, airy light palette, soft pastel palette palette, playful happy mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011294-playful-confetti-stars.webp"
+  },
+  {
+    "id": "10011295",
+    "kategori": "Palet Musiman & Mood",
+    "nama_style": "Cozy Knit Blanket Corner",
+    "prompt_patokan_cover": "chunky knit yarn texture, visible loops, warm cozy softness, warm cozy tones palette, cozy warm mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011295-cozy-knit-blanket-corner.webp"
+  },
+  {
+    "id": "10011296",
+    "kategori": "Palet Musiman & Mood",
+    "nama_style": "Fresh Mint & Eucalyptus",
+    "prompt_patokan_cover": "soft pastel illustration, gentle gradients, airy light palette, mint and cream palette, fresh airy mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011296-fresh-mint-eucalyptus.webp"
+  },
+  {
+    "id": "10011297",
+    "kategori": "Palet Musiman & Mood",
+    "nama_style": "Misty Retro Print",
+    "prompt_patokan_cover": "retro print illustration, warm earthy palette, rounded simplified forms, muted soft tones palette, playful happy mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011297-nostalgic-cassette-retro.webp"
+  },
+  {
+    "id": "10011298",
+    "kategori": "Palet Musiman & Mood",
+    "nama_style": "Peaceful Sunrise Horizon",
+    "prompt_patokan_cover": "soft pastel illustration, gentle gradients, airy light palette, soft pastel palette palette, fresh airy mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011298-peaceful-sunrise-horizon.webp"
+  },
+  {
+    "id": "10011300",
+    "kategori": "Palet Musiman & Mood",
+    "nama_style": "Signature Studio Pastel Mix",
+    "prompt_patokan_cover": "soft pastel illustration, gentle gradients, airy light palette, mint and cream palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011300-signature-studio-pastel-mix.webp"
+  },
+  {
+    "id": "10011301",
+    "kategori": "Cozy Cottagecore & Whimsical",
+    "nama_style": "Whimsical Ink & Wash",
+    "prompt_patokan_cover": "soft opaque gouache painting, visible gentle brush texture, matte layered color, warm earth tones palette, cozy warm mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011301-whimsical-ink-wash.webp"
+  },
+  {
+    "id": "10011302",
+    "kategori": "Cozy Cottagecore & Whimsical",
+    "nama_style": "Dreamy Ink Line Art",
+    "prompt_patokan_cover": "fine hand-drawn ink lines, clean contours, light wash accents, warm cozy tones palette, cozy warm mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011302-campfire-tent-cozy.webp"
+  },
+  {
+    "id": "10011303",
+    "kategori": "Cozy Cottagecore & Whimsical",
+    "nama_style": "Cozy Watercolor Wash",
+    "prompt_patokan_cover": "translucent watercolor wash, soft color bleeds, delicate paper grain, soft pastel palette palette, whimsical charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011303-teapot-house-fairy.webp"
+  },
+  {
+    "id": "10011304",
+    "kategori": "Cozy Cottagecore & Whimsical",
+    "nama_style": "Warm Gouache Storybook",
+    "prompt_patokan_cover": "soft opaque gouache painting, visible gentle brush texture, matte layered color, warm cozy tones palette, cozy warm mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011304-mushroom-village-glow.webp"
+  },
+  {
+    "id": "10011305",
+    "kategori": "Cozy Cottagecore & Whimsical",
+    "nama_style": "Rose Airy Soft Pastel",
+    "prompt_patokan_cover": "soft pastel illustration, gentle gradients, airy light palette, warm cream palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011305-pressed-flower-journal.webp"
+  },
+  {
+    "id": "10011306",
+    "kategori": "Cozy Cottagecore & Whimsical",
+    "nama_style": "Attic Reading Nook",
+    "prompt_patokan_cover": "fine ink line work with soft translucent wash shading, warm cozy tones palette, whimsical charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011306-attic-reading-nook.webp"
+  },
+  {
+    "id": "10011307",
+    "kategori": "Cozy Cottagecore & Whimsical",
+    "nama_style": "Vintage Greenhouse Cute",
+    "prompt_patokan_cover": "vintage print illustration, nostalgic muted hues, soft grain, terracotta and cream palette, cozy warm mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011307-vintage-greenhouse-cute.webp"
+  },
+  {
+    "id": "10011308",
+    "kategori": "Cozy Cottagecore & Whimsical",
+    "nama_style": "Patchwork Quilt Storybook",
+    "prompt_patokan_cover": "patchwork textile-inspired shapes, stitched seams, warm folk colors, warm cozy tones palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011308-patchwork-quilt-storybook.webp"
+  },
+  {
+    "id": "10011309",
+    "kategori": "Cozy Cottagecore & Whimsical",
+    "nama_style": "Creamy Watercolor Wash",
+    "prompt_patokan_cover": "translucent watercolor wash, soft color bleeds, delicate paper grain, warm cozy tones palette, cozy warm mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011309-rainy-cafe-window.webp"
+  },
+  {
+    "id": "10011310",
+    "kategori": "Cozy Cottagecore & Whimsical",
+    "nama_style": "Mellow Ink Line Art",
+    "prompt_patokan_cover": "fine hand-drawn ink lines, clean contours, light wash accents, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011310-wildflower-bicycle-cute.webp"
+  },
+  {
+    "id": "10011311",
+    "kategori": "Cozy Cottagecore & Whimsical",
+    "nama_style": "Honeycomb Garden Folk",
+    "prompt_patokan_cover": "soft opaque gouache painting, visible gentle brush texture, matte layered color, warm golden and cream palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011311-honeycomb-garden-folk.webp"
+  },
+  {
+    "id": "10011312",
+    "kategori": "Cozy Cottagecore & Whimsical",
+    "nama_style": "Serene Ink Line Art",
+    "prompt_patokan_cover": "fine hand-drawn ink lines, clean contours, light wash accents, lavender and sky blue palette, cozy warm mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011312-little-herb-shop.webp"
+  },
+  {
+    "id": "10011313",
+    "kategori": "Cozy Cottagecore & Whimsical",
+    "nama_style": "Playful Watercolor Wash",
+    "prompt_patokan_cover": "translucent watercolor wash, soft color bleeds, delicate paper grain, warm cozy tones palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011313-linen-apron-kitchen.webp"
+  },
+  {
+    "id": "10011314",
+    "kategori": "Cozy Cottagecore & Whimsical",
+    "nama_style": "Pastel Ink & Wash",
+    "prompt_patokan_cover": "fine ink line work with soft translucent wash shading, soft pastel palette palette, dreamy serene mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011314-secret-garden-gate.webp"
+  },
+  {
+    "id": "10011315",
+    "kategori": "Cozy Cottagecore & Whimsical",
+    "nama_style": "Pastel Knit Texture",
+    "prompt_patokan_cover": "chunky knit yarn texture, visible loops, warm cozy softness, warm cozy tones palette, cozy warm mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011315-autumn-knit-sweater.webp"
+  },
+  {
+    "id": "10011316",
+    "kategori": "Cozy Cottagecore & Whimsical",
+    "nama_style": "Daisy Field Daydream",
+    "prompt_patokan_cover": "soft pastel illustration, gentle gradients, airy light palette, soft pastel palette palette, whimsical charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011316-daisy-field-daydream.webp"
+  },
+  {
+    "id": "10011317",
+    "kategori": "Cozy Cottagecore & Whimsical",
+    "nama_style": "Misty Ink Line Art",
+    "prompt_patokan_cover": "fine hand-drawn ink lines, clean contours, light wash accents, warm cozy tones palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011317-tiny-bookshop-alley.webp"
+  },
+  {
+    "id": "10011318",
+    "kategori": "Cozy Cottagecore & Whimsical",
+    "nama_style": "Sunlit Gouache Storybook",
+    "prompt_patokan_cover": "soft opaque gouache painting, visible gentle brush texture, matte layered color, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011318-picnic-under-apple-tree.webp"
+  },
+  {
+    "id": "10011320",
+    "kategori": "Cozy Cottagecore & Whimsical",
+    "nama_style": "Soft Watercolor Wash",
+    "prompt_patokan_cover": "translucent watercolor wash, soft color bleeds, delicate paper grain, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011320-porcelain-tea-party.webp"
+  },
+  {
+    "id": "10011321",
+    "kategori": "Cozy Cottagecore & Whimsical",
+    "nama_style": "Butter Gentle Soft Pastel",
+    "prompt_patokan_cover": "soft pastel illustration, gentle gradients, airy light palette, soft pastel palette palette, calm peaceful mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011321-rustic-wooden-bridge.webp"
+  },
+  {
+    "id": "10011324",
+    "kategori": "Cozy Cottagecore & Whimsical",
+    "nama_style": "Warm Pattern Repeat",
+    "prompt_patokan_cover": "repeating pattern layout, balanced spacing, harmonious scale, warm cozy tones palette, cozy warm mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011324-cozy-wool-socks-vibe.webp"
+  },
+  {
+    "id": "10011325",
+    "kategori": "Cozy Cottagecore & Whimsical",
+    "nama_style": "Starry Attic Window",
+    "prompt_patokan_cover": "soft pastel illustration, gentle gradients, airy light palette, soft pastel palette palette, cozy warm mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011325-starry-attic-window.webp"
+  },
+  {
+    "id": "10011326",
+    "kategori": "Kawaii Pastel Pop",
+    "nama_style": "Velvet Gouache Storybook",
+    "prompt_patokan_cover": "soft opaque gouache painting, visible gentle brush texture, matte layered color, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011326-boba-milk-tea-cute.webp"
+  },
+  {
+    "id": "10011327",
+    "kategori": "Kawaii Pastel Pop",
+    "nama_style": "Blush Watercolor Wash",
+    "prompt_patokan_cover": "translucent watercolor wash, soft color bleeds, delicate paper grain, warm cream palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011327-strawberry-shortcake-slice.webp"
+  },
+  {
+    "id": "10011328",
+    "kategori": "Kawaii Pastel Pop",
+    "nama_style": "Blush Ink & Wash",
+    "prompt_patokan_cover": "fine ink line work with soft translucent wash shading, warm cream palette, cozy warm mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011328-matcha-latte-art-cup.webp"
+  },
+  {
+    "id": "10011329",
+    "kategori": "Kawaii Pastel Pop",
+    "nama_style": "Coral Creamy Soft Pastel",
+    "prompt_patokan_cover": "soft pastel illustration, gentle gradients, airy light palette, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011329-fluffy-souffle-pancake.webp"
+  },
+  {
+    "id": "10011330",
+    "kategori": "Kawaii Pastel Pop",
+    "nama_style": "Mellow Kawaii Pastel",
+    "prompt_patokan_cover": "kawaii pastel illustration, rounded forms, clean soft shading, rosy warmth, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011330-kawaii-onigiri-rice-ball.webp"
+  },
+  {
+    "id": "10011331",
+    "kategori": "Kawaii Pastel Pop",
+    "nama_style": "Tender Gouache Storybook",
+    "prompt_patokan_cover": "soft opaque gouache painting, visible gentle brush texture, matte layered color, warm golden and cream palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011331-croissant-morning-bakery.webp"
+  },
+  {
+    "id": "10011332",
+    "kategori": "Kawaii Pastel Pop",
+    "nama_style": "Lilac Serene Soft Pastel",
+    "prompt_patokan_cover": "soft pastel illustration, gentle gradients, airy light palette, mint and cream palette, cheerful lighthearted mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011332-pastel-gelato-cone.webp"
+  },
+  {
+    "id": "10011333",
+    "kategori": "Kawaii Pastel Pop",
+    "nama_style": "Playful Kawaii Pastel",
+    "prompt_patokan_cover": "kawaii pastel illustration, rounded forms, clean soft shading, rosy warmth, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011333-cute-bento-lunch-box.webp"
+  },
+  {
+    "id": "10011334",
+    "kategori": "Kawaii Pastel Pop",
+    "nama_style": "Whimsical Retro Print",
+    "prompt_patokan_cover": "retro print illustration, warm earthy palette, rounded simplified forms, warm cream palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011334-melon-soda-float.webp"
+  },
+  {
+    "id": "10011335",
+    "kategori": "Kawaii Pastel Pop",
+    "nama_style": "Pastel Ink Line Art",
+    "prompt_patokan_cover": "fine hand-drawn ink lines, clean contours, light wash accents, blush pink and cream palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011335-glazed-donut-sprinkle.webp"
+  },
+  {
+    "id": "10011336",
+    "kategori": "Kawaii Pastel Pop",
+    "nama_style": "Lilac Golden Soft Pastel",
+    "prompt_patokan_cover": "soft pastel illustration, gentle gradients, airy light palette, warm cozy tones palette, cozy warm mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011336-warm-ramen-bowl-cute.webp"
+  },
+  {
+    "id": "10011337",
+    "kategori": "Kawaii Pastel Pop",
+    "nama_style": "Apricot Misty Soft Pastel",
+    "prompt_patokan_cover": "soft pastel illustration, gentle gradients, airy light palette, warm golden and cream palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011337-honey-toast-cube.webp"
+  },
+  {
+    "id": "10011338",
+    "kategori": "Kawaii Pastel Pop",
+    "nama_style": "Sunlit Kawaii Pastel",
+    "prompt_patokan_cover": "kawaii pastel illustration, rounded forms, clean soft shading, rosy warmth, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011338-mini-cupcake-swirl.webp"
+  },
+  {
+    "id": "10011340",
+    "kategori": "Kawaii Pastel Pop",
+    "nama_style": "Gentle Watercolor Wash",
+    "prompt_patokan_cover": "translucent watercolor wash, soft color bleeds, delicate paper grain, soft pastel palette palette, cheerful lighthearted mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011340-berry-parfait-glass.webp"
+  },
+  {
+    "id": "10011343",
+    "kategori": "Kawaii Pastel Pop",
+    "nama_style": "Cream Puff Choux",
+    "prompt_patokan_cover": "soft opaque gouache painting, visible gentle brush texture, matte layered color, warm cream palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011343-cream-puff-choux.webp"
+  },
+  {
+    "id": "10011345",
+    "kategori": "Kawaii Pastel Pop",
+    "nama_style": "Airy Kawaii Pastel",
+    "prompt_patokan_cover": "kawaii pastel illustration, rounded forms, clean soft shading, rosy warmth, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011345-cute-pudding-caramel.webp"
+  },
+  {
+    "id": "10011346",
+    "kategori": "Kawaii Pastel Pop",
+    "nama_style": "Velvet Ink & Wash",
+    "prompt_patokan_cover": "fine ink line work with soft translucent wash shading, warm cream palette, cozy warm mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011346-cinnamon-roll-swirl.webp"
+  },
+  {
+    "id": "10011351",
+    "kategori": "Craft, Clay, Paper & Felt",
+    "nama_style": "Polymer Clay Trinket",
+    "prompt_patokan_cover": "fine hand-drawn ink lines, clean contours, light wash accents, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011351-polymer-clay-trinket.webp"
+  },
+  {
+    "id": "10011352",
+    "kategori": "Craft, Clay, Paper & Felt",
+    "nama_style": "Needle Felt Fuzzy Art",
+    "prompt_patokan_cover": "needle-felted wool texture, fuzzy fibers, soft rounded forms, warm cozy tones palette, cozy warm mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011352-needle-felt-fuzzy-art.webp"
+  },
+  {
+    "id": "10011353",
+    "kategori": "Craft, Clay, Paper & Felt",
+    "nama_style": "Quilling Paper Swirl",
+    "prompt_patokan_cover": "rolled paper quilling texture, crisp pastel strips, soft depth shadows, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011353-quilling-paper-swirl.webp"
+  },
+  {
+    "id": "10011354",
+    "kategori": "Craft, Clay, Paper & Felt",
+    "nama_style": "Origami Folded Pastel",
+    "prompt_patokan_cover": "playful geometric shapes, organic balance, flat harmonious color, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011354-origami-folded-pastel.webp"
+  },
+  {
+    "id": "10011355",
+    "kategori": "Craft, Clay, Paper & Felt",
+    "nama_style": "Embroidery Hoop Stitch",
+    "prompt_patokan_cover": "hand-stitched embroidery texture on natural fabric, visible thread direction, soft pastel palette palette, cozy warm mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011355-embroidery-hoop-stitch.webp"
+  },
+  {
+    "id": "10011356",
+    "kategori": "Craft, Clay, Paper & Felt",
+    "nama_style": "Punch Needle Fluffy",
+    "prompt_patokan_cover": "retro print illustration, warm earthy palette, rounded simplified forms, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011356-punch-needle-fluffy.webp"
+  },
+  {
+    "id": "10011357",
+    "kategori": "Craft, Clay, Paper & Felt",
+    "nama_style": "Vanilla Misty Soft Pastel",
+    "prompt_patokan_cover": "soft pastel illustration, gentle gradients, airy light palette, soft pastel palette palette, playful happy mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011357-beaded-keychain-cute.webp"
+  },
+  {
+    "id": "10011358",
+    "kategori": "Craft, Clay, Paper & Felt",
+    "nama_style": "Shrink Plastic Charm",
+    "prompt_patokan_cover": "fine hand-drawn ink lines, clean contours, light wash accents, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011358-shrink-plastic-charm.webp"
+  },
+  {
+    "id": "10011359",
+    "kategori": "Craft, Clay, Paper & Felt",
+    "nama_style": "Washi Tape Collage",
+    "prompt_patokan_cover": "layered shape collage, torn and cut edges, balanced pastel tones, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011359-washi-tape-collage.webp"
+  },
+  {
+    "id": "10011360",
+    "kategori": "Craft, Clay, Paper & Felt",
+    "nama_style": "Rubber Stamp Pastel",
+    "prompt_patokan_cover": "fine hand-drawn ink lines, clean contours, light wash accents, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011360-rubber-stamp-pastel.webp"
+  },
+  {
+    "id": "10011361",
+    "kategori": "Craft, Clay, Paper & Felt",
+    "nama_style": "Ceramic Glaze Speckle",
+    "prompt_patokan_cover": "handmade ceramic glaze texture, speckled matte finish, warm soft light, warm cream palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011361-ceramic-glaze-speckle.webp"
+  },
+  {
+    "id": "10011362",
+    "kategori": "Craft, Clay, Paper & Felt",
+    "nama_style": "Resin Glitter Cute",
+    "prompt_patokan_cover": "clear resin craft look, floating sparkle flecks, smooth glossy sheen, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011362-resin-glitter-cute.webp"
+  },
+  {
+    "id": "10011363",
+    "kategori": "Craft, Clay, Paper & Felt",
+    "nama_style": "Papier-Mache Folk Art",
+    "prompt_patokan_cover": "flat folk-art shapes, decorative symmetry, warm muted palette, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011363-papier-mache-folk-art.webp"
+  },
+  {
+    "id": "10011364",
+    "kategori": "Craft, Clay, Paper & Felt",
+    "nama_style": "Cross-Stitch Pixel Cute",
+    "prompt_patokan_cover": "crisp pixel art, limited pastel palette, retro game charm, warm cream palette, cozy warm mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011364-cross-stitch-pixel-cute.webp"
+  },
+  {
+    "id": "10011365",
+    "kategori": "Craft, Clay, Paper & Felt",
+    "nama_style": "Wood Block Toy Paint",
+    "prompt_patokan_cover": "soft pastel illustration, gentle gradients, airy light palette, warm cozy tones palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011365-wood-block-toy-paint.webp"
+  },
+  {
+    "id": "10011366",
+    "kategori": "Craft, Clay, Paper & Felt",
+    "nama_style": "Macrame Cotton Knot",
+    "prompt_patokan_cover": "braided cotton cord texture, soft knots, bohemian handmade feel, warm cream palette, cozy warm mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011366-macrame-cotton-knot.webp"
+  },
+  {
+    "id": "10011367",
+    "kategori": "Craft, Clay, Paper & Felt",
+    "nama_style": "Torn Paper Pastel",
+    "prompt_patokan_cover": "layered shape collage, torn and cut edges, balanced pastel tones, soft pastel palette palette, calm peaceful mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011367-torn-paper-pastel.webp"
+  },
+  {
+    "id": "10011368",
+    "kategori": "Craft, Clay, Paper & Felt",
+    "nama_style": "Scented Candle Wax",
+    "prompt_patokan_cover": "soft pastel illustration, gentle gradients, airy light palette, soft pastel palette palette, calm peaceful mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011368-scented-candle-wax.webp"
+  },
+  {
+    "id": "10011369",
+    "kategori": "Craft, Clay, Paper & Felt",
+    "nama_style": "Powder Creamy Soft Pastel",
+    "prompt_patokan_cover": "soft pastel illustration, gentle gradients, airy light palette, warm cream palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011369-button-thread-craft.webp"
+  },
+  {
+    "id": "10011370",
+    "kategori": "Craft, Clay, Paper & Felt",
+    "nama_style": "Mellow Stained Glass",
+    "prompt_patokan_cover": "stained glass look, translucent glowing color panes, thin dark leading lines, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011370-stained-glass-pastel.webp"
+  },
+  {
+    "id": "10011372",
+    "kategori": "Craft, Clay, Paper & Felt",
+    "nama_style": "Plush Keyring Bagcharm",
+    "prompt_patokan_cover": "soft plush fabric texture, rounded forms, gentle studio light, warm cozy tones palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011372-plush-keyring-bagcharm.webp"
+  },
+  {
+    "id": "10011373",
+    "kategori": "Craft, Clay, Paper & Felt",
+    "nama_style": "Chalk Pastel Blackboard",
+    "prompt_patokan_cover": "dusty chalk pastel texture, smudged soft shading, matte paper feel, soft pastel palette palette, cozy warm mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011373-chalk-pastel-blackboard.webp"
+  },
+  {
+    "id": "10011375",
+    "kategori": "Craft, Clay, Paper & Felt",
+    "nama_style": "Mini Terracotta Pot",
+    "prompt_patokan_cover": "hand-sculpted clay texture, matte soft surface, subtle handmade charm, terracotta and cream palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011375-mini-terracotta-pot.webp"
+  },
+  {
+    "id": "10011376",
+    "kategori": "Soft Storybook Pastel",
+    "nama_style": "Golden Gouache Storybook",
+    "prompt_patokan_cover": "soft opaque gouache painting, visible gentle brush texture, matte layered color, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011376-fluffy-bunny-meadow.webp"
+  },
+  {
+    "id": "10011377",
+    "kategori": "Soft Storybook Pastel",
+    "nama_style": "Misty Ink & Wash",
+    "prompt_patokan_cover": "fine ink line work with soft translucent wash shading, warm cream palette, cozy warm mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011377-sleepy-calico-kitten.webp"
+  },
+  {
+    "id": "10011378",
+    "kategori": "Soft Storybook Pastel",
+    "nama_style": "Dusty Sunlit Soft Pastel",
+    "prompt_patokan_cover": "soft pastel illustration, gentle gradients, airy light palette, soft pastel palette palette, calm peaceful mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011378-chubby-capybara-onsen.webp"
+  },
+  {
+    "id": "10011379",
+    "kategori": "Soft Storybook Pastel",
+    "nama_style": "Milky Quiet Soft Pastel",
+    "prompt_patokan_cover": "soft pastel illustration, gentle gradients, airy light palette, warm cream palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011379-red-panda-woodland.webp"
+  },
+  {
+    "id": "10011380",
+    "kategori": "Soft Storybook Pastel",
+    "nama_style": "Soft Colored Pencil",
+    "prompt_patokan_cover": "colored pencil rendering, soft wax grain, gentle layered shading, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011380-tiny-hedgehog-acorn.webp"
+  },
+  {
+    "id": "10011381",
+    "kategori": "Soft Storybook Pastel",
+    "nama_style": "Dreamy Watercolor Wash",
+    "prompt_patokan_cover": "translucent watercolor wash, soft color bleeds, delicate paper grain, soft pastel palette palette, playful happy mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011381-pastel-duckling-raincoat.webp"
+  },
+  {
+    "id": "10011382",
+    "kategori": "Soft Storybook Pastel",
+    "nama_style": "Cozy Ink Line Art",
+    "prompt_patokan_cover": "fine hand-drawn ink lines, clean contours, light wash accents, warm cozy tones palette, cheerful lighthearted mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011382-shiba-inu-smile-cute.webp"
+  },
+  {
+    "id": "10011383",
+    "kategori": "Soft Storybook Pastel",
+    "nama_style": "Cozy Gouache Storybook",
+    "prompt_patokan_cover": "soft opaque gouache painting, visible gentle brush texture, matte layered color, warm cozy tones palette, cozy warm mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011383-cozy-bear-scarf.webp"
+  },
+  {
+    "id": "10011384",
+    "kategori": "Soft Storybook Pastel",
+    "nama_style": "Warm Watercolor Wash",
+    "prompt_patokan_cover": "translucent watercolor wash, soft color bleeds, delicate paper grain, aqua and coral palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011384-baby-otter-floating.webp"
+  },
+  {
+    "id": "10011385",
+    "kategori": "Soft Storybook Pastel",
+    "nama_style": "Honeyed Kawaii Pastel",
+    "prompt_patokan_cover": "kawaii pastel illustration, rounded forms, clean soft shading, rosy warmth, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011385-chubby-hamster-cheek.webp"
+  },
+  {
+    "id": "10011386",
+    "kategori": "Soft Storybook Pastel",
+    "nama_style": "Sunny Velvet Soft Pastel",
+    "prompt_patokan_cover": "soft pastel illustration, gentle gradients, airy light palette, warm cream palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011386-pastel-penguin-waddle.webp"
+  },
+  {
+    "id": "10011387",
+    "kategori": "Soft Storybook Pastel",
+    "nama_style": "Honeyed Storybook Illustration",
+    "prompt_patokan_cover": "children storybook illustration, gentle brush texture, warm soft palette, soft pastel palette palette, whimsical charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011387-fawn-deer-blossoms.webp"
+  },
+  {
+    "id": "10011388",
+    "kategori": "Soft Storybook Pastel",
+    "nama_style": "Sunny Blush Soft Pastel",
+    "prompt_patokan_cover": "soft pastel illustration, gentle gradients, airy light palette, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011388-fluffy-lamb-cloud.webp"
+  },
+  {
+    "id": "10011389",
+    "kategori": "Soft Storybook Pastel",
+    "nama_style": "Creamy Ink Line Art",
+    "prompt_patokan_cover": "fine hand-drawn ink lines, clean contours, light wash accents, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011389-cute-frog-lilypad.webp"
+  },
+  {
+    "id": "10011390",
+    "kategori": "Soft Storybook Pastel",
+    "nama_style": "Tender Watercolor Wash",
+    "prompt_patokan_cover": "translucent watercolor wash, soft color bleeds, delicate paper grain, warm cozy tones palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011390-little-fox-autumn.webp"
+  },
+  {
+    "id": "10011391",
+    "kategori": "Soft Storybook Pastel",
+    "nama_style": "Tender Kawaii Pastel",
+    "prompt_patokan_cover": "kawaii pastel illustration, rounded forms, clean soft shading, rosy warmth, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011391-chubby-seal-mochi.webp"
+  },
+  {
+    "id": "10011393",
+    "kategori": "Soft Storybook Pastel",
+    "nama_style": "Playful Storybook Illustration",
+    "prompt_patokan_cover": "children storybook illustration, gentle brush texture, warm soft palette, soft pastel palette palette, nostalgic gentle mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011393-pastel-squirrel-nut.webp"
+  },
+  {
+    "id": "10011394",
+    "kategori": "Soft Storybook Pastel",
+    "nama_style": "Golden Ink & Wash",
+    "prompt_patokan_cover": "fine ink line work with soft translucent wash shading, warm cozy tones palette, cozy warm mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011394-mini-owl-lantern.webp"
+  },
+  {
+    "id": "10011396",
+    "kategori": "Soft Storybook Pastel",
+    "nama_style": "Misty Gouache Storybook",
+    "prompt_patokan_cover": "soft opaque gouache painting, visible gentle brush texture, matte layered color, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011396-fluffy-alpaca-ribbon.webp"
+  },
+  {
+    "id": "10011397",
+    "kategori": "Soft Storybook Pastel",
+    "nama_style": "Misty Watercolor Wash",
+    "prompt_patokan_cover": "translucent watercolor wash, soft color bleeds, delicate paper grain, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011397-tiny-turtle-moss.webp"
+  },
+  {
+    "id": "10011398",
+    "kategori": "Soft Storybook Pastel",
+    "nama_style": "Quiet Gouache Storybook",
+    "prompt_patokan_cover": "soft opaque gouache painting, visible gentle brush texture, matte layered color, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011398-chubby-panda-bamboo.webp"
+  },
+  {
+    "id": "10011399",
+    "kategori": "Soft Storybook Pastel",
+    "nama_style": "Quiet Ink Line Art",
+    "prompt_patokan_cover": "fine hand-drawn ink lines, clean contours, light wash accents, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011399-pastel-sparrow-twig.webp"
+  },
+  {
+    "id": "10011401",
+    "kategori": "Nusantara Folk Pastel",
+    "nama_style": "Gentle Gouache Storybook",
+    "prompt_patokan_cover": "soft opaque gouache painting, visible gentle brush texture, matte layered color, warm golden and cream palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011401-wayang-chibi-cute.webp"
+  },
+  {
+    "id": "10011402",
+    "kategori": "Nusantara Folk Pastel",
+    "nama_style": "Cozy Kawaii Pastel",
+    "prompt_patokan_cover": "kawaii pastel illustration, rounded forms, clean soft shading, rosy warmth, soft pastel palette palette, cozy warm mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011402-becak-pastel-ride.webp"
+  },
+  {
+    "id": "10011403",
+    "kategori": "Nusantara Folk Pastel",
+    "nama_style": "Cozy Folk Art",
+    "prompt_patokan_cover": "flat folk-art shapes, decorative symmetry, warm muted palette, warm cozy tones palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011403-angklung-bamboo-music.webp"
+  },
+  {
+    "id": "10011404",
+    "kategori": "Nusantara Folk Pastel",
+    "nama_style": "Mega Mendung Batik",
+    "prompt_patokan_cover": "batik-inspired ornamental motif, flowing wax-resist lines, harmonious warm palette, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011404-mega-mendung-batik.webp"
+  },
+  {
+    "id": "10011405",
+    "kategori": "Nusantara Folk Pastel",
+    "nama_style": "Blush Kawaii Pastel",
+    "prompt_patokan_cover": "kawaii pastel illustration, rounded forms, clean soft shading, rosy warmth, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011405-rendang-kawaii-bowl.webp"
+  },
+  {
+    "id": "10011406",
+    "kategori": "Nusantara Folk Pastel",
+    "nama_style": "Creamy Kawaii Pastel",
+    "prompt_patokan_cover": "kawaii pastel illustration, rounded forms, clean soft shading, rosy warmth, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011406-sate-grill-cute.webp"
+  },
+  {
+    "id": "10011407",
+    "kategori": "Nusantara Folk Pastel",
+    "nama_style": "Blush Storybook Illustration",
+    "prompt_patokan_cover": "children storybook illustration, gentle brush texture, warm soft palette, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011407-rumah-gadang-mini.webp"
+  },
+  {
+    "id": "10011408",
+    "kategori": "Nusantara Folk Pastel",
+    "nama_style": "Blush Chibi Pastel",
+    "prompt_patokan_cover": "chibi proportions, big-head cute rendering, soft cel shading, pastel palette, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011408-penari-bali-chibi.webp"
+  },
+  {
+    "id": "10011409",
+    "kategori": "Nusantara Folk Pastel",
+    "nama_style": "Peach Creamy Soft Pastel",
+    "prompt_patokan_cover": "soft pastel illustration, gentle gradients, airy light palette, soft pastel palette palette, dreamy serene mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011409-borobudur-sunrise-cute.webp"
+  },
+  {
+    "id": "10011410",
+    "kategori": "Nusantara Folk Pastel",
+    "nama_style": "Peach Mellow Soft Pastel",
+    "prompt_patokan_cover": "soft pastel illustration, gentle gradients, airy light palette, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011410-komodo-dragon-baby.webp"
+  },
+  {
+    "id": "10011411",
+    "kategori": "Nusantara Folk Pastel",
+    "nama_style": "Serene Watercolor Wash",
+    "prompt_patokan_cover": "translucent watercolor wash, soft color bleeds, delicate paper grain, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011411-orangutan-rainforest-cute.webp"
+  },
+  {
+    "id": "10011412",
+    "kategori": "Nusantara Folk Pastel",
+    "nama_style": "Batik Parang Pastel",
+    "prompt_patokan_cover": "fine hand-drawn ink lines, clean contours, light wash accents, blush pink and cream palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011412-batik-parang-pastel.webp"
+  },
+  {
+    "id": "10011413",
+    "kategori": "Nusantara Folk Pastel",
+    "nama_style": "Playful Folk Art",
+    "prompt_patokan_cover": "flat folk-art shapes, decorative symmetry, warm muted palette, warm cozy tones palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011413-gamelan-gong-garden.webp"
+  },
+  {
+    "id": "10011414",
+    "kategori": "Nusantara Folk Pastel",
+    "nama_style": "Whimsical Ink Line Art",
+    "prompt_patokan_cover": "fine hand-drawn ink lines, clean contours, light wash accents, warm cozy tones palette, cozy warm mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011414-kopi-tubruk-warung.webp"
+  },
+  {
+    "id": "10011415",
+    "kategori": "Nusantara Folk Pastel",
+    "nama_style": "Pastel Storybook Illustration",
+    "prompt_patokan_cover": "children storybook illustration, gentle brush texture, warm soft palette, soft pastel palette palette, cheerful lighthearted mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011415-pasar-tradisional-pagi.webp"
+  },
+  {
+    "id": "10011416",
+    "kategori": "Nusantara Folk Pastel",
+    "nama_style": "Batik Kawung Cream",
+    "prompt_patokan_cover": "batik-inspired ornamental motif, flowing wax-resist lines, harmonious warm palette, warm cream palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011416-batik-kawung-cream.webp"
+  },
+  {
+    "id": "10011417",
+    "kategori": "Nusantara Folk Pastel",
+    "nama_style": "Misty Kawaii Pastel",
+    "prompt_patokan_cover": "kawaii pastel illustration, rounded forms, clean soft shading, rosy warmth, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011417-rafflesia-bloom-cute.webp"
+  },
+  {
+    "id": "10011418",
+    "kategori": "Nusantara Folk Pastel",
+    "nama_style": "Lavender Sunlit Soft Pastel",
+    "prompt_patokan_cover": "soft pastel illustration, gentle gradients, airy light palette, coral and turquoise palette, whimsical charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011418-perahu-pinisi-pastel.webp"
+  },
+  {
+    "id": "10011419",
+    "kategori": "Nusantara Folk Pastel",
+    "nama_style": "Quiet Folk Art",
+    "prompt_patokan_cover": "flat folk-art shapes, decorative symmetry, warm muted palette, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011419-topeng-cirebon-cute.webp"
+  },
+  {
+    "id": "10011420",
+    "kategori": "Nusantara Folk Pastel",
+    "nama_style": "Soft Gouache Storybook",
+    "prompt_patokan_cover": "soft opaque gouache painting, visible gentle brush texture, matte layered color, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011420-sawah-terasering-hijau.webp"
+  },
+  {
+    "id": "10011421",
+    "kategori": "Nusantara Folk Pastel",
+    "nama_style": "Gentle Storybook Illustration",
+    "prompt_patokan_cover": "children storybook illustration, gentle brush texture, warm soft palette, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011421-kebaya-pastel-girl.webp"
+  },
+  {
+    "id": "10011422",
+    "kategori": "Nusantara Folk Pastel",
+    "nama_style": "Dreamy Retro Print",
+    "prompt_patokan_cover": "retro print illustration, warm earthy palette, rounded simplified forms, soft pastel palette palette, cheerful lighthearted mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011422-dangdut-stage-sparkle.webp"
+  },
+  {
+    "id": "10011424",
+    "kategori": "Nusantara Folk Pastel",
+    "nama_style": "Warm Ink Line Art",
+    "prompt_patokan_cover": "fine hand-drawn ink lines, clean contours, light wash accents, blush pink and cream palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011424-batik-truntum-star.webp"
+  },
+  {
+    "id": "10011425",
+    "kategori": "Nusantara Folk Pastel",
+    "nama_style": "Airy Chibi Pastel",
+    "prompt_patokan_cover": "chibi proportions, big-head cute rendering, soft cel shading, pastel palette, warm golden and cream palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011425-garuda-chibi-mascot.webp"
+  },
+  {
+    "id": "10011426",
+    "kategori": "Kawaii Pastel Illustration",
+    "nama_style": "Serene Kawaii Pastel",
+    "prompt_patokan_cover": "kawaii pastel illustration, rounded forms, clean soft shading, rosy warmth, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011426-dokter-hewan-cilik.webp"
+  },
+  {
+    "id": "10011427",
+    "kategori": "Kawaii Pastel Illustration",
+    "nama_style": "Honeyed Gouache Storybook",
+    "prompt_patokan_cover": "soft opaque gouache painting, visible gentle brush texture, matte layered color, soft pastel palette palette, cozy warm mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011427-barista-kucing-cafe.webp"
+  },
+  {
+    "id": "10011428",
+    "kategori": "Kawaii Pastel Illustration",
+    "nama_style": "Quiet Kawaii Pastel",
+    "prompt_patokan_cover": "kawaii pastel illustration, rounded forms, clean soft shading, rosy warmth, soft pastel palette palette, dreamy serene mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011428-astronaut-bayi-bintang.webp"
+  },
+  {
+    "id": "10011429",
+    "kategori": "Kawaii Pastel Illustration",
+    "nama_style": "Cream Creamy Soft Pastel",
+    "prompt_patokan_cover": "soft pastel illustration, gentle gradients, airy light palette, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011429-pemadam-panda-berani.webp"
+  },
+  {
+    "id": "10011430",
+    "kategori": "Kawaii Pastel Illustration",
+    "nama_style": "Mellow Storybook Illustration",
+    "prompt_patokan_cover": "children storybook illustration, gentle brush texture, warm soft palette, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011430-guru-kelinci-kelas.webp"
+  },
+  {
+    "id": "10011431",
+    "kategori": "Kawaii Pastel Illustration",
+    "nama_style": "Soft Kawaii Pastel",
+    "prompt_patokan_cover": "kawaii pastel illustration, rounded forms, clean soft shading, rosy warmth, warm cozy tones palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011431-koki-beruang-dapur.webp"
+  },
+  {
+    "id": "10011432",
+    "kategori": "Kawaii Pastel Illustration",
+    "nama_style": "Cream Serene Soft Pastel",
+    "prompt_patokan_cover": "soft pastel illustration, gentle gradients, airy light palette, soft pastel palette palette, whimsical charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011432-pilot-burung-langit.webp"
+  },
+  {
+    "id": "10011433",
+    "kategori": "Kawaii Pastel Illustration",
+    "nama_style": "Cream Playful Soft Pastel",
+    "prompt_patokan_cover": "soft pastel illustration, gentle gradients, airy light palette, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011433-dokter-gigi-hippo.webp"
+  },
+  {
+    "id": "10011434",
+    "kategori": "Kawaii Pastel Illustration",
+    "nama_style": "Cream Whimsical Soft Pastel",
+    "prompt_patokan_cover": "soft pastel illustration, gentle gradients, airy light palette, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011434-petani-kucing-sawah.webp"
+  },
+  {
+    "id": "10011435",
+    "kategori": "Kawaii Pastel Illustration",
+    "nama_style": "Golden Ink Line Art",
+    "prompt_patokan_cover": "fine hand-drawn ink lines, clean contours, light wash accents, blush pink and cream palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011435-penari-balet-swan.webp"
+  },
+  {
+    "id": "10011437",
+    "kategori": "Kawaii Pastel Illustration",
+    "nama_style": "Misty Vintage Print",
+    "prompt_patokan_cover": "vintage print illustration, nostalgic muted hues, soft grain, soft pastel palette palette, cozy warm mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011437-fotografer-rubah-hutan.webp"
+  },
+  {
+    "id": "10011439",
+    "kategori": "Kawaii Pastel Illustration",
+    "nama_style": "Warm Kawaii Pastel",
+    "prompt_patokan_cover": "kawaii pastel illustration, rounded forms, clean soft shading, rosy warmth, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011439-arsitek-beaver-bangunan.webp"
+  },
+  {
+    "id": "10011441",
+    "kategori": "Kawaii Pastel Illustration",
+    "nama_style": "Airy Watercolor Wash",
+    "prompt_patokan_cover": "translucent watercolor wash, soft color bleeds, delicate paper grain, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011441-nelayan-kucing-perahu.webp"
+  },
+  {
+    "id": "10011445",
+    "kategori": "Kawaii Pastel Illustration",
+    "nama_style": "Airy Storybook Illustration",
+    "prompt_patokan_cover": "children storybook illustration, gentle brush texture, warm soft palette, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011445-penjaga-mercusuar-penguin.webp"
+  },
+  {
+    "id": "10011451",
+    "kategori": "Dreamy Fantasy Pastel",
+    "nama_style": "Sky Tender Soft Pastel",
+    "prompt_patokan_cover": "soft pastel illustration, gentle gradients, airy light palette, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011451-naga-bayi-api-kecil.webp"
+  },
+  {
+    "id": "10011452",
+    "kategori": "Dreamy Fantasy Pastel",
+    "nama_style": "Sky Serene Soft Pastel",
+    "prompt_patokan_cover": "soft pastel illustration, gentle gradients, airy light palette, soft pastel palette palette, dreamy serene mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011452-unicorn-rainbow-mane.webp"
+  },
+  {
+    "id": "10011453",
+    "kategori": "Dreamy Fantasy Pastel",
+    "nama_style": "Whimsical Storybook Illustration",
+    "prompt_patokan_cover": "children storybook illustration, gentle brush texture, warm soft palette, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011453-peri-bunga-taman.webp"
+  },
+  {
+    "id": "10011454",
+    "kategori": "Dreamy Fantasy Pastel",
+    "nama_style": "Sky Whimsical Soft Pastel",
+    "prompt_patokan_cover": "soft pastel illustration, gentle gradients, airy light palette, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011454-kastil-permen-pastel.webp"
+  },
+  {
+    "id": "10011455",
+    "kategori": "Dreamy Fantasy Pastel",
+    "nama_style": "Sky Golden Soft Pastel",
+    "prompt_patokan_cover": "soft pastel illustration, gentle gradients, airy light palette, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011455-penyihir-cilik-bintang.webp"
+  },
+  {
+    "id": "10011464",
+    "kategori": "Dreamy Fantasy Pastel",
+    "nama_style": "Airy Ink Line Art",
+    "prompt_patokan_cover": "fine hand-drawn ink lines, clean contours, light wash accents, blush pink and cream palette, dreamy serene mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011464-istana-awan-pink.webp"
+  },
+  {
+    "id": "10011465",
+    "kategori": "Dreamy Fantasy Pastel",
+    "nama_style": "Velvet Storybook Illustration",
+    "prompt_patokan_cover": "children storybook illustration, gentle brush texture, warm soft palette, soft pastel palette palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011465-rusa-bertanduk-bunga.webp"
+  },
+  {
+    "id": "10011467",
+    "kategori": "Dreamy Fantasy Pastel",
+    "nama_style": "Honeyed Ink Line Art",
+    "prompt_patokan_cover": "fine hand-drawn ink lines, clean contours, light wash accents, blush pink and cream palette, gentle charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011467-phoenix-pastel-api.webp"
+  },
+  {
+    "id": "10011470",
+    "kategori": "Dreamy Fantasy Pastel",
+    "nama_style": "Kucing Bulan Sabit",
+    "prompt_patokan_cover": "soft pastel illustration, gentle gradients, airy light palette, soft pastel palette palette, whimsical charming mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011470-kucing-bulan-sabit.webp"
+  },
+  {
+    "id": "10011472",
+    "kategori": "Dreamy Fantasy Pastel",
+    "nama_style": "Serene Storybook Illustration",
+    "prompt_patokan_cover": "children storybook illustration, gentle brush texture, warm soft palette, soft pastel palette palette, cozy warm mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011472-naga-buku-perpustakaan.webp"
+  },
+  {
+    "id": "10011473",
+    "kategori": "Dreamy Fantasy Pastel",
+    "nama_style": "Golden Storybook Illustration",
+    "prompt_patokan_cover": "children storybook illustration, gentle brush texture, warm soft palette, soft pastel palette palette, cheerful lighthearted mood, clean composition, no text",
+    "image_url": "https://raw.githubusercontent.com/ayunara-studio/kreatifia-styles/main/10011473-singa-matahari-kecil.webp"
+  }
+]
